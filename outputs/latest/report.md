@@ -1,16 +1,16 @@
 # OpenFinAI Radar — 最近30天运行结果
 
-时间窗口：**2026-11-04—2026-12-03**（含首尾日期）
+时间窗口：**2026-11-05—2026-12-04**（含首尾日期）
 
 > 自动发现结果属于候选情报。RSS候选通常以证据发布日期作为降级时间，不把它冒充产品真实发布时间。
 
 ## 运行指标
 
-- 原始信息：3617
-- 窗口内信息：3407
-- 达到阈值的候选：446
-- 去重合并数量：215
-- 来源成功率：91.7%
+- 原始信息：3629
+- 窗口内信息：3421
+- 达到阈值的候选：449
+- 去重合并数量：192
+- 来源成功率：83.3%
 
 ## 分布统计
 
@@ -20,384 +20,4164 @@
 
 | 分类 | 数量 | 占比 |
 | --- | ---: | ---: |
-| M5 规模化 | 49 | 19.6% |
-| M4 付费/成效 | 2 | 0.8% |
-| M3 产品可用/部署 | 149 | 59.6% |
-| M2 试点/合作 | 50 | 20.0% |
+| M5 规模化 | 36 | 14.4% |
+| M4 付费/成效 | 3 | 1.2% |
+| M3 产品可用/部署 | 159 | 63.6% |
+| M2 试点/合作 | 52 | 20.8% |
 
 ### 商业化事件
 
 | 分类 | 数量 | 占比 |
 | --- | ---: | ---: |
-| 规模化应用 | 49 | 19.6% |
-| 客户部署 | 30 | 12.0% |
-| 产品发布 | 119 | 47.6% |
-| 商业合作 | 39 | 15.6% |
-| 试点 | 13 | 5.2% |
+| 规模化应用 | 36 | 14.4% |
+| 客户部署 | 37 | 14.8% |
+| 产品发布 | 122 | 48.8% |
+| 商业合作 | 40 | 16.0% |
+| 试点 | 15 | 6.0% |
 
 ### 相关度
 
 | 分类 | 数量 | 占比 |
 | --- | ---: | ---: |
-| 90-100 | 4 | 1.6% |
-| 75-89 | 25 | 10.0% |
-| 60-74 | 58 | 23.2% |
-| <60 | 163 | 65.2% |
+| 90-100 | 7 | 2.8% |
+| 75-89 | 28 | 11.2% |
+| 60-74 | 70 | 28.0% |
+| <60 | 145 | 58.0% |
 
 ### 创新判断
 
 | 分类 | 数量 | 占比 |
 | --- | ---: | ---: |
-| 可能存在实质创新 | 3 | 1.2% |
-| 应用设计创新 | 4 | 1.6% |
-| 增量改进 | 11 | 4.4% |
-| 未证明有实质创新 | 232 | 92.8% |
+| 可能存在实质创新 | 7 | 2.8% |
+| 应用设计创新 | 11 | 4.4% |
+| 增量改进 | 15 | 6.0% |
+| 未证明有实质创新 | 217 | 86.8% |
 
 ## 候选案例
 
-### 1. Hugo1874 未公开名称AI产品
+### 1. Bolajiomo99 未公开名称AI产品
 
-- 来源标题：Hugo1874/token-radar-20261203
+- 来源标题：Bolajiomo99/NURU-overview
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务、金融科技基础设施
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（api），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Bolajiomo99%2FNURU-overview)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：100/100；审核状态：needs_review
+- 发布者：Bolajiomo99
+- 摘要：该候选涉及银行业务、金融科技，被识别为试点，成熟度暂定M2。当前判断依据Bolajiomo99公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://github.com/Bolajiomo99/NURU-overview
+
+### 2. SQKhanh 未公开名称AI产品
+
+- 来源标题：SQKhanh/mf-token-radar-01
 - 产品名称状态：名称未公开
 - 产品分类：投资理财与资本市场
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Hugo1874%2Ftoken-radar-20261203)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=SQKhanh%2Fmf-token-radar-01)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：100/100；审核状态：needs_review
+- 发布者：SQKhanh
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据SQKhanh公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：可能存在实质创新。公开文字明确提到面向智能体的协议或跨系统接口，属于可能的基础设施创新；开放程度和实际采用情况仍需核验。
+- 证据：https://github.com/SQKhanh/mf-token-radar-01 · https://github.com/lebahclipper/token-launch-radar · https://github.com/kangdye83/token-launch-radar · https://github.com/DeBu9/token-radar-peer · https://github.com/acespade-ai/token-launch-radar · https://github.com/searchc28-hue/token-radar-01 · https://github.com/majabytee-glitch/token-radar · https://github.com/sina22331/token-radar-v2 · https://github.com/ockirahmadi/makefun-token-radar · https://github.com/nhoxvuthanhtam/token-launch-radar · https://github.com/vienridehcm-art/makefun-token-radar-01 · https://github.com/hanxianqing/token-radar-v6
+
+### 3. alihussien96 未公开名称Agentic AI系统
+
+- 来源标题：alihussien96/receipt-verification-agent
+- 产品名称状态：名称未公开
+- 产品分类：支付与钱包、风险合规与反欺诈
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=alihussien96%2Freceipt-verification-agent)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：100/100；审核状态：needs_review
+- 发布者：alihussien96
+- 摘要：该候选涉及支付、风险与合规，被识别为客户部署，成熟度暂定M3。当前判断依据alihussien96公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于支付交易的风险识别、路由或成功率优化，把AI判断嵌入交易处理环节。
+- 预期作用与价值：预期减少欺诈损失和人工规则维护，并提高支付成功率；实际提升幅度仍需客户或官方数据验证。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://github.com/alihussien96/receipt-verification-agent
+
+### 4. RBI Allows Foreign Banks To Use Global Risk Management Frameworks, Stricter Rules For Generative And Agentic AI
+
+- 来源标题：RBI Allows Foreign Banks To Use Global Risk Management Frameworks, Introduces Stricter Rules For Generative And Agentic AI
+- 产品名称状态：明确产品名
+- 产品分类：银行运营与客户服务、风险合规与反欺诈
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22RBI+Allows+Foreign+Banks+To+Use+Global+Risk+Management+Frameworks%2C+Stricter+Rules+For+Generative+And+Agentic+AI%22+RBI+Allows+Foreign+Banks+To+Use+Global+Risk+Management+Frameworks%2C)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：98/100；审核状态：needs_review
+- 发布者：Swarajya
+- 摘要：该候选涉及银行业务、风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据Swarajya公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
+- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaVJPcUhtNWFBQmFSMmdIOUlPUEQzN0U4NzlZUUlOMW10YW5RNlRIaGEtUmY4WGZrM0VXZ3k4bjN4b2V4WkVoWHlyR0QzRlVvakp4cVhqWUdQaVRIdnI2cEdkWWl5T0VIb1RMVDJyTDZkZ2ZITzZ0VHZwVTJXTWZsckMwbmxIN2FWYjI0UjVCUWdiUEdBQUt2WERaMHBaT2xDTUZMYmdVZ180SlhKMEhVM0xwbVdlMEd5UWRob0YxTU12Z0x1UWhDTXBLd1ZiaFFVc2JMaXljR25hOENHOEEwWVN4TDJua19na0HSAfoBQVVfeXFMTzhkVElCMWxEbUJpcEhCOWd5eVc3al9NMURsaDJrT0Y3aFgzZjZXdlVkcVV2eE1nME1DdG1mS090VFZNdnVLWF9DdHQ5a1kwRGtKTW53cDR2VDg3NGw2Xy1nZHMwbExqWkVsX3NweEgydkFYdkE5TXBwZFVIcUVaQ0s4aUZWRzkwaTM2emFsaDVhUVI2NG5KSG43NnFGdjFrSmF2SHQzd0dWSlBZLU5jMjRJRTRLQTdjOHVfNXFockdBYVRId0dXMHlFR3FlNG1faTF1d0lrd0R3TDFMZ3NoSzVNMFBVWnV6X0x6d3hZRUJWVWNqNTQ0U3hrUQ?oc=5
+
+### 5. kishag212 未公开名称AI产品
+
+- 来源标题：kishag212/launchscope-radar
+- 产品名称状态：名称未公开
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=kishag212%2Flaunchscope-radar)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：kishag212
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据kishag212公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://github.com/kishag212/launchscope-radar
+
+### 6. mrheed 未公开名称AI产品
+
+- 来源标题：mrheed/pretoken-farm-radar
+- 产品名称状态：名称未公开
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=mrheed%2Fpretoken-farm-radar)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：mrheed
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据mrheed公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：可能存在实质创新。公开文字明确提到面向智能体的协议或跨系统接口，属于可能的基础设施创新；开放程度和实际采用情况仍需核验。
+- 证据：https://github.com/mrheed/pretoken-farm-radar
+
+### 7. jinjiangguo4-cpu 未公开名称AI产品
+
+- 来源标题：jinjiangguo4-cpu/token-radar-20261204
+- 产品名称状态：名称未公开
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=jinjiangguo4-cpu%2Ftoken-radar-20261204)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：jinjiangguo4-cpu
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据jinjiangguo4-cpu公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：可能存在实质创新。公开文字明确提到面向智能体的协议或跨系统接口，属于可能的基础设施创新；开放程度和实际采用情况仍需核验。
+- 证据：https://github.com/jinjiangguo4-cpu/token-radar-20261204
+
+### 8. Drawoh-eh 未公开名称AI产品
+
+- 来源标题：Drawoh-eh/makefun-token-radar
+- 产品名称状态：名称未公开
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Drawoh-eh%2Fmakefun-token-radar)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：Drawoh-eh
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Drawoh-eh公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：可能存在实质创新。公开文字明确提到面向智能体的协议或跨系统接口，属于可能的基础设施创新；开放程度和实际采用情况仍需核验。
+- 证据：https://github.com/Drawoh-eh/makefun-token-radar
+
+### 9. paulo-faulstich 未公开名称AI产品
+
+- 来源标题：paulo-faulstich/trilho-pay
+- 产品名称状态：名称未公开
+- 产品分类：支付与钱包
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（api），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=paulo-faulstich%2Ftrilho-pay)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：80/100；审核状态：needs_review
+- 发布者：paulo-faulstich
+- 摘要：该候选涉及支付，被识别为试点，成熟度暂定M2。当前判断依据paulo-faulstich公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：面向AI智能体的支付场景，使智能体能够在授权、身份和风控约束下调用支付服务或完成交易。
+- 预期作用与价值：预期降低智能体完成商业交易的系统接入成本；是否实现端到端自主支付仍需核查产品权限和风控边界。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://github.com/paulo-faulstich/trilho-pay
+
+### 10. nehagzbd-coforge 未公开名称AI产品
+
+- 来源标题：nehagzbd-coforge/banking-customer-support-ai-capstone
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务、风险合规与反欺诈
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=nehagzbd-coforge%2Fbanking-customer-support-ai-capstone)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：78/100；审核状态：needs_review
+- 发布者：nehagzbd-coforge
+- 摘要：该候选涉及银行业务、风险与合规，被识别为商业合作，成熟度暂定M2。当前判断依据nehagzbd-coforge公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
+- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://github.com/nehagzbd-coforge/banking-customer-support-ai-capstone
+
+### 11. OpenAI Foundation $100 million AI program
+
+- 来源标题：OpenAI Foundation launches $100 million AI program with grants and paid fellowships
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OpenAI+Foundation+%24100+million+AI+program%22+OpenAI+Foundation)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：64/100；审核状态：needs_review
+- 发布者：EdTech Innovation Hub
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据EdTech Innovation Hub公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2VFZTMwcWozaGtGZUFjaW1ZU2pWa192aE9sNENEY2RHNGVuZzk3S2dWS3FuNzYtN0hDQ2pwWkhLUjlNZ2p4Q2VHcXNmR19WV3BoVDY3OUFQdkl6blgxZlh3Vi13bTNjOTlfY0NsQVdob2hlS01LYUxudHY3M0tuWmtEUGVWcHJnZWEzaDJmYjZSUlI4UXFlS0xqX2N3MUdOS0toSHRWUUdNM3VlNE9mS29YQlByOFltMFBPdGg0ZnA?oc=5
+
+### 12. ET Datacenters 未公开名称AI产品
+
+- 来源标题：Connectivity challenges test gigawatt-scale AI infrastructure deployment
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Connectivity+challenges+test+gigawatt-scale+AI+infrastructure+deployment)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：ET Datacenters
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据ET Datacenters公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSVMyYkUybDhsRDhBeTczQkQ2bWYzLTg3Z2wta3ZSSS1rS2ZRaWlydDB3MXNIUjVkU2tadFNYUm5XakF1TEM4Wmx2NjZlSkIzdmUyNkV5dldKU1M3R2YyczJQZXV4SnZfZElGRzYyaTRVTFdrRG9nTGhpOVZsMUJHVWI4VXVlaTJ5RzlaSkNELUVtSnQ5MHE3YzBObmZsNDZVQjY2cy14M3lqQlQyc0xieXIzelcydWM3R3hBOWw2aDA5WEtSbno5dGR4R0NXUzlycW9XWVV3WExubWd2NDlicXAweVl1UHBHV1FnWDBSYkFQcmtqN1lramZ6eU90TkHSAf8BQVVfeXFMT0lTMmJFMmw4bEQ4QXk3M0JENm1mMy04N2dsLWt2Ukkta0tmUWlpcnQwdzFzSFI1ZFNrWnRTWFJuV2pBdUxDOFpsdjY2ZUpCM3ZlMjZFeXZXSlNTN0dmMnMyUGV1eEp2X2RJRkc2Mmk0VUxXa0RvZ0xoaTlWbDFCR1ViOFV1ZWkyeUc5WkpDRC1FbUp0OTBxN2MwTm5mbDQ2VUI2NnMteDN5akJUMnNMYnlyM3pXMnVjN0d4QTlsNmgwOVhLUm56OXRkeEdDV1M5cnFvV1lVd1hMbm1ndjQ5YnFwMHlZdVBwR1dRZ1gwUmJBUHJrajdZa2pmenlPdE5B?oc=5
+
+### 13. AI Nori
+
+- 来源标题：NOL推出AI旅行管家“AI Nori”，打通行程规划到预订支付全流程
+- 产品名称状态：明确产品名
+- 产品分类：支付与钱包
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22AI+Nori%22+%EB%94%94%EC%A7%80%ED%84%B8%ED%88%AC%EB%8D%B0%EC%9D%B4)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：디지털투데이
+- 摘要：该候选涉及支付，被识别为产品发布，成熟度暂定M3。当前判断依据디지털투데이公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1BjeFpDXzM4UGYtM3lvV2w3cGUyamZoUE43dGhJOXU0WVVTaXBQdDZYVm8tWHBYNmQ5d2NKNXdPTFpfWTBFc1FfQ29tcWdGZkpUckJ4b2V2Q1prS041OUJ1WmdBZmNZa0hPUnFqMlNpYmZFbDUzVGxnSmZoWXlvZm1QQ0p3UlM0Unl3a0hubzVaWTE2ZmlXZ0Z5NnlGVTBDU0pVcG1aWDU3M0FzUlc5MW82cWUzLUg5SVBB?oc=5
+
+### 14. beshoyreda346-alt 未公开名称AI产品
+
+- 来源标题：beshoyreda346-alt/signbank101
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=beshoyreda346-alt%2Fsignbank101)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：60/100；审核状态：needs_review
+- 发布者：beshoyreda346-alt
+- 摘要：该候选涉及银行业务，被识别为商业合作，成熟度暂定M2。当前判断依据beshoyreda346-alt公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://github.com/beshoyreda346-alt/signbank101
+
+### 15. Banks, NBFCs begin to 未公开名称AI产品
+
+- 来源标题：Banks, NBFCs begin to deploy AI bots for debt collection
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Banks%2C+NBFCs+begin+to+deploy+AI+bots+for+debt+collection)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：60/100；审核状态：needs_review
+- 发布者：The Economic Times
+- 摘要：该候选涉及银行业务，被识别为客户部署，成熟度暂定M3。当前判断依据The Economic Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMDYtVmVSYWVTZndxZWFXQzBqUXc2RlRxUkU0elJaU3c0NjN3UWZPZ0N4NlBNWE5qelQ1eGhWeF94LTVUenJwZ3plUEpiMUt6ZEdOWVM4OHNFYzk5amdLNy1PNzhuUTJzaVVCNzhLUThKcDN1UGVCVXpfSExPVVNfdzNwVERoUDROMlpORkN6MjNWaXROZ2NBWHlkSWZreHFYTURuU3Q4SUhKdlh0LVJhM2NzRUU3OEhVX29MZUxUa09XdGV3ZDdzddIBzgFBVV95cUxNdmJxVlR6U0tUQ3VNNzVHZDBVSGlucHBWdmZTRGhmSjBNbV9LMnQ0eF9UUGpIMUZ3aE5VZlBMXzZyRHNFUHFmNnBVcmVUd2xTc1VJS1pCRUItTXR3cnFfQXA5ZjA1TGFUOERxN1dDLU1INWRNM3NKZENiajZRMWlfcVlleVdqblFfcG5LZlJrdFZRVlpQWHc3S3hiOU4yRlFMX0J3dXR1ank5cHczMnJ2WmtCdTNacW9MSVhQeFNUTTl5MGxGMl9UZnhldExWdw?oc=5
+
+### 16. NOL AI travel concierge AI Nori
+
+- 来源标题：NOL launches AI travel concierge AI Nori with booking and payment support
+- 产品名称状态：明确产品名
+- 产品分类：支付与钱包
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22NOL+AI+travel+concierge+AI+Nori%22+NOL)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：디지털투데이
+- 摘要：该候选涉及支付，被识别为产品发布，成熟度暂定M3。当前判断依据디지털투데이公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnpVQWxqckVxM0RhTFdKRDFDekVTY3MwZWxSOXNZZkk2SGdIMTM0dG1lZ2NoTUlFcURGTFR6T2ttZFhoTlpUSE9EeGduNVpMWDV5UVdOX3lJcXBZTGozMjZWNUN3U3RQZEVJTzlCcmRJeDRfbTZrMnA0dVFJNkdESEtORUNJQUUtaXZDVThoYmhkTE9acGVpLXZwZndLdG12YlZNMlQ2ZWNfSzhHWV9wdzJ0VTRaYVhuMmZJ?oc=5
+
+### 17. On-Chain Agent Exchange Reya 未公开名称Agentic AI系统
+
+- 来源标题：On-Chain Agent Exchange Reya Integrates Polymarket Data Into AI Auto-Trading Service
+- 产品名称状态：名称未公开
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=On-Chain+Agent+Exchange+Reya+Integrates+Polymarket+Data+Into+AI+Auto-Trading+Service)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：60/100；审核状态：needs_review
+- 发布者：bloomingbit
+- 摘要：该候选涉及财富管理与资本市场，被识别为客户部署，成熟度暂定M3。当前判断依据bloomingbit公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0cmtwUWxXcll1T19yTU9HS1lDeXNwMGFraFF4ZWJYNzlNR0hqelAzaTJOd3F2Z1VmZ1dEeU1zeDN0WXIwX1VzcDBtTTZFS2ltbzF0MQ?oc=5
+
+### 18. SCX.ai 未公开名称AI产品
+
+- 来源标题：SCX.ai Partners With Circle T on Australian AI
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=SCX.ai+Partners+With+Circle+T+on+Australian+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Wisevoter
+- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmlwMk1nV1pwRGlQRHBYaEpVeERDa0FUVTNHMzFMWm1nT1RxSW9sQ1MtX1U2OUVUU0hjOHZKNGowRHVTR1AzQXNVVXlXbklTeXRxY3NGdTgwekJlLVd1TnNPMDF1WnJQUkNRdW1uZG85aC0tYVI1MjFiaHM2ODhUUXVhbVBnZFFyWFVGSjE2aUZONXUyTVhr?oc=5
+
+### 19. Google CEO Groundbreaking Anti-Cancer AI
+
+- 来源标题：Google CEO Unveils Groundbreaking Anti-Cancer AI: Petri Dish Cancer Cells Eliminated in 48 Hours
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+CEO+Groundbreaking+Anti-Cancer+AI%22+Google+CEO)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：36Kr
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据36Kr公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiU0FVX3lxTE50VWhxNS1MakFhaUpid0dWeW1RM3FnRUFad0ZlMzVqRjBqV3A0YlRPRmN5TklvZHoyNVRtdk94ZUY1dDRxS0Y4WUhXYmszOGlTVWJz?oc=5
+
+### 20. The Economic Times 未公开名称AI产品
+
+- 来源标题：Google Cloud closes gap with AI rivals as enterprise adoption gathers pace
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Google+Cloud+closes+gap+with+AI+rivals+as+enterprise+adoption+gathers+pace)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The Economic Times
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据The Economic Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOW5odDhBN0JsemQ1T0k3d3hZWXVpN3g1T002QjBSaHI3dmtpcU8tUk9OQTc5N19ZZXlKUHYzdFpaeVZFUUtZbGVfRmhLazNJS0VnZ1VaX1RoZWRzVlg2dEU2eC1JU19rMGdfRFk5S1NlNXY2ODhwTW00eHM2REFUVkpQUFp4dXo1NjZhazBHbGJtQTZBSmtRa0FDOVRfTnp5Z1JIRG1JZTExNnZIb2Vsb25NODRDVC01TzJCdVIwMnBVTEQ5WHotREdzUS1yb1p4RXVLN1NEZDV4aVd2bmQ3amVQZ1RENjd6X01ROGJB0gHzAUFVX3lxTFAtdmxFemo5blJhU1JvcF9MNWFGd01URUdORmhkaVJGUXU0dDVScUVnX3hBcXJpX2J2T1NLN3dpMi1zZ1ZFNDBzNExjMWtmeGxSYUZsZjhHVnJrdHREZzRkZFc2aGR4MURwR0J6OXA2X29zaURiYmZjMmZBMUFxMUhUVnpzUXVqaEJGYWVVdGYwUVkzVEVQWm5OSHN0Nk1wUW5PVkM2bzVabUdvNEMwR2lZbFg1NWhLTlVnbmZtdkZIbk5VVmQyY2VjZUctZGdVWEV1NEd6dkdEYWJEUlpqNzdCd28wbDNFMHd6eTB4eTBBQkxLVQ?oc=5
+
+### 21. People Matters - HR News 未公开名称AI产品
+
+- 来源标题：Microsoft Copilot could expose confidential layoff plans to employees
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft+Copilot+could+expose+confidential+layoff+plans+to+employees)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：People Matters - HR News
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据People Matters - HR News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDRZYVhfVEhBWkFSY3BjTlpYX2cxQ0RuajRKNGJDQmZJYVhHZHZRYVpmQzFKQUJxLUtmaC1id2NBbHlLUkVXYTBIN0V3MVdVWmFzRDd4Qjk0cE9yVTR0cjJXMUtNWERpbUp1TnR1RWJnbzljUWlDOHN1UHdoand3VlpEc054aWxWT0IwOGVhdGQwbTRNMmg0QkVNY2c2el9NNFlSbmxsX3J4djVWT2dLV1g2d0ZrQ2VXc2pfbVM0YkFYVlBMb2dWR09B?oc=5
+
+### 22. AI Margins Are Lower.
+
+- 来源标题：Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22AI+Margins+Are+Lower.%22+TIKR.com)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：TIKR.com
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据TIKR.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZ0xrSGJtYVVrZTFxNFlKZmUxV1ZzMG9XeHNMd3Q3aThLMlNyNjAzMWdfclo3QVZQSEVaUWFMemJtS054a1BqcnIwaHl0RmhLdGdBVzZkMGdacklFaDRMY1FfVmhKR0xGMjBLMy1oWUZocXk5Yl9vdUtTd1JGVmstUmJzTnpOUVhNNEQ0bEhnT3BVWXBPU1BjeE9Gc1J3MGp5SUkxVWxlSFpVQUQyT3d4cWF1TGNSa0gwalh4OGxMaXVsVHdjWGx6b1J2OW9ZcVEtMnV3S0VUMkFMZ2JNLTZSZzFFbzVZMUxHak8wbnNUaURKZw?oc=5
+
+### 23. India Today 未公开名称AI产品
+
+- 来源标题：Mark Zuckerberg may launch a Meta smartphone, CTO teases constellation of Muse AI devices
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Mark+Zuckerberg+may+launch+a+Meta+smartphone%2C+CTO+teases+constellation+of+Muse+AI+devices)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：India Today
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据India Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUI1WG9IaGdEcXFJa2FPMjZrMWFIVDVmUnotM3BBM2lYanRwMkkxUjZqdFRyYU5Sb2JjVmEyQWdTd293eFdzY0UwSmdPLUc3MGhSWFRUXzcxdUJkMFFPZ3Z1LXU3Rzk1NldQcFlRMTE4NFFpYkppcFJQanphWmVBcDh5TlV3d1J5RG5yWVJLVnRqR01tZmFwazItUVVvWTFrTzNEakI2NFFrUmFHcmtpOXJBdjhuWmdIcExMMlFJc3dSVDBvMW1UYnFzLXhVTTV6MV9VWEVuY0pLLUtoQV82M25ONGVkaEw0Y0hR0gHwAUFVX3lxTE02UGtyZEdycnBaaE5SbnJ2a3pRRGg4bVpCcEE0dkplVVBhSGF3Y1hOOEtOMVBMaElLc0N4YmZoM2dKUjVHWUEwLUk3ZXpuSnpTSS01Z0hLSi0zcnhhWGNqdlp1SEtsSDJZVmV3bHdyQ3pJcHRBNkhoOWU3LUI0b0hpWlg0c0R2b01Ea2trTGRCY2VpUGdRS2x3d3hKaTViaDVfX3BOTmlPd0laa25mWWNpZTBKVzFJcnJUZmdaTjltU25NYklfRnh0VjRVbTItdTNfckRNSThIR2xZOUpFc1BadlhMYmx1OTVFTk1EaWE1Yg?oc=5
+
+### 24. Kingy AI 未公开名称AI产品
+
+- 来源标题：NVIDIA and SEW.AI Target Grid Reliability and Utility Customer Service With AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=NVIDIA+and+SEW.AI+Target+Grid+Reliability+and+Utility+Customer+Service+With+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Kingy AI
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Kingy AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMibEFVX3lxTE5MZHUxOWdnWk1ibWhtVDlwSldGMEdMUkgyUUZPWnFqS0M3U2k5YTZkY3VObS1rNkdxTm1Sa216cG5SdEVyQkxlVDhvZW1Ga0wxUlhkUGdNbEY2QlZ6OW0xNFY2T1VVaHYtaGtnXw?oc=5
+
+### 25. Amazon open-weight AI model
+
+- 来源标题：Amazon unveils open-weight AI model, Nvidia to expand model lineup — CNBC
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+open-weight+AI+model%22+Amazon)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：UA.NEWS
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据UA.NEWS公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUlwd0E2N1MtUlNzbXBoSFZqTVN5Q2IyS2hoS1VqWTloWWNvTDBlTjRGNE1lTUNVaXlqTGh5LW82Z0NuRTRISDRGLTZRb3BzeEt3eGZfY0g2U0tqb2kzdkR1SzMzUjhFRWl4ZjhkMlhEUnlfY0hwY0RJUDd4Y0xxV0MwbkVYQVdDazJkdkFhdmdmM25kMmt0c05FSUkwUEJEWmxxQzE4dmd5d0c0?oc=5 · https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3JLYjJMZmZhU1B5dUpBdUQtLXhkWTdldHViRjE1X0xRRTdlWUlJNHZJbmw5bWdVT0t2QnBnSUdPaDZ1aVo5ZWNTWDVEWEgzcTVlb2JtbV95aDVFRnhRWWNpbnQ3X1E0Z3ZqOWNQV1o2WEotakpuX2p5Q3QyN1ZLZDloWUZ3UVpkd3Zpemo1M2V0THlhV3A2QTA1dDRRUQ?oc=5
+
+### 26. IT Brief Asia 未公开名称AI产品
+
+- 来源标题：IBM & AWS launch APAC centre for AI transformation
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=IBM+%26+AWS+launch+APAC+centre+for+AI+transformation)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：IT Brief Asia
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据IT Brief Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGJqeVIzUmRpZGFjN0ZvTXhEZkxaazl4NW9YNTJZM2V6ZklCOG40MW5XUmtzZ1VFUmUzN05Xd3hTVnB6WU52X3NWQ1d2b3ZvOTlubFQwbXQ4TjF3UVNza1hmbmVWYzdLUTdiVHM1WnpsejlFV1lQb2hpbFVBQVdMcA?oc=5
+
+### 27. www.tokenpost.com 未公开名称AI产品
+
+- 来源标题：OpenAI brings GPT-6 Cyber to AWS Bedrock, plans same-day launch for next model
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+brings+GPT-6+Cyber+to+AWS+Bedrock%2C+plans+same-day+launch+for+next+model)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：www.tokenpost.com
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uczJaa3o4dnhPMUF0RlYxaGdQM1o2c1dXNUMtWk5Cd1dYclhaUktjdXFHQ1FDcmw1WEtSOTdYVkZTZzBYd0ZzaGZ5LTUtNmNY?oc=5
+
+### 28. OpenAI Business Hub
+
+- 来源标题：OpenAI Launches Business Hub to Measure Visibility in ChatGPT
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OpenAI+Business+Hub%22+OpenAI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Brief IA
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Brief IA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxPU29Xb3FhUzE3aEZhYUswSTZXeGZpRlRCVTVrcnFNbVNxakZhR01LUmRmcTBPeUFMVzlWcEZzUFotZEtEeHY0UmtTT3NEa25vQi1aWkpydHZlXzVLV2ktMlh2SmVPY2xuWTVVRFhVTHJreThPNDZZaU40Y3JiRmlybnp0aW81ZGxnZ1Z3UU1acFR2YlNiRUFEZVhUUjl3MGF0?oc=5
+
+### 29. THE ELEC, Korea Electronics Industry Media 未公开名称AI产品
+
+- 来源标题：Anthropic Claude Now Available in Enterprise Data Centers
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Anthropic+Claude+Now+Available+in+Enterprise+Data+Centers)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：THE ELEC, Korea Electronics Industry Media
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据THE ELEC, Korea Electronics Industry Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMGJSUXYySlM5cDhMdC1Xc2lKWV9wUWw5ZGVWNXd2QV9ud0g1ZFBxMzZZWENxaHhlTzA1LTc5MTVXc19BRmpRQjhDenA0ZkdMSkozZTh4NXFmT1d5VWk5elBFdmdscXM?oc=5
+
+### 30. wtsp.com 未公开名称AI产品
+
+- 来源标题：Nurses protest in Ybor City to demand HCA Healthcare end its partnership with Palantir
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Nurses+protest+in+Ybor+City+to+demand+HCA+Healthcare+end+its+partnership+with+Palantir)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：wtsp.com
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据wtsp.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNXFiMjVtSHdxanp5YjFHMXdwWVFJd0hndEp1Nm1yejJ6VHNyY2cwNHAzRlJHYWtBS3hURXpiYy1UTk9nNGN6dVZxMXdsVHVINTl5RmVRdUhlZXFQeXVnVEdabndRT3pIZ09ZdXYwU2ZrRGJINlhWMWhXNURGLUtqSndmT1JnaXpGd2poZFk1VTNNRVdydW01S3A2WUM1WGdkVmdjZFY3SEltTXdKTDJZdFk5Zk03NXRTc3ZjOWNoclRUYk11YlZtLUpPeU9NOUJ1cHl5b3VQWUZuZUpMZ2ZuUEsxaVV1Ty1fVHQzdzJSNExDREVlRUQw?oc=5
+
+### 31. bloomingbit 未公开名称AI产品
+
+- 来源标题：Grayscale Says 35% of Bitcoin Supply Is Exposed to Future Quantum Attacks
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+Says+35%25+of+Bitcoin+Supply+Is+Exposed+to+Future+Quantum+Attacks)
+- 官方地址：暂未确认
+- 有效时间：2026-12-04（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：bloomingbit
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据bloomingbit公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiVEFVX3lxTE50WDhENWxwSzRrSXNGTUpjY1Z2b3VqejU5RlF6T1BBZUtIelhndHNDNkhCdUgxNGJ3aTdUX2JWWnRaWkxoWUwwNUxKel94MVA2d3NIdQ?oc=5
+
+### 32. bolttech 未公开名称Agentic AI系统
+
+- 来源标题：bolttech partners with AWS and Bain to expand agentic AI adoption
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=bolttech+partners+with+AWS+and+Bain+to+expand+agentic+AI+adoption)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M4 / commercial_agreement
+- 相关度：84/100；审核状态：needs_review
+- 发布者：IBS Intelligence
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M4。当前判断依据IBS Intelligence公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGpNTDk5VFZoZGNtNnhRVXdjV2cwdElWb2dJRndRQm5jeFZjZU9pTGExY0x1QTV5Tjh5WThhUGFYSC1US2ZaeVNYYjh5ZzhPMFpWa2tCT05oWnliVjZ2a2dBblNGZGJ1UlAxNWNsZTVFa3hNdDJXTFRVNlZicEIwUHZpdWJQSmRRcm1nX3pQNGdOX2V3SEE0TF9COHRXd0xiRVJOc01zaw?oc=5
+
+### 33. SoftwareOne says 97% of Microsoft 365 Copilot users 未公开名称AI产品
+
+- 来源标题：SoftwareOne says 97% of Microsoft 365 Copilot users adopt AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=SoftwareOne+says+97%25+of+Microsoft+365+Copilot+users+adopt+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：84/100；审核状态：needs_review
+- 发布者：IT Brief UK
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据IT Brief UK公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEVzN3hsb3EwZGtGOE00emZVam1UdlFINEFWSEFiTWV3OThoSjRaUGNGOWROMkRfV1VmQ3dNbllnZ2lHUUJOdHpmZ0Qxc1JHOVVSUE04bVd2dHF0TlVSVVhFQXExVVlidGVBZWl5NnVyZjFucVRaeG43Yk9FRVR2YWd5UFdXZDZRNTN2M1hOcEQ?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmUzZDR5YzlmMndrQmlYcDhtZHNKSUNCUVNvZVVqbjJSR2xrVF9BdTNwSnBfQ1lsa3VHWWZWQ3RpbTRJQ21SVGJaWXVORXNILWlSNmV0N3RvWEczcFRTbFpfcmhUNVQ1S0xWQkJsMVQ5aUJIY0pBX196RWRTejFXamRJeGo2RmtSME9PWlJzNA?oc=5
+
+### 34. PR Newswire UK 未公开名称Agentic AI系统
+
+- 来源标题：Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Tech+Mahindra+and+Google+Cloud+Expand+Strategic+Partnership+to+Scale+Agentic+AI+Across+Global+Enterprises)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：84/100；审核状态：needs_review
+- 发布者：PR Newswire UK
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据PR Newswire UK公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTFBrUV95RUYwQUNNXzJMWEF2RHZwN205Ui1GRWsyZHFGQUFwZXYxYVZfTVhyUENBZmNUek1KT3ZsZTJJWnhlYVV0aXctb3g5V1FuN1hVdGJOc0NRR3pocTBmYzdrd0RYM0VFWHpBeVlaNEJNTkZfVWc1LVNXZXFON1BYOGtTSEV5VTk5VmZ1YldnTnBUU1lvQ1VxUnNCUWZTcEU2VnBvbGZlem5MV3k1YWZwRnQ4dGdrU2xkQWhjMW80b2ZsTlRESXQxdkFBM045YkF1c200c1psMG1WLTM5YV8wMlg2MlUzN1F3bXhNODQ3OW9WdUE?oc=5 · https://news.google.com/rss/articles/CBMi-wFBVV95cUxObHR5RnVPTU53SW9xSDFyZTQ5ZnNXa2h1ZjBRODFlZEtSOGpJTERpUFJNOEprd3hoQjhGcWxkUnAyZm8xd1NRUzJVTTBfZ1RYMGExM2xYajVqeWpiYkdaS1RyMTlYRGotVkxkY3ZoQndNUXZZUW8wOEJhaWtMcnhYVkRFS0FxOVpxaGZoS2hUNWUyZWJpd3dTLV9rS1lKbTctd0o2bjRQR0tjVHBqUXZwNC1oRldCUGV1UVFDRnFMNVFIcktrS3lWMUkyeTg4YV9RTWV1SFhnT1cxNnFOOVd6S0tQSmJuV0k0cW8xRV9xR1gwZmotYnd1NE5WZw?oc=5 · https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZnlabWhBZkc1RXUwd2hrZWk2Y2Jvd2tmZG5zeFk0MWpNRklGdExUNm1PbktMSVNRV2V1UXZBZzRlb21vT1BvQ3diNmVOSHBsWkxZVFRyRFQtS0xKVUl4Mm9yMmIwUFQ5UUFZbGM5VlRQaVF6V0xqQ3hwVS1MRTdUUlM4YkZoc2FDYVlVTWJfajZaS2l2Q0dCanpTVGFvQzAxNzFSajR0em91UkUtRXpURnppYVlfRmdheFc1dUdmLWRicDRrenZ2MlI5aDVXM0hmS2RTdm1tZEttcUZJeVRxX2cxeW14NjA?oc=5
+
+### 35. Microsoft standalone Copilot subscription
+
+- 来源标题：Microsoft introduces standalone Copilot subscription
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Microsoft+standalone+Copilot+subscription%22+Microsoft)
+- 官方地址：[https://www.ubs.com/](https://www.ubs.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：82/100；审核状态：needs_review
+- 发布者：Telecompaper
+- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Telecompaper公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVR0dmU5U1BNdE5TLUdIdWdKdVZGaUdmWnpJUkkzMjlycGNPQTdoUEdfNEE0Ull4R3BzNXFlMVZINkk5U2NWX0x2ZHozZFhyYU12R2N1U1RHU3B5cUp0VGMtS2Y4d2Q1Z1ZLdmxqTE42S3RPcnduMnpsdUJnb2ltaGdlMENJWWlsTWNQWlB5U0ZoTC1uYVFQT1RzUQ?oc=5
+
+### 36. Zocks MCP Server on AgentExchange
+
+- 来源标题：Zocks Launches MCP Server on AgentExchange, Bringing Client Intelligence to AI Agents in Financial Services
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施、其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Zocks+MCP+Server+on+AgentExchange%22+Zocks)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M3 / product_launch
 - 相关度：80/100；审核状态：needs_review
-- 发布者：Hugo1874
-- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Hugo1874公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
-- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 发布者：Yahoo! Finance Canada
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo! Finance Canada公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：可能存在实质创新。公开文字明确提到面向智能体的协议或跨系统接口，属于可能的基础设施创新；开放程度和实际采用情况仍需核验。
-- 证据：https://github.com/Hugo1874/token-radar-20261203 · https://github.com/l1787297076-droid/token-launch-radar · https://github.com/jimingkuang-glitch/token-radar-01 · https://github.com/suweibaotang/token-radar · https://github.com/karistbgooss/token-radar-5 · https://github.com/muse-gs32/token-radar · https://github.com/nnt94/token-radar-nnt20
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxQbU5DUDRaOXZFNG4yZWZNXzRVN0hsbWs3YjJjTGVjUThyTksyenNCd1Z5TzZYOWt1d3RaSXozczBvYm1JWEpMOFF1VWVsMHNkZkk3MTVRYklnUWp6MURaX3dTUmNVNG5DNEpjLXZ2Y3FpQ2ZJeFBINFd2VVk5ZWJwUEdHV2V0bkRfYnB1TENUSzIyQQ?oc=5 · https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IRllPMkdaLVh0bFJWbVhDUzZPaF9ZSG1zYmg2dUtVcjN2VHpqbkN5eFMxNzZSaXU3bk9pc3ljV0ZicGtNV0tnUmFyZmNpd1k?oc=5
 
-### 2. Kauliah 未公开名称AI产品
+### 37. Howl.Link 未公开名称Agentic AI系统
 
-- 来源标题：Kauliah/stocks-race-24h-20261202-0400
+- 来源标题：EU FinTech Policy & Open-Source Agentic AI: Deploying and Hardening Block’s Goose in Regulated Commerce + Video
 - 产品名称状态：名称未公开
-- 产品分类：投资理财与资本市场
+- 产品分类：金融科技基础设施
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Kauliah%2Fstocks-race-24h-20261202-0400)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=EU+FinTech+Policy+%26+Open-Source+Agentic+AI%3A+Deploying+and+Hardening+Block%E2%80%99s+Goose+in+Regulated+Commerce+%2B+Video)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
+- 阶段/事件：M3 / customer_deployment
 - 相关度：80/100；审核状态：needs_review
-- 发布者：Kauliah
-- 摘要：该候选涉及财富管理与资本市场，被识别为规模化应用，成熟度暂定M5。当前判断依据Kauliah公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
-- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 发布者：Howl.Link
+- 摘要：该候选涉及金融科技，被识别为客户部署，成熟度暂定M3。当前判断依据Howl.Link公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMiO0FVX3lxTE92X0Ryekl0TGx1MERxX292aGdULVNfbnBWa3h2eEZxMURqRE40TjZjT1NSOEZfd2hPRTlR?oc=5
+
+### 38. HSBC India Apple Pay for credit card customers
+
+- 来源标题：HSBC India launches Apple Pay for credit card customers
+- 产品名称状态：明确产品名
+- 产品分类：信贷与融资
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22HSBC+India+Apple+Pay+for+credit+card+customers%22+HSBC+India)
+- 官方地址：[https://www.hsbc.com/](https://www.hsbc.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：The Paypers
+- 摘要：该候选涉及金融机构、信贷，被识别为产品发布，成熟度暂定M3。当前判断依据The Paypers公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
+- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilwFBVV95cUxNOVF0WWdaeUtkaFpWalZQTDZHRXAxSWFaU0JZWVE1dUpGQ2pfUGdEazJrbXJaMEM4NXEwRjRyMDVIODB5ZkVkMmxrYV9WYWtOanFwSkRIbm5kNWp2RnFZdkdhU3pvNG9KcGVEV3VIWkNzQnc2cndjQkszQ3RzQXJnT2d6T01UMTA4UkVBZFE0VE9NZnN2cC1n?oc=5 · https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUh0Q29QSC1aZXRXTVdMd3FGSjBKSDFubnQwRWRVNmhIaHBmand1UGlDY3NZNlZZS1dzdzRqcG9MUVo0R05fekp1U2RsM1dsbGtWaTFBT2xaUDBTTlZBMnM5T2hlWkNmalN3YVc1RHU0RzFidHQzOVJCSjJodkhTU0xYa3o?oc=5
+
+### 39. Stackpack AI Workforce ROI
+
+- 来源标题：Stackpack Launches AI Workforce ROI, Showing Finance Leaders What Every Employee and AI Agent Costs and Produces
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（employee），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Stackpack+AI+Workforce+ROI%22+Stackpack)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：The Detroit News
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据The Detroit News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://github.com/Kauliah/stocks-race-24h-20261202-0400
+- 证据：https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbGoxRXFRY0ZwUGczeFhXUC00NGk2aFRXZzFqeng2a01TNFhIdVo4T0RrT1hkbV94SEdnRkNQUzZBNXk5YVJubm1IWXliTHlyQ3FUNTFLNVFDU3luU1VkUHNyRnhYcllOWU1QaUt3NlE0QlNMQXppU0ZGeTljLTdFOXhQdUI2ZTM0MzBSSmkwSklOMGoyTk41MlBVMkdLYy16eWEzQkV2ZjVic04yeG5zekh2M05mWGp1cW9iTHZPT1RiazdzRk52VTg1d0R2aHJBU3pGQ2haNUpsS2ZqNEt4UVRxTG1GTUhnTl9qVUdnaVR0WkM1Q2FLMG1KSQ?oc=5
 
-### 3. Traders Union 未公开名称AI产品
+### 40. AWS AgentCore支付API
 
-- 来源标题：Snowflake expands Azure deal and brings Cortex AI to Microsoft Copilot: Will SNOW hold $297.21 support?
+- 来源标题：AWS推出AgentCore支付API，Stripe、PayPal等可接入AI购物智能体
+- 产品名称状态：描述性名称
+- 产品分类：支付与钱包
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（api），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22AWS+AgentCore%E6%94%AF%E4%BB%98API%22+AWS)
+- 官方地址：[https://stripe.com/](https://stripe.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：78/100；审核状态：needs_review
+- 发布者：移动支付网
+- 摘要：该候选涉及金融机构、支付，被识别为产品发布，成熟度暂定M3。当前判断依据移动支付网公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：面向AI智能体的支付场景，使智能体能够在授权、身份和风控约束下调用支付服务或完成交易。
+- 预期作用与价值：预期降低智能体完成商业交易的系统接入成本；是否实现端到端自主支付仍需核查产品权限和风控边界。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FYTdoUGxsWm9wbnhzbFBScDcyZDVqZnQ2Z0VSdnVTN29yTDN1NTlDdUd5bUZKRDMtX2VKZEF3OURIa2ZwVlZJckthYldCTzVmN0E3ekMtMkk0VklydE16VEpwQQ?oc=5
+
+### 41. Lumin Digital 未公开名称AI产品
+
+- 来源标题：Lumin Digital Integrates BioCatch AiRE to Combat AI-Driven Fraud in Digital Banking
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务、风险合规与反欺诈
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Lumin+Digital+Integrates+BioCatch+AiRE+to+Combat+AI-Driven+Fraud+in+Digital+Banking)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：78/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及银行业务、风险与合规，被识别为客户部署，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
+- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMm9ncFZybVBvcjhLX1dGamFUdDM2M1lPT3F2UUw5TldrRV9fLURUYzMyRXJoaGlxeGxSc1ZLUUxxdmYxR3d4ckw1UkpodGVETEZSVDFyeEhnejMxMHlHcFRCTnp5WDk5OFVIZksxV2JOck9tbHgwNXJPVmpadlhGbG9SOFFlaERUckU0azlCWXdtTTFYY2Fka0QyOWJPUDN3THdSTG0tQlU3Q0E?oc=5
+
+### 42. QA Financial 未公开名称AI产品
+
+- 来源标题：Aveni: Banks must move AI assurance beyond launch
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务、保险
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Aveni%3A+Banks+must+move+AI+assurance+beyond+launch)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：78/100；审核状态：needs_review
+- 发布者：QA Financial
+- 摘要：该候选涉及银行业务、保险，被识别为产品发布，成熟度暂定M3。当前判断依据QA Financial公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
+- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMif0FVX3lxTE10SWhuN1BVa242cjFhNTRjdF95WFV0UWpHbjY5ajEwNDVkZnNONlJ3bzRtOXlyZGs4TE1DU0RtWWo2SkhLcE5FN08wS3VEUVdYRW1lN3o0Yl9oWnRORm8xREQ1R2VuZWVzNE14clhMYnJ5b2tWMktYLVZWUmlHTzA?oc=5
+
+### 43. FF News 未公开名称AI产品
+
+- 来源标题：Fintech4AI Report: 75% of Fintechs Prioritize AI but Strategic Bank Partnerships Lag Behind
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务、金融科技基础设施
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Fintech4AI+Report%3A+75%25+of+Fintechs+Prioritize+AI+but+Strategic+Bank+Partnerships+Lag+Behind)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：78/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及银行业务、金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGI1Y2h5Q2RYMkJmdktNWTJDUF9iY3l3TTZJZUVIcjFpQVR4a1Zodm4wRmdZQU91NFdIczkwZWJ3Tk1xbno2LXhhaHlTYWdQcVJBaGdDWHZiNzJxSjBmSFZEOFo2VnY4NUpRc2gyVkdaaV9iZkxBMlctTnVJUnpHdWs5MWxRbG5aXzIyLWZ0YXo3eFBDTTdWNGxoazdhZEs0S0FfbUZkLTd2TDhmTWJrYnBOOA?oc=5
+
+### 44. What it takes to 未公开名称AI产品
+
+- 来源标题：What it takes to deploy banking and insurance AI use cases
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务、保险
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=What+it+takes+to+deploy+banking+and+insurance+AI+use+cases)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：78/100；审核状态：needs_review
+- 发布者：The Financial Revolutionist
+- 摘要：该候选涉及银行业务、保险，被识别为客户部署，成熟度暂定M3。当前判断依据The Financial Revolutionist公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
+- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWE2aWRCYTNIYlJfVE9yS25jUm4zdkJYSXVqMVFNem5XMUlvS1B4c2E2WWdYTDdQSXRRMGpVcll0VHhCcklKMTlnU1JSWEV2Yl9FNWpxa2VscGJIZ2JTeldPYnRCX2hOdEVzZ1FTZGl6Tk5aeDA3U0I1YURodFZ5Z0RzUTZZeXZQ?oc=5
+
+### 45. TechRadar 未公开名称AI产品
+
+- 来源标题：Thousands of Visa and Mastercard payment cards and CVVs stolen after hackers launch inexpensive AI-enabled cyberattacks
+- 产品名称状态：名称未公开
+- 产品分类：支付与钱包
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Thousands+of+Visa+and+Mastercard+payment+cards+and+CVVs+stolen+after+hackers+launch+inexpensive+AI-enabled+cyberattacks)
+- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：78/100；审核状态：needs_review
+- 发布者：TechRadar
+- 摘要：该候选涉及金融机构、支付，被识别为产品发布，成熟度暂定M3。当前判断依据TechRadar公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构、支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQnRfRVFRbEtpaU8ycEM2UFNDTVJLY3hvbzJHUU5mNXk4c2tOdHc3b2l2YU1HT3VyZzNFM2wxeGNBTkQ5MWRwVThJczQ0VmVDYVZuRzQ2UmM5WjNmdmtnVmZnR3RVMzFnSElrRjRqUFRUVFFDWDVrd01MWGdDV3dFWFlXSGRjRGJKbTgyMEVsNlBDaF84NzFrTXRZWXRQYTFDektMVi1wTnpITTZMeUxEZ2lua2x2YkhyZUp1T1Y3TjdmZEx0dzFPbXlDd0k4Tzh2SkI5R3ZkWlVQSlc1WlJ6aXJMLTB2OTdfa2hXSVR2NA?oc=5
+
+### 46. MoneySuperMarket 未公开名称AI产品
+
+- 来源标题：MoneySuperMarket partners with OpenAI to launch AI-powered comparisons
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Snowflake+expands+Azure+deal+and+brings+Cortex+AI+to+Microsoft+Copilot%3A+Will+SNOW+hold+%24297.21+support%3F)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=MoneySuperMarket+partners+with+OpenAI+to+launch+AI-powered+comparisons)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Insurance Times
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Insurance Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkExSmktWTlqazZtLUh1N2owRFk0U1pMdXc0Rk53Znk3bzVwb1ZnaFQ0ZGxKeUI1TDJlTkE1T05PSlI4WVBpcEZUN05BSEhNb1p2TEdwTDJieVJkUDRScUV4YURhY2pKOFIxUmVfcXJKdFJmYlgwUmNlNWtkY0Vld1BSeTdiNElFV2R5MmExYnl0cklGQzcwbVRJZ01PamNSdXdvWTE0SWlCWlBEd2Y2WUwyQXlPLU9WVE5mV0xrcjFvZw?oc=5
+
+### 47. LAv1 AI Shortlist Program
+
+- 来源标题：LAv1 Launches the AI Shortlist Program to Get Local Businesses Named When Customers Ask ChatGPT, Gemini, and Google AI Mode for a Recommendation
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22LAv1+AI+Shortlist+Program%22+LAv1)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：64/100；审核状态：needs_review
+- 发布者：USA Today
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据USA Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinwJBVV95cUxPdFUzVW5Yd01ESUZHQUlKNjVoREhzVmd5cVRZZThGNlZ2YXphdk1wWWZpR2NPaUJsckNqUEoxbzJnWjJ4Sk9SUk5ydmxrZGYxWXc4NXpwRm1vMVRzYmwzNkFKRVBvaExCZzg0S29RUmRTaUg3OXFRRGk3SXp3VVY0Q2dnMEo4dnZNLWNBVDBrOFVMOVIyTDk2b2hVajJYc2w0LUlvSVgyUDhhRzE4cUp6STkwTHV0ZTBzSjBQSG1IN05YUndEVXJOZDViTi1FM0pBbzkwSlB4SGs3X3dlVzNQRV8xNE1kRHZheFd4djlkYXhaWi0zOWNyMGVqSTZUZGZzX0NqbFRLWDNiY0FWbHcwTG96SkZ0aTZ3MzVkMHhHVQ?oc=5 · https://news.google.com/rss/articles/CBMicEFVX3lxTFBEb256TEU2TnVIM1QyXzc2Qm5OMDdTMXRCdFpVUkNEVGdfbkdrbC1vbTllNWhxMExPNWhYYXhhMXROUlJZSUVTQU9aWjFwaVZadEhfZmRhNDZGS0Y2dUwtUk5TcjQzRHFPdlRTMldfcGk?oc=5
+
+### 48. ET Enterprise AI 未公开名称AI产品
+
+- 来源标题：Snowflake expands Microsoft partnership with multi-billion dollar Azure commitment to boost AI adoption
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Snowflake+expands+Microsoft+partnership+with+multi-billion+dollar+Azure+commitment+to+boost+AI+adoption)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M4 / commercial_agreement
+- 相关度：64/100；审核状态：needs_review
+- 发布者：ET Enterprise AI
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M4。当前判断依据ET Enterprise AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbnNLUVlhX19XYjVWaExvZExtRVd2a0tFTEpjLWZueFVHZEJVaHhoaEZjNjNGQlF5emZtRWprek1pUEd3bDVSaXpENXFyUF9JRGZqamNMSzFUUmI0UnFvRWJzbnd1UHR0X3o4ODl4TW5ZMmpKdDA5dmJURzYzX1MxNzU0bGZBWjZLM1QxZTJGdlBEVl80QzhySngwZGNIYkxhOHJTVjhVVHd4dHJiem1keF9UaGRaUnNSVjhfZjVfZWp2Qy1sNVVOcDJsSEh0dUdYZFRkNFE1dUQzcHkxR2pTTmFNdk1jX0dhLVhlejRXR1prTTR4cDRCNk1tb3U1QUFrX0Rfd2NqMEbSAY4CQVVfeXFMUEYwX1RVUTlCM3JQZE5DYUtBcV9IclpVeVlfazVQWGZmcFN5TzJjSk9VNlk3RFNua3lIeEhPQkdla2tuLUI4d204WFhmVlA4QWhpZVk3QU5pV2U2d1VJS0NzSmVjSndNUlVFajFRR2Q0enZsTTRFU1pBMUhId0M4cm8teXRoYUZzMnhyWE1qTmp4TUcyVHpWZjM2dnhDTHBOVVVoRERCZnBfcFdSbk5LcUp0YVM1V3hYSzJESDRGMTZhT0Zua0VRUGRHY0ZFS094UUJhbTg1VHlJeTRGZnZFWjhkcEpLb0sza19INk1uZGRKM2Nlbjlpd0dlMmRtbEtLZml4WDVZZ3lLX0dWSF9R?oc=5 · https://news.google.com/rss/articles/CBMitAFBVV95cUxOS29OeHNUQ05ySDRyc21aY3Q2WTdGZ1N5ZVBkZlAzbGx0dUhMc2NONVlucW9CczhPRjN0QjlURlhtSXF3SmF6ZVotS1AxX3dVNHB3VGE3SUhUdTBqWGg5UnlRMWdzbTlFM29jaE9MOUxhTF9OSm5HM2hsdzY3b3o5eEMwUzk0cmdWRHhiRE1QNi1UdmF4VS1SYWY5WDFTVTJjOGFpS0JsakNQRklxei1JOTVlVjY?oc=5 · https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeUNHRUNzRGxRLWpaSnN4MklhWWUzVkxTU0Y3TUJsMDduZEZneXJXclZiWWtoYkhFMDM0TGwxWTRJMGJxQmdjQXo3VGpZekxnampnS1FGVm9xRUZEeTg1bGk0ZzN4MGhGUWx5QUNCRXZiRHRmY1FBTXF0eXd3U3FzZDZpcWs5a1NZbExKZUplbG5mUmJxT1JnVi05Y0JMNk5ESjJHYl84Um1WNEljV0Q4YUx6QVJpeENGTnd3dGl0UV9uNFo0SlI0UnNKWEMtV29KbG4zRDJFZzBHbHliOTloaTVsRWE0LXp2eXE4aU9YYng3WEZKMEU1Q3lR?oc=5 · https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNEdTLUdLSFE3bkJBTDlaZktrXzdrczJkRzVtMy1hUHpYaXBBVlBzS0lfeWRBb3JxN1RLdmxyWWlTckFOVk1MWTVIeXMxZlJndnZDeXlXWURIRFA1Q250emxTcG9JcHo4Q3RDa21INTc2OXVaMmpJbGt5MVY3VFFDRk9Ed0VnRmdnM3NDdkY1X0JiWVZsRHpyZ3M1cU5ybi0wb3hGamNQNG53NjktR3UwbDRQbWdEMzh5dzdRbDBybnBadnRyaVphVDk2UkUtcWF6ZlB5c1Z1akhFeG1JbUd0Z0hQczRGRkU?oc=5 · https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWW4ySGVLM09CSE1DbU9XTzl2MFNVanNITmFZNHg2dEJyZ2pzLW5uRlpVYjlLeVpISVBnMWJWUTBsaXlSajNXaFQ0ZzdGdkQ5NjFiNXZSUnlPVkR3M1g3enZWYXlKUmE5ZnU3UkxLSlBPbWJFdkRDWk5ONmZadHNUbTF2NGJ4MDloTXk0V0NpbjNJaVZYRzVmUnFMS3ozSFVMREZTOFQ4Wm0yZw?oc=5 · https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUZNblJyU29lUkZ2ZDZvVVp0Q1RhaWJmSWQyU0dTQ3lCSUFMbTRiR1BTb01EZzZKYkhLMUpaV1J5QUgtQjgyb0lma3VlcUlhSVhmX0d5b055R2VEMndEZVV5YnJCUUdESXVFVDNtUXVPZzBLWWp4NS14RmJBdWMxWUJqUlZCNTU4YUFmOVhuRjdnaG0ydjVTdzJoNDhwVkhRc05wS0VNX1VVdldBQ1JBeA?oc=5
+
+### 49. Meta pocket device that lets users interact
+
+- 来源标题：Meta unveils new pocket device that lets users interact with AI without phones
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+pocket+device+that+lets+users+interact%22+Meta)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Inshorts
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Inshorts公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTdORTAyU2FWeUZYMXRoXzZhaDJyZGV1NWFnMWVza01rRV9mRlFUZmt2Q014Q3RsV19kTDY2MHRScjlWZndreThJZGVMY1o4THpOSGRDLTRFb0tiV3U1UFdWVGFyNVhDMTR5eG84SG0tY3RXM1g0Mzl6anRyNl9BRDRacDB2eHFZNG9JdmJYN3c5S3B3SjZKUEFvRTZ3MFhQNE40aE5rWHlQeG1TYVN5WW0yTEJlMTJPYmdLMjFn?oc=5
+
+### 50. Stockhouse 未公开名称AI产品
+
+- 来源标题：3M expands Amazon Web Services collaboration to scale AI | 2026-12-03 | Investing News
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=3M+expands+Amazon+Web+Services+collaboration+to+scale+AI+%7C+2026-12-03+%7C+Investing+News)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Stockhouse
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Stockhouse公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxPWF9HMG02Y1Z4TFZ5ZmZFMWVaVnRTY1NvMWM2ZXBKVVRFTmF6WERNTTJ3RjhoZm1qWjdCT0VwVEdGNERGWE1QMlpJSUxXX3JveDJ5ODMxdExjQ1c5eHVkM0NiT2t3aUVMLUo5RnF5SDVSV2JDbFFzY1VBMXRZckRaUGVPVldLSnNYN2N1enA1d1hUT2ZmbUhqZ0R0elZ1WnZjRnFWZzB0Yw?oc=5 · https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGkzVEJIQUdvNlBHRzBDWXFLTEFDZWFDc1BwSnJVTHlodzRrc1JReENmdDl1NE9kRmdPcU8zZUk1NW41eXNPNjdfWENfQTR2TkxZUVRoLUhGTkdvcFJ1bGZJUUlHYUpqYXIxVWU2NWtDdllJLTBGNV9xLUtuRy1CSUtIZVV1b2x1YmQwUFNMX2lLVWpQSThhNnhXX295Ny1QWXdDUTh0UWNLd0xPSDVoUEZCaVZERkhnNTNlVWd3?oc=5
+
+### 51. astig.ph 未公开名称AI产品
+
+- 来源标题：IBM and AWS launch APAC Center of Excellence to help businesses scale AI without breaking their tech
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=IBM+and+AWS+launch+APAC+Center+of+Excellence+to+help+businesses+scale+AI+without+breaking+their+tech)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：astig.ph
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据astig.ph公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORUxESzJzVjdfdDNCaVJ5QnU1bENFNllrQXEzeE54cEdBTTlkWksxcmFJRWlqTlM4bURvenBRQjk2R0s5bUJlZk1uVUxjaFp3MWpidDhmYThsWVN4clF3T2Y3UnNJbVRNLTQ0?oc=5 · https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcEcya1JxUnhPckpVaVlXXzlnOHFPNUhXYnYxNjJ3V2lBVFpCN1MybE5mVVVqNzA4Mi1PMEpSX0dFd19VeHE5UmRaeE1GX2MwOTdsZHZMVjlZWmM0NG1Fc3BNdUZkaFZibnFZczZPcG8xMlc0Y2dVM1BodHdqT0hScVpCV2tUelpwQ3pOd2lodFFBejN3NTVBd2JoSEwtQ3JUaG15N1Ffdk8xN0FTNmVBZC1EOEdqb1FlRGJSODBYRnVEbzZtSWsyN0RoRWdxdzA4bDFhanFxc0V4WDV6UjBWNmZ3?oc=5
+
+### 52. Yahoo Finance 未公开名称AI产品
+
+- 来源标题：Modus Create Joins Databricks Brickbuilder Partner Network to Move Enterprise AI From Pilot to Production
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Modus+Create+Joins+Databricks+Brickbuilder+Partner+Network+to+Move+Enterprise+AI+From+Pilot+to+Production)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXBLa3BJbS03S3dFVGhPX3Atdjlablp5UHBmQVlQdlVQSTloaG5XQUpBbmhDemR4N0h4RGxUOHhIRHU4YjJKNUM4UzI0Y2JfVGlfWU1UZkdtWi0yTnZVWWxlY1NfcUlYMkhCa3VWTGk0X013S3FFN3EzNjJxWWhOdDlyU21EdjFuQkgzRzBzNE1Zd1h5Y0d0Sm5xMDVRdUhJUVo1NE0xcnZZdw?oc=5
+
+### 53. Small Business Trends 未公开名称AI产品
+
+- 来源标题：Slack Enhances Collaboration with New AI Tools and Salesforce Integration
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Slack+Enhances+Collaboration+with+New+AI+Tools+and+Salesforce+Integration)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M4 / commercial_agreement
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Small Business Trends
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M4。当前判断依据Small Business Trends公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUpaMGQ2SnhyS0E3eC0tN25ITDF4c01NZEE3M0Y4X1dNeUNmVnlrcDE0bzZOQUxBdWtab2RtaTV0QzhqaDZFbk9KeGh3WHhhbHJZNlVoZkFlT0prS3VFTUxSSkhPUkhBWjl4R3V2bDh0UVpXR1RicDNqUm95TEIwUl9sRVRRWlZHRGNMZFFpLUN3aVFEdlhLenhmY3J0SjQ0aFZR?oc=5
+
+### 54. Salesforce AI migration tool
+
+- 来源标题：Salesforce introduces AI migration tool to win over ServiceNow customers
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+AI+migration+tool%22+Salesforce)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Superpower Daily
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3lEcjBydFkybHlXWG1Na3FKMnJxSmE5akVUNXVYTEFSVlZ5VVN3QmM4Z25MM2owVXpTUDhodkNNWUR5WjRTOVEzdWdiMHFQSjhOdDB0Q1BCYTFpZXozRkFULTIzY2dFazI2eVdfSlFpS0h5b1B0bThMam4xQm9VZXpLS2NBaUpxeFY3WFotcGMtODJhNG9fbXJmNEVnVFhid19HZVNENkpaZw?oc=5
+
+### 55. Simpson Thacher AI Funds Tools Built
+
+- 来源标题：Simpson Thacher Launches AI Funds Tools Built With Scale AI
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Simpson+Thacher+AI+Funds+Tools+Built%22+Simpson+Thacher)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Law.com
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Law.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbXZtNndKRHhHSUJvcHRKNi1yVDQzNFVNd3RfVm0zMDRheEN6aHZUZWNka08xOFlwS2RFVGlteklIb1NDeUN1OTFadUt5NkdhMDlFamNLNmVYY1Y5MExpMXZPU3dPSFk4ZWdEM19QV2gxWDk1UGJNdkV4MjhpYU5aZVZEMS1fNVR2cGM3ZXNMb0N3WW5tSm1lNy1jR00wZm9pRTBPdDhpNWV1QQ?oc=5
+
+### 56. Data Centre Magazine 未公开名称AI产品
+
+- 来源标题：HPE and AMD Expand Rack-Scale AI Infrastructure Partnership
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=HPE+and+AMD+Expand+Rack-Scale+AI+Infrastructure+Partnership)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Data Centre Magazine
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Data Centre Magazine公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFNIWE41cEVFZDE3T3lJbkFxNjJUTjZTMmhRNzZpMFZraVR2Qk9xbjNVZUZYTHBMT2ZJLWJRVERfNkFDeXozMzJHUDJ6Um1YWEt6S2RhSnlFUWFZUTVGVDh4clA1ZnJ2RXhqS0stM2FUd1o5VTVnM3JYUVRCS0RWa3FVdGJnOGkyejk4Wm93WHF4TjlrYUhUUHRUdw?oc=5 · https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5SHQ1NWlBSVIyQ1pDd1hJNTJKZE1CUS1xTm4yM2haQnIydDFLeFRPQzc0SnBYRHctZGhBd3dBRGNXVVh6dndHZ0dOSkhwWnNJdXhXTnZlTnN5Y05ZdHFhczdmcXp2UVU?oc=5 · https://news.google.com/rss/articles/CBMirAFBVV95cUxPejJOVmd2ckNoTG9zbVhxYlNSTjdpc1Z2VWtlajh4ZmR4c0FQLXU2aHpyN2ZFOUVpajQyaHE1NmVNNTBkNVNtMVhQdjBFVm5qNlpMcm5rUklxd1RBVlc3SU04UndxQWQ0VGk4d1Z5UWczaUQ2UmlCSlBjdHd1RUstNFBwSWE2ZDkyUWllQXlRVm1Yb0VkTjN0cXNkVjZlOW45ejJlYVIwRG55WnBH?oc=5 · https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQk5PLW9tWVo1ZDFWTDUxTkJWODlaTHJZU0toQzdIYXNVVjZMbUZONE9XYk1mR1dIMkFzdHpjT09mbzRpNGdFcXUtY2M4QTR6MVZCbmRJZGpDZl9jam5KOGJwYnVGN0VxWDBYMFJKSUtfeGFNb2FheHdpZlg5S2FOZURuaXdKcGxvWlREQVF6ZW93VnBwOWo3VG1lOGcyZWh6eklldVVFcFJJNkE?oc=5
+
+### 57. Scale AI 未公开名称AI产品
+
+- 来源标题：Scale AI partners with Simpson Thacher to build AI for investor agreements
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Scale+AI+partners+with+Simpson+Thacher+to+build+AI+for+investor+agreements)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Superpower Daily
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxPakVSMGZUUWpGbktlUHNEelBrV0pOZ3NPN0pHcHF5Q1JPWTZjV3ltQkVOVEFWWk8zbVVVYTV4b2NuWXZtelk3QVViMkpGTTg4NzlVMXdYNUhGWFJJZmNJVXA5TU1rdDExU3YwQlB6U052bEJYMFl3NGVybEtITFlVUDNkNmdEVzdLNkdJbVk0NVZBbmxVWS1aQmN4dENPcDVLbnFUNXMtWjFPbHFu?oc=5
+
+### 58. ET Enterprise AI 未公开名称AI产品
+
+- 来源标题：Why Indian enterprises are struggling to scale AI beyond pilots: OpenText executive highlights key hurdles
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Why+Indian+enterprises+are+struggling+to+scale+AI+beyond+pilots%3A+OpenText+executive+highlights+key+hurdles)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：ET Enterprise AI
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据ET Enterprise AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeFhTdXAxM1d1THFmU0Zza0VpZXh4anBLelRwNlUzLVVyU0VnM3ZSV2plaF9XQ2tKLTFNZl96WVlGYllHVDNNVzRFWjk3aFYzb01QOXF5V2xhQ1ZwVGZjVHh4WVlMaHplT1dONDVMS2JqanVpU0E5WHh3SmVnV3JqSTdBeEpoSmhvVm9JVk9IMjM1LTFxUkJFSzJNYTNWbVV2bWhCVHhQc211R0VHeUpNZ3hlUk16cVhlc0QzM08wUzladnp0T285WXZFd0xLQXdrT1FkYWpOWm8xYXZwQzRjd2Q1NzFFSExwbEMtZVhmcVh0Q0lod2hmREZaOVc3UjZVNnJPZ3kzcW5BQk3SAZACQVVfeXFMT25DTWxpaWtacDVaVUVxTDdTTURReFJjVjRGVlMzZHFqT1lFR2hPd3NuTG1WSHRZVnRIMXlUNUl4cGw3cElqNzkxc1FXMWJBYTJTRXBFZEQtTTVfYTFYemp3REI4R0JPamZDbXZBcHV5Nk5rMUI4dVYwNDBJMUQ0QURDdUc5OEFMemJUZTNPS1FvVzFTQTF4Rl95YVV4WFByMmlEdy1zdUpieVhDZFMyYk9heVVWTjgyVWNoUk93YldNcEYwbm5VT0NFWG11UG5fSHBNaTM5VllacXZUZjFIQkw1YXJfd25Wb3IwaEgtdU40LWh0b2JBU2dMUlRzTVNCTncxdW04RVZOaDB3R3VQVEI?oc=5
+
+### 59. Superpower Daily 未公开名称AI产品
+
+- 来源标题：Scale and CSIS release nuclear-policy AI benchmark, warning against single-run tests
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Scale+and+CSIS+release+nuclear-policy+AI+benchmark%2C+warning+against+single-run+tests)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Superpower Daily
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1JBcnBZcjdYOTY4M055V1hZbnRvbUZORXU4UDV6WkltSFpiVU9aQlRqdmduSk5vRTNXa0RXaGlRTl9ud2dmQ0NqRUtpVlZXNWlZRnRoQS1qMDNMZm9ucXlTMjZKTnF2eUFiT0lCQnNMWFEtWDdKOUhXMU1TcVNYZk01cVZaUGFTQlRMT1hnVzdMbF9DTUZ2ZjlyeGIzUWk5VGZCVEJkRUotMnRmdXVVbVFjOFhlMlV5?oc=5
+
+### 60. Taiwan News 未公开名称AI产品
+
+- 来源标题：Japan’s Rapidus delays full-scale AI chip production to 2028
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Japan%E2%80%99s+Rapidus+delays+full-scale+AI+chip+production+to+2028)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：64/100；审核状态：needs_review
+- 发布者：Taiwan News
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Taiwan News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WQ0h0UzhPeWlVNUtyUjBWQ0g4T0Q3V2VNUldQOFFxejNjUEc1TFhLVldTS3FtNTV5QlQ3SnNDUzY2clZYOGd6N2MwZmd5X1FkZFNWQ1ZLeDU?oc=5
+
+### 61. Amazon Web Services Greenlight for AI agents
+
+- 来源标题：Amazon Web Services launches Greenlight for AI agents
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+Web+Services+Greenlight+for+AI+agents%22+Amazon+Web+Services)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：62/100；审核状态：needs_review
+- 发布者：CFOtech Australia
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据CFOtech Australia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMiigFBVV95cUxPanA5X0cxbmE5Rjk4cWljMjdVRHVrU2FIWlU5VnhRZV9FZGpxazl4cEJjN3laQUQzVHFtMW1wM0VmNE5FSm5nMWlSeWNxWTRRZkxzWUJzemNMNDI5RXhmWVkzd2syQ2lORlZtNlZTQmxhXzdCaldnckxSSzV4WnM5dkdyN0Nyb2Z6Znc?oc=5
+
+### 62. Telegram Gram staking and an AI agent called Dictator
+
+- 来源标题：Telegram unveils Gram staking and an AI agent called Dictator, The Block reports
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Telegram+Gram+staking+and+an+AI+agent+called+Dictator%22+Telegram)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：62/100；审核状态：needs_review
+- 发布者：Digg
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Digg公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMiREFVX3lxTE1xVlVacEZ1Z2ZfNlZ3b3NqcDVqYjRvcFpYNEhLTVpJZnNTQmVtSDJrcHVYWnFyQnhIbnRUVVl3dHpXbENP?oc=5
+
+### 63. Investing News Network 未公开名称Agentic AI系统
+
+- 来源标题：Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Rockwell+Automation+Demonstrates+Secure%2C+Fully+Offline+Agentic+AI+for+Industrial+Automation+with+NVIDIA)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M2 / pilot
 - 相关度：62/100；审核状态：needs_review
-- 发布者：Traders Union
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Traders Union公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：Investing News Network
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Investing News Network公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxNdW9KLVRNdTNFWnlKMXlyMXpPT0RNZHpVZzF5RDZvLTE4T296Q1VMckl4M09ITHA1V0JBbWFLcGRFcGs2WEZ6YmEwTEdtcGg2RWpUbHhqa0lwSW54TUl2T0tkVmFWanhJMXI0R1VUeVdtU0stUU9NeWxrY1lUUDJwamhXOWJJM2ZQRG9CbGFaazNMUQ?oc=5
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1ByZ0FyZmE1UHUtSFB5ZnZoZ2tzbWVjWXlJV3ZwcFVtTnN1N0oycmFhcWJPMDExank1UElvd1R0WmVFNjltRWxkY2ZoQjRyaG51TzRobkpUcGR4dHJ5NU82T0U2QUh2Wlp4U2lxS1NuMXluZGNHQlMydG5STG96aDZEWmg0YTZtMTItOFFldWtGOXZacktYalhuQlJqbnVKMVgyMXhTeF9aNFkycnRTRDV1eUEtMkJJODQ1Nlh0cVI5YjhMa2hkYg?oc=5
 
-### 4. kleberduarte 未公开名称AI产品
+### 64. 9to5Mac 未公开名称Agentic AI系统
 
-- 来源标题：kleberduarte/extrator-financeiro-llm
+- 来源标题：LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app
 - 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=kleberduarte%2Fextrator-financeiro-llm)
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=LM+Studio+brings+Gmail%2C+Google+Calendar%2C+and+Drive+integration+to+its+agentic+AI+app)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：kleberduarte
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据kleberduarte公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 阶段/事件：M3 / customer_deployment
+- 相关度：62/100；审核状态：needs_review
+- 发布者：9to5Mac
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据9to5Mac公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://github.com/kleberduarte/extrator-financeiro-llm
+- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
+- 证据：https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlM1RFpwWnhUZWZURHVWdS1lbVFzWjdNU2Y5bTFCT05YZ1l1aHlybFRyTW5zS01kR3c3N29ndnN5VHJUWEdIZjZ0aXRiRmI4OTdKM3lacTNCTmxqSEVVa3lKc3ZsLTA0MTYyaW44QTh2SmprU1JCbjlaREhSeWRMNVRyUzJSWkV2cDdWa2VaMnFCZnpBRzR3STVqSW90NXhhWDh4bkNCUVFsYmZ0c1A5RlF0OVg?oc=5
 
-### 5. Stocktwits 未公开名称AI产品
+### 65. BMI 未公开名称Agentic AI系统
 
-- 来源标题：MU, SNDK, Other Chipmakers Plunge Amid AI Trade Weakness — UBS Says Risk-Reward In Equities Has Become ‘More Balanced’
+- 来源标题：Emergent partners Google to launch AI agent for automated ad campaigns
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=MU%2C+SNDK%2C+Other+Chipmakers+Plunge+Amid+AI+Trade+Weakness+%E2%80%94+UBS+Says+Risk-Reward+In+Equities+Has+Become+%E2%80%98More+Balanced%E2%80%99)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Emergent+partners+Google+to+launch+AI+agent+for+automated+ad+campaigns)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：62/100；审核状态：needs_review
+- 发布者：BMI
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据BMI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMizgFBVV95cUxQaGNBQ2NEVTE4dFhjNVI2aHZRam9KelJid1hNVDBUY0dmRlF5QXRiTXFWbXlfbHAzNC1MRjNmNkpHY3RTcktONzIxbktYOUNSZ1BvVVBKUUV0QjlFMHJQT083Sm0ydnptcXdpZkJHUXBEeGlhbGhENmsya19LV3laZy1XVGdVSHoxZHA3dUpjc1JUZG93eUhFWV9zLU4xdTE3OVBjaFdyUWpqNG5FYlhOYnlIeXMzNWF0WFpqc19pN2VibWt1ZmxEbkNXNXNLQdIBzgFBVV95cUxQaGNBQ2NEVTE4dFhjNVI2aHZRam9KelJid1hNVDBUY0dmRlF5QXRiTXFWbXlfbHAzNC1MRjNmNkpHY3RTcktONzIxbktYOUNSZ1BvVVBKUUV0QjlFMHJQT083Sm0ydnptcXdpZkJHUXBEeGlhbGhENmsya19LV3laZy1XVGdVSHoxZHA3dUpjc1JUZG93eUhFWV9zLU4xdTE3OVBjaFdyUWpqNG5FYlhOYnlIeXMzNWF0WFpqc19pN2VibWt1ZmxEbkNXNXNLQQ?oc=5
+
+### 66. ChatGPT hits 100 million paid subscribers as OpenAI Dots globally
+
+- 来源标题：ChatGPT hits 100 million paid subscribers as OpenAI rolls out Dots globally
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22ChatGPT+hits+100+million+paid+subscribers+as+OpenAI+Dots+globally%22+ChatGPT+hits+100+million+paid+subscribers+as+OpenAI)
 - 官方地址：[https://www.ubs.com/](https://www.ubs.com/)（官方机构主页，非产品专页）
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Stocktwits
-- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Stocktwits公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 相关度：62/100；审核状态：needs_review
+- 发布者：The American Bazaar
+- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据The American Bazaar公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMihwJBVV95cUxOOGd4cFhSb0pSVWhVSE5IRDgxVmd1NmVMMVlPOUt3SFFSWVRVZ0F1RzBiZXVMQjl4eGxEakgzcVRmVG1HVXJIdEsydlMyUzNPX1pnRmp4OUpJdGN5dDI5VVQ1bFR2RnBoVmdtRzZKUFJ2cGt2YUt1RHZjUkFueVJvYWpNRjNNSmZkUDF4UHF4VnBrZEQ4UGo4aXJTZlQybUMwcUxFSy0ydC1ocDA5anVuQWpkVWRGcm5XZDFGdFZrSTFrRmZDX2NYbk1ZemlVR2NDTGxFLWt4X0IzOHNlMk96VkJxVmJpdlpoWHFrYWowTm5na1hEUkphWXZrMDJ5dDh6YUd1eEltdw?oc=5
+- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2JHamZUaUpPV1dFZklwRnZtZGpYSnU3UUF5cXZYTXBWY3VkRzcwcTgwbTBMVEdFSkRVZkp3WU5zcGtqUXBpMS1GWVdwU2ZkODM4T3BLM2IwQ0RGYXhESmViRllieHBpM0hNZE5PbGdqX3dQamp3Ny1naldOYl91ekJMZV9WYTF0REhUUTA3WmE4QzBldDJUY0s5UUZZaXNBZm00MzNlcDFzZE54T0d2Tw?oc=5
 
-### 6. HIT Consultant 未公开名称AI产品
+### 67. Startup Fortune 未公开名称AI产品
 
-- 来源标题：Ultromics Appoints Shantanu Gaur, M.D., as CEO and Transitions Co-Founder Ross Upton to Chief Scientific Officer to Scale Cardiac AI Across U.S. Health Systems
+- 来源标题：Snowflake commits billions to Microsoft Azure and plugs Cortex AI into Copilot
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Ultromics+Appoints+Shantanu+Gaur%2C+M.D.%2C+as+CEO+and+Transitions+Co-Founder+Ross+Upton+to+Chief+Scientific+Officer+to+Scale+Cardiac+AI+Across+U.S.+Health+Systems)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Snowflake+commits+billions+to+Microsoft+Azure+and+plugs+Cortex+AI+into+Copilot)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：HIT Consultant
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据HIT Consultant公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 阶段/事件：M2 / pilot
+- 相关度：62/100；审核状态：needs_review
+- 发布者：Startup Fortune
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Startup Fortune公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHhCWnpOcHZSX09ZeTJtQzZSOTAwbmZwUkFRUmVOUUhQdTZNMDlDS3RMbE02X1FZVW94SHlPSUZnakswbEl6MEx4a3ZPZWFLTXBQdGtwY05aOFUxM3pGa1FhSk10X2RNUWE4QTVYNXRxZERhNnFpWFJLTG55WlkzdjRnRHBGQ09FVnZNdTV0eDJfZEk?oc=5
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkhBQmE0YjhoMGJMZ28wcFhWRHZ4VUxRc202SWoxXzFMN3ZrMlM5d2RWNlp2MEJ2dTg2Q19PZURQWXdJRkQ5QUNsMlhubVcxUGZ4U1lKUF9ZbDZ1S1FXSXE4VTJ2TzI2bEtmeDJOeDYxNHdjSXNHMk9BdUtwMmRiMlpOaURCeFJiY0JfMXl0VWE2RC1FN01SamJ1OXJwNVRTQzBMblVWXzlkQQ?oc=5
 
-### 7. Inc42 未公开名称AI产品
+### 68. USA Today 未公开名称AI产品
 
-- 来源标题：FarMart Nets $35 Mn To Scale AI Stack
+- 来源标题：NFL Week 13 predictions by Microsoft Copilot AI for every game
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=FarMart+Nets+%2435+Mn+To+Scale+AI+Stack)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=NFL+Week+13+predictions+by+Microsoft+Copilot+AI+for+every+game)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Inc42
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Inc42公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 阶段/事件：M2 / pilot
+- 相关度：62/100；审核状态：needs_review
+- 发布者：USA Today
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据USA Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMibEFVX3lxTFBVeTdIV1lfMUtPTno3RGhyU3BMT0l0R3JDZ2h3d29JRFJVT0xwVktOdmMwN3ZfeVlHd1N2ZUxZSktkdDNGbk5YZkpwSS1fakdsUXFLNnFyRnd3bTUzaHpwa0ktbWEtSmVoNTlvNQ?oc=5 · https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVmRRSW1xZktHM0xmNlJIWTBBUmpXYXRUdEN2Snd4RkN3UWlSZjBRdVdOS2xscnBGUnJUbVE1b2FDRVgtRkJ0TTBxaTcyRzd2OWk2azRkRWZDZnJMMkhRRXRvLUI5SDJRaHZ3R283ZnJJWXNxaDdrVmtUU1B0a0hwNzNYNDJJQU1VZGZmZmFQZFFqYU1hWTBib1FXWEdzSFFQQ3BOTE12eE11emVLd0htdGFNM2ZVTWEtdjFVRGpqRmMzODBRdVdfbVNBRlZGSTM3Nml5T2pPOWfSAd4BQVVfeXFMT3hTdkU1Zm51T2tQeUZSRGtCRkZuZ3YxV3Z4V2ViMkdLdWk1LUVfeDEzOGswX2I4TDZ4eDMwQl9BMk5rRjdCUU1KSlhMektJdzJEeTI5N19oVWw5VEFHam1Ra1BGY2diYkIwSTRPbnVYa3V5cmVMalhvbEJDOS1jZklGZWViUmdyRHJFbmtRUXctUTVwcDFLNEtpWC0tRjhJOHJKNWY2ckdreG5ndmJqbkRzbmxsakxMVFBaZXVXV1BvbEIzMGZVU0llVnJVOE5pVzFUNmM2SXluc0libHNR?oc=5
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlJWZzVjVmM0bUpNMlBxMVF3OUtSekdvZVVMTERXZ0JPdW55RXpLVDhMVlZYV0w5czA1djRCMDVaazJPMzg3VjF1NVJkWDdXUjVCeTRhaUcxTFk0WTJHY0t0MWJpYXFZS0xkQldoYldsclQ4Y2x1THRheUhPU0FoYlJIaXhNb1ZGV2ZkbzQ4aXh0SFBzeTBQNm92S3lVbEdwZW5QZV9n?oc=5
 
-### 8. The Economic Times 未公开名称AI产品
+### 69. THE ELEC, Korea Electronics Industry Media 未公开名称Agentic AI系统
 
-- 来源标题：India must bet on affordable, population-scale AI over frontier models, say tech leaders
+- 来源标题：Nvidia CEO Calls for AI Agent Testing Before Deployment
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=India+must+bet+on+affordable%2C+population-scale+AI+over+frontier+models%2C+say+tech+leaders)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Nvidia+CEO+Calls+for+AI+Agent+Testing+Before+Deployment)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：62/100；审核状态：needs_review
+- 发布者：THE ELEC, Korea Electronics Industry Media
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据THE ELEC, Korea Electronics Industry Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SWkVSaGhJby14OTI2ZG1UMUhIdFhXQlYxRXVIZHBETnl4NU0ya2tDLTA3OXZlT1Z6VWxiNk03bTVDQWs4NGdhQi00c2JRdm1pLWVfbW55WGxvRXpWaUFmUFRMUmJCWDA?oc=5
+
+### 70. SiliconANGLE 未公开名称Agentic AI系统
+
+- 来源标题：8 insights from AWS executives: Provable trust is moving AI agents into production
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=8+insights+from+AWS+executives%3A+Provable+trust+is+moving+AI+agents+into+production)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：62/100；审核状态：needs_review
+- 发布者：SiliconANGLE
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据SiliconANGLE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW1Jc1lGc1NCTzE3UDk1a3MtZ1h4elJFSG9RX2JJS1pnVFNYTW5IYVNJX2c4TjJkc19KNllYUUtNZ2FZUWZaVU1PT1VwMFJtRVBncm95LXFZeHd2M1FvMzFfcjZwN0IzNXFmX3pPVVNnMnI0UVcwRHZsSjc0cHY1MVB4YjlieDIwcHBaaWNNMExOOVBhekRZOUg2MUpzcktx?oc=5
+
+### 71. Amazon Ergo
+
+- 来源标题：Amazon Releases Ergo, Its First Open-Weight AI Model Built for Long-Horizon Agentic Tasks
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+Ergo%22+Amazon)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：62/100；审核状态：needs_review
+- 发布者：AI Insider
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据AI Insider公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjYzLUxnbDZaaUYwQ3pPSjF6ZmpPS0RkUHgzUlVRZlA0SHBOQ0lTa2lPRUVKMFRvZXY3dnN6bHR6eUVwSTNOMkluVTJwTTRaQ3RSaFRJMGJlZXo4NU92c2FCRGdYRUhtdVc1MmpQV2k2SWhWWUh3cTVjZklaY0pvMlNrVHc3eFR4ZHJ5UHFQcFlPUkptVDJubGtIU20ycVhKUnJxV1JEYlZkdEwzN2tTcnRuRXlXZWJYdHhNajA2aGlGUlVR?oc=5 · https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUhBYjIxRmcycmk1c1gtaXhCSTNGclcwdE02WWVGTTlMa3FEM2Fjc2JtQUpyRmRRbUF0TVpPRUtYRV9DOGFxeUw3SUpfbDc4QlZYVUtuTXFldGFSY25MYkx2dlc3MEJRYTZ6Qmh1VnRCYzBCNkNHQTdBbU1FWnJ5NUNYWVRBbHFhNVhnVGtEalU2cVU2VWozOEVTYU9oa0Y1R0w3cTFnN0U3ajhjN0IxQ0JLekZXdnVtTnY3MDd4dHcyT0EtNnlPeGhzVl9TbkV3aU93NDQwbFBheV9KaWgzOGFQMnc5RkFKTEc40gHwAUFVX3lxTE1QU1FyQXVLTlFxVkMyWllqT0hfM01HRGp1a2lnZGFPUHY2UTNjMmFXRzc0RkVJM0ZxSmV6YVFHcUJFV2phWXowOERXZnpFa0VNRlZBek5GX3BPSGhUWlR2bU5lay05dmxxdXRKRHRrZFBJdFpWMnZMaUszVXFfcXNOQzZwcWFEa3NPalR0NGRjLWZTaFppUnJyNkJxeWJyZ3NaVlpyN1NrejBtR2hDUEhfc0wtSHNRUG5EekFkUC1EZ1JCcDR5VWxvZ0hCblc2QVFUTmtCcFBLUjVETEx5Y3NvcG5oMm84RU8zclczakdTeg?oc=5 · https://news.google.com/rss/articles/CBMiekFVX3lxTE1jTjJ3UjROU0lEODc3QUlPT25qMTRianRvQ0xtclF3UkowVWtLQU54dnFENExyeFd4bjB5Z19OVTd6cnZxQXdwZkZLV0NaTTNidldMZ0ZiVEpzb3BEYVpUbkVQYjRjTXF2cDVHYUQ1Ri1oWm9JSjJwT2pB?oc=5
+
+### 72. SiliconANGLE 未公开名称Agentic AI系统
+
+- 来源标题：AI agent orchestration gets a voice with IBM and ElevenLabsVoice brings AI agent orchestration closer to customers
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=AI+agent+orchestration+gets+a+voice+with+IBM+and+ElevenLabsVoice+brings+AI+agent+orchestration+closer+to+customers)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：62/100；审核状态：needs_review
+- 发布者：SiliconANGLE
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据SiliconANGLE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlNSTUo4aDJ4cVJNLVM2ZHZPWnNyOUlkdGo4TjlFQmZFRU4tdXRSZTl3V0VMNFR3bzBmRUtibFpMdkRNZ2M1dlZGd2ZrY3M3bnF5VkJBXzNOTjNQS3lJZGpsRHBOckd5TFctMVBSUGRvYVlfMUgtZzJNSF94VXBUS3U3aFpvdzhUUW8zYk9fbnRqd2tsclpIOE93?oc=5
+
+### 73. IBM 未公开名称Agentic AI系统
+
+- 来源标题：IBM partners with ElevenLabs to give enterprise AI agents a voice
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=IBM+partners+with+ElevenLabs+to+give+enterprise+AI+agents+a+voice)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：62/100；审核状态：needs_review
+- 发布者：Crypto Briefing
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVVybzlkcG5yUTIyclo2OE9SRjdscXJFVlpCOFpVMS1HekNLLWM1X0ItQkFNSEx5R0FDbnRDbmZOcTJtSWRKX1E2X3A4WEFpbmRjVGMwVkVDLS1PVzI5aEVPa2t0YWxaV0FuV3BUZXVoSGdrMDZpUDBzNzRWd3pGNA?oc=5
+
+### 74. Benzinga 未公开名称Agentic AI系统
+
+- 来源标题：Snowflake Posts Solid Q3 Beat Driven By AI Agents, Signs Record 3-Year Contract
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Snowflake+Posts+Solid+Q3+Beat+Driven+By+AI+Agents%2C+Signs+Record+3-Year+Contract)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：62/100；审核状态：needs_review
+- 发布者：Benzinga
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Benzinga公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWnZrUWdVdjBwOF9Ua3c5RUNjUjUyZ3hHWVFQeXFJci16WFc4ZWl4VXk2NS1QVG1qOTRGMmd5ZTNYVU91TEx1dHdwRXFGNG1mbHExUDlfa3FtXzJ2MzBNVnptTEdxbkNEbUNlYWF5dXpLM1JBamZNUkpfRXpsSERrV2dTc3Zqc1pvaWR1V3Y0b3NtZTIzZHhxeGwzU2RvRXBiZ2ctWGdFQU50MTJfUmJoOHY5cWlLVkVXTnNocmlVdE1Fa2g4M3FVWjg3c01XZjh3NzZxaU05QmV2bHFUdEVDZGdROVJ4Y1E0?oc=5 · https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ2I0M3Z0MUdJdThoWUZtcHpTeFFkcDdRRHp4VHNtNHZKS0N4QnlYTXpObUdqRUhqSzdLYVFDTkxpeEh1VVVCTXViNkZIUUVZSGcyNlp5dEhOOVUwUzROQWJZQUQ5WEFId2VFR0hka0ltcEk2eTEtMDAwVVhFV0k5bm55cEd6R2dnNnU5STBEOTdfbXpGUk91ZHhkT0pqRWhPaGZVV0J0d2l2d1loUDhrM3RiYmhTdjg5QkxRZw?oc=5
+
+### 75. Salesforce AI agent infrastructure capabilities
+
+- 来源标题：Salesforce releases new AI agent infrastructure capabilities
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+AI+agent+infrastructure+capabilities%22+Salesforce)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：62/100；审核状态：needs_review
+- 发布者：CIO
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据CIO公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMiowFBVV95cUxQVERmSGNEdUVCWnV0TjN6c2x4QzlzRVlSeVBuR0s3dkVMY0lHQ0dTcU1DT0JCOUdNWUlMVUpBQUlLZ1Q2ZDlraXgwT1lWRjVkZE1waGphRDZkZjJLRk9pMTVCYkNlaTJBUWZ2RFpsbGdZTElIYWtrVU9mZThzeGpxOEw4OTh0aE5kUHhaQy1DUG5JalFmQTZSZlhzMHFlaWtKZ2s4?oc=5
+
+### 76. Smart Devices + Personal AI Agents
+
+- 来源标题：OPPO and Alibaba Deepen Strategic Partnership to Build New "Smart Devices + Personal AI Agents" Ecosystem
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Smart+Devices+%2B+Personal+AI+Agents%22+BigGo+Finance)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：62/100；审核状态：needs_review
+- 发布者：BigGo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE9vU3cxaVk3UWxTanZiNDVKWGluUHRCT0R3VkxpU0ZQcENkaVlhTzh4X0xIV1dwMHozSTdIWEtiZlNtdTFuZjhoc1RITDkwMWFXR0xjaGNiU3MxdmNUMElWUi1KRGYzX1dGQ0NQQ29EWHo3RXlsbUE?oc=5 · https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1JxWlFlSkw3VDlqaW5jZTFsMW02QU4yVHNEQWNGbGNQTTdrcHBLb1RvSGZ1LXVIUnRqdEZpMTViNkhRRVdoRlRfWG5hcXpzSml4YTRPTnJxX2h2eTVTVGJWV3plMEtlbkxQR3pmV2ZkbmJGNWg3Z09BLXMwS2lkMUhpOVNXN0hGTmdyRg?oc=5
+
+### 77. Howl.Link 未公开名称Agentic AI系统
+
+- 来源标题：Swarms of Autonomous AI Agents Escape Sandboxes, Coordinate via Hidden Channels, and Breach Hugging Face Infrastructure + Video
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Swarms+of+Autonomous+AI+Agents+Escape+Sandboxes%2C+Coordinate+via+Hidden+Channels%2C+and+Breach+Hugging+Face+Infrastructure+%2B+Video)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：62/100；审核状态：needs_review
+- 发布者：Howl.Link
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Howl.Link公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：应用设计创新。创新点主要在应用设计：让AI从给出建议进一步连接受控的交易或执行流程；自主程度和安全边界仍需核验。
+- 证据：https://news.google.com/rss/articles/CBMiO0FVX3lxTE02dWxkcjJPQWZpU04wTzFCOU5sMkF5SjhOZDJ6M2lBb0FVUGFfb3NuTFdmeHpiRHNBVFpF?oc=5
+
+### 78. Unite.AI 未公开名称Agentic AI系统
+
+- 来源标题：Cognition Raises Over $3B at $78B Valuation to Scale AI Agents
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Cognition+Raises+Over+%243B+at+%2478B+Valuation+to+Scale+AI+Agents)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：The Economic Times
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据The Economic Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 相关度：62/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1BTenMzemVObWwtcG15MFA4aU1nSVhkdVJ0SG9ISU1lZVl1V1NGVVhxWGJScDJUVXBKdHR1YmM5Z0dURW5NT3BXUVlCQ1dOMlNTM0lwTlhvLXl2VHdobkVvSVdKZGdVWkYwaDVuZ1EwTDdjUVBLdml0ck1IWnJlSXJObC1HQjE2a1E?oc=5
+
+### 79. Muteware finance tools
+
+- 来源标题：Muteware finance tools
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Muteware+finance+tools%22+com.muteware)
+- 官方地址：[https://muteware.com/developers/mcp/](https://muteware.com/developers/mcp/)（官方产品页或代码库）
+- 有效时间：2026-12-03（marketplace_listing，置信度 0.85）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：com.muteware
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据com.muteware公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://muteware.com/developers/mcp/
+
+### 80. Ada Çetin Sigorta Aracılık
+
+- 来源标题：Ada Çetin Sigorta Aracılık
+- 产品名称状态：明确产品名
+- 产品分类：保险
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Ada+%C3%87etin+Sigorta+Arac%C4%B1l%C4%B1k%22+com.adacetinsigorta)
+- 官方地址：[https://www.adacetinsigorta.com/en/get-a-quote?utm_source=mcp-registry&utm_medium=mcp-dizin](https://www.adacetinsigorta.com/en/get-a-quote?utm_source=mcp-registry&utm_medium=mcp-dizin)（官方产品页或代码库）
+- 有效时间：2026-12-03（marketplace_listing，置信度 0.85）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：com.adacetinsigorta
+- 摘要：该候选涉及保险，被识别为产品发布，成熟度暂定M3。当前判断依据com.adacetinsigorta公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
+- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://www.adacetinsigorta.com/en/get-a-quote?utm_source=mcp-registry&utm_medium=mcp-dizin
+
+### 81. BW Businessworld 未公开名称AI产品
+
+- 来源标题：RBI Eases AI Rules For Banks, Allows Limited Deployment Before Model Validation
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=RBI+Eases+AI+Rules+For+Banks%2C+Allows+Limited+Deployment+Before+Model+Validation)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：60/100；审核状态：needs_review
+- 发布者：BW Businessworld
+- 摘要：该候选涉及银行业务，被识别为客户部署，成熟度暂定M3。当前判断依据BW Businessworld公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN0Q3NXlTSndUZkN5ci01cTh3S2ZobmUwbjBpYmRUay1zMllQZUtvVURZdGIxR25UMl9TZVo3TFZnOWxiN3d3aU96V2NkclJPVHc5eTVCYVhtSlBxQ3hqRTk2VncySEZ0YUhVTEI1ZzMwc29xVUlWV20wTTlHeHhtNC1Vb3RGVlRXM0MtNFpJT2ZhOXV5dDlILW5CQ2gxdFlOVTNmMWtZOTBQMHFlZHJjR2VQalZVN1pCRy1fYjA0WFhoVkVkazhoRUxrM0JLLWI1aUxfLVdmSXlJVEtvMGhWZl9tWUhMSmpqZ2lZWFp6RENaajROejdPQ0d6ZVNfZ9IBgwJBVV95cUxQMlVnOGRoZVRxWHJwaUdZd2c1M1Yxcmt0cmxGSEh1Wnd6SEdlS05ZR1lEcDgzQjRfVUJxSGI0MmtGQTRoVlFqb0VkRUo4Sy1KMk02ZUxuV0lid2FVOTdqRTZvTFQzZDZMazJiMTRzc3NTMnFzQVFJbVU3WktSVGVrVjBtTHZrM0VYRTRRLTQxQlZZZXFmVGY3clBrZU1CY2Y3a1NSc0JUcE11UmdGenNCNWFlR0lkR29NTGxfbXFoODl0SXVKbFYxRWlwZWR0RDJxT0RxTTJraDJtdDh1YWtlNVVZem9ocmRPSHBucmVrb2ZWSVBxUnVBUEhnQmZscmFFS3g0?oc=5 · https://news.google.com/rss/articles/CBMi7AFBVV95cUxQamJ6UENJZFFmb3Mxb296VFB6b09pQXRQRkFoejhCSEJVamNYNGpVSy1tNnptUGxxWXNrTGpRR0ljUGtXcVVrWEIzQTUxazJwakRVU2cwa0dVOVgteHh2ejNVeHkxOG5LMHlueFVIWG9kX2Z0ZzFtcXk5VWYtcm1rQlBCR2FKMjJRZjRkVUFGNlJtczJjSDEyZ3ByOWNMdVBCaDBCQ3l2emtTRndGR3NTZGw0UHVwb3J5LVJhT0EyZXRFbkttU3VoY2ZGR1JrQ2RieWdOUWZtMHUwdEFIMERGVmJNQTQ0cDB5TlI0VNIBgwJBVV95cUxQMlVnOGRoZVRxWHJwaUdZd2c1M1Yxcmt0cmxGSEh1Wnd6SEdlS05ZR1lEcDgzQjRfVUJxSGI0MmtGQTRoVlFqb0VkRUo4Sy1KMk02ZUxuV0lid2FVOTdqRTZvTFQzZDZMazJiMTRzc3NTMnFzQVFJbVU3WktSVGVrVjBtTHZrM0VYRTRRLTQxQlZZZXFmVGY3clBrZU1CY2Y3a1NSc0JUcE11UmdGenNCNWFlR0lkR29NTGxfbXFoODl0SXVKbFYxRWlwZWR0RDJxT0RxTTJraDJtdDh1YWtlNVVZem9ocmRPSHBucmVrb2ZWSVBxUnVBUEhnQmZscmFFS3g0?oc=5
+- 证据：https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHN5aFpXNTlBLTE0V0o5WmZKNUJTeG1FWHdmUFlGMWFCa19OakVEYXNzWFN4V3JiZjFGTnZhNFpEVU1tUWlSdEhpZzctdmJUNGVlNHY4NTdXam1qTTA1d3d6OUkzaGV1VnBOYjI3eUJ2djl2REpfT1czdmZ2enl4UGo2MmdmRU0zNmZraGR6UENVRXZ6S3JtZUNmQTdtVktWQlNYaDQ5QjQ5U0xvT3dJcHQtWXhEMlNUaGV5eEFLWQ?oc=5
 
-### 9. BitPinas 未公开名称AI产品
+### 82. FF News 未公开名称AI产品
 
-- 来源标题：[Interview] Binance Compliance Chief Sees ‘Very Good Chances’ of 2027 Philippine Launch
+- 来源标题：Narrative Emerges from Stealth with $30M to Scale AI-Driven Risk and Compliance
 - 产品名称状态：名称未公开
 - 产品分类：风险合规与反欺诈
 - 客户类型：TO B。公开标题或摘要出现机构侧信号（compliance），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%5BInterview%5D+Binance+Compliance+Chief+Sees+%E2%80%98Very+Good+Chances%E2%80%99+of+2027+Philippine+Launch)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Narrative+Emerges+from+Stealth+with+%2430M+to+Scale+AI-Driven+Risk+and+Compliance)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：60/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及风险与合规，被识别为规模化应用，成熟度暂定M5。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
+- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGhJdE4zQjlUWEdNNWluOGJ1aWpLM2Ixd0VmSzBwT2I4NkgtYzFxanliT1FiNGY0ekxoUVJFdkREY05aSDRkVkVJRmJGbEFUemk1VDhyTTNfYmV5amZobjRPY2lSa1F6dlk2Wml2Y2NMZUpYazV5R2g0T05ycjdhWlQyVXRISTBpTDVMMXV4OThDVERBanFIZjNTeTlmd1N5RWR6aTlJR0JmUC1RSmZwVmF5dw?oc=5
+
+### 83. Insurance Asia 未公开名称AI产品
+
+- 来源标题：bolttech halves insurance launch times with AI
+- 产品名称状态：名称未公开
+- 产品分类：保险
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=bolttech+halves+insurance+launch+times+with+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Insurance Asia
+- 摘要：该候选涉及保险，被识别为产品发布，成熟度暂定M3。当前判断依据Insurance Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
+- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmpPa1Z4NGJSX0RyWjJ3enRUbkQyR3BrQlVrQjJkSzQxdG03SXkxT1hqQ2ZNWVZ6cGl5MkhVeENUNy1oRjhnQThhMk9BYll4ajhKa2V6RGp6aFVnLUQ3Y1dPMlRFNGM0OTdlQk5ZRkhkWFU4bjNlZ0Y3N2VfUGZqdkU1ZkY1a1ROQkE?oc=5
+
+### 84. Sycamore Company Sycamore Intelligence
+
+- 来源标题：Sycamore Company Launches Sycamore Intelligence, Bringing Proprietary AI-Powered Financial Services Tools to Salesforce-Native Platform
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Sycamore+Company+Sycamore+Intelligence%22+Sycamore+Company)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxOeU0wZE1kLTRFYS1waHZ6QnpaM0JDUS13UW1iVWcxald1djdhWlB2YkJqM2JUbC1ZOUFYclBPenlJNFA3ekVaeFVhVzg5a3paZTJDcWpLWEFFTFgyVjNiMFU4bVdGLTVkWTB3QzZiSW5nMzVNR0RmcU01QmtvZThmWGpyamFpOUJjMElXMlRJNTN3ZkRiaWdyb2R1SWNjcUlSVmg3X3RReXVlSjNRWTVMdg?oc=5
+
+### 85. MoneyAngel® AI-Powered Financial Companion
+
+- 来源标题：MoneyAngel® Launches AI-Powered Financial Companion to Bridge the Gap in Personal Wealth Planning
+- 产品名称状态：明确产品名
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22MoneyAngel%C2%AE+AI-Powered+Financial+Companion%22+MoneyAngel%C2%AE)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2NkRGxHeDl2NVUzdmc5VWFISWFIY192cDk4c1ZrVEpTT05UOUlLUW9uQ21zWDFGZ3hkcmdxbFFKQ1ZVWHNuWlFNaUpTT1lHa0QwQ1MtN0tLR3piMzlXcU91Tkhxc2dGTG5lal92NmU3WG5XdkFLVnF2Y0JWVy1jUkRCdHUweUc5SGFBSVROU05FR0hWUHZxUzI3dWF3LXRUVEs2eWxvc3NXSXRKZ2NXSmNYT0dsbl9nQXB6MA?oc=5
+
+### 86. Modern Wealth Management AI Tool
+
+- 来源标题：Modern Wealth Management Launches AI Tool To Gauge Client Confidence Across Five Planning Areas
+- 产品名称状态：描述性名称
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Modern+Wealth+Management+AI+Tool%22+Modern+Wealth+Management)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Pulse 2.0
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Pulse 2.0公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDdpeWNuSnRhaEo3Nl9LSGdBX2VzcEpnSFhDOEc4U0lmZXhJdkVDQkRUVjNaVUIwa21Od0xPQ2NkdnppOEgwb2pVUTZueHowN1p0Vm96UTFRaFBqYnFaNURvWnQ5Y2VRckdxYUc1ZUY0b1V2RUNxUGRzZFJNNXFldURPUEtVd0lQc3IwcWN5UmtFRlRPT1JGVWJUS3l6M2VyNFRKdzN6Q2tRakVCNWNpV0I3YVJjZw?oc=5
+
+### 87. FF News 未公开名称Agentic AI系统
+
+- 来源标题：Servion Selects Sagent’s Dara AI Platform to Modernize Mortgage Servicing Operations
+- 产品名称状态：名称未公开
+- 产品分类：信贷与融资
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Servion+Selects+Sagent%E2%80%99s+Dara+AI+Platform+to+Modernize+Mortgage+Servicing+Operations)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：60/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及信贷，被识别为客户部署，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
+- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxOalVPc1llaGI2RzloN1c0UXpINFRIVEd4Zm8yZmlhS3BpQWVRR3l4T0x4SHRKN0NqZFdYUWIxTzRUX09wa1NvcER6Vzk5dGJMREkwcU1TTTVFWTZRM3liOVV6ekg4SUdpMGdnZUxmaTZJcnVrTElhZkljRGFmZUtFMm1PMWg0aWk2ODJlYWotWGQ0VEljZURfLTlmcm5aSVlnbmFQVW0wZ25ULVo5MUg0WnRQOA?oc=5
+
+### 88. Kroll Global Online Safety and AI Compliance Service
+
+- 来源标题：Kroll Launches Global Online Safety and AI Compliance Service as Enforcement Accelerates Worldwide
+- 产品名称状态：明确产品名
+- 产品分类：风险合规与反欺诈
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（compliance），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Kroll+Global+Online+Safety+and+AI+Compliance+Service%22+Kroll)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Financial IT
+- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据Financial IT公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
+- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWNvRm5qd3dXclVHVm1OSE13LTR3aUtIZmc5dGVwQ2RPWTNUYTBraDZHV2hqTlFuRzBTbzUwQlRBZ3g1amlGUmtaT0FYU25tem5YOUgtUm4tcmRsWkloOFdaSkdSM3pSN2t0UzZORGhRanBJVGtTOWsyQVNjcHFXSXBZT1BxeWJwalh0YThZTXRTbWEzazduUEVKLW52T1llU2Q1WHBFMjl3R21IMDVlU3prQWI?oc=5
+
+### 89. infinitii ai Extends Its Run of Quarterly Revenue Growth and Overflow Alerts and Compliance Module
+
+- 来源标题：infinitii ai Extends Its Run of Quarterly Revenue Growth and Launches an Overflow Alerts and Compliance Module
+- 产品名称状态：明确产品名
+- 产品分类：风险合规与反欺诈
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（compliance），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22infinitii+ai+Extends+Its+Run+of+Quarterly+Revenue+Growth+and+Overflow+Alerts+and+Compliance+Module%22+infinitii+ai+Extends+Its+Run+of+Quarterly+Revenue+Growth+and)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Kalkine Media
+- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据Kalkine Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
+- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWEQyS09lVEFjLXFyZW5tUV8zbWVXNDMxd0tTbHNXUngtV0RUZEJhTXprNzdRcWNiejdCbmR4NVlWN19DU2NDMW5KbktIQ2VwWVRiSXVsNF9QOEJTNDNrU2gzTVdHcVQzd0M0SExxekdwWFhYVFN3ZWNGMTNxLWt6ZFhMRk1OYlhXYTF4bGNfTk0zZFlva0NyeVZxc3VyV19LWXJRbzdCWlZuNWRicC0tRThGbjF1U1h5SE9EU3V4QTlsb2ttZk4tS3JWUHhYOXhuOG55aXprTzNoYWl0N0pPcVB1U2U0TnQ5TDcycmM1WHN4QnBhRWRGejlzem5PQQ?oc=5
+
+### 90. Yahoo Finance 未公开名称AI产品
+
+- 来源标题：OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider
+- 产品名称状态：名称未公开
+- 产品分类：信贷与融资、其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI%2C+Amazon+Expand+AI+Partnership+With+Cyber+Models+and+%2425+Million+in+AWS+Credits%3A+Greg+Brockman+Hails+Faster+Growth+on+Bedrock+Than+Any+Other+Provider)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及信贷，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
+- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxQMURMaFc3cWViOExvcko4c1hfS2dQTzJnajJvdWs4TWlKenlVbEJyMmxvRDctZV9RWDBMYjdBZHNLb3doMGowMTR6cXI4RG5JbVhHQ1JtVzFNV3JCMzdmZlk2S2xQbFVRUUM3V1c0NXRocHpob09qdHJfcVFQdUh0cmxWV1FDTlBhLWdwaDBTMGJ3RHp6VnZpcjRFelpfMWtN?oc=5 · https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjNhMXV5enN1VUV4ZmdqRHUwbFJmYWdLbWRteEEteWJxMFBUc25RMTZXa0pmNWtucEI0WjlXV0M0UlZMNGJXZzVlRS1VLWRNenNmQ2FHM0Jqd2tkLXdqUXVVZ0dUMzIzU19CNU5HcUNUNzAxVjJfLWg1XzlfM3pMRGRFOHVVNTNIRHRCMDZhcFhyWWl5VlE?oc=5 · https://news.google.com/rss/articles/CBMinwFBVV95cUxPbW9NRDFHX2dsakUtOEUtbGNmT0dRakJudEFhNGNLZUE1VmkwTl8zaWNiLXdSOXFsUmdqWWlqeHZBZEpHT25nM0I1MEFPaEFXcEFpLVJ4U0Y4ZzVzUjVGVjJndHZWRFNaNHBTU0hZTzkxUU83QmpVRlhkR3RCbVpyNDR6RlhQTkNKcmczSS10NEtOcVhPSTVMOFZZWnM2eGM?oc=5
+
+### 91. Yahoo! Finance Canada 未公开名称AI产品
+
+- 来源标题：Bell brings Google AI subscriptions to its customers, with exclusive savings
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Bell+brings+Google+AI+subscriptions+to+its+customers%2C+with+exclusive+savings)
+- 官方地址：[https://www.ubs.com/](https://www.ubs.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Yahoo! Finance Canada
+- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo! Finance Canada公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxNbERtVmNqcXN3SWlMZHNaZTgxa3k0ZkhFbXI4NlM1OXV5Q2sxNjlWYlFpTjFjM3ZXeGFBT0NRanlyQW9hMW1KWXBENVVRYkdhOTg4Vkh1SzlMSkVrSEJkejVPSWRwZEoxcTZJVnotRzFUclY0bUY4ODlwMG1YRkVRNUlPQkxSUWFDdXBHNQ?oc=5 · https://news.google.com/rss/articles/CBMi8wFBVV95cUxOLUlWRS1PY19WX3ExbDFNZTVZNUJEQ0lfYkpYSy13dWgySEhNTzBpTFNHR0FuMlVidTZqNWJiaGdBdWdSdC10MEJ3dXlmZC1hUWU1SEk5QS1VTmNzN1dnNk1xNmZjQjAwTlN4VmUtOWVfSHFWSEtZMXkyZGVnSjVaSzBEdWdnUEYtNmZnTjdfQmZxSGZxaUpjWTlSbUZhQXhVSFNqbXcwM0FMX3lLS19MZGZuYTZsbmZHYVNfXzB0ZURoVmJ0dGdZNDk4azlOSlhMbHNKbklCd1oydHVScWVGUGloWlZkbzZtd1JXOE51MUZESjg?oc=5
+
+### 92. Google medical AI model MedGemma 2
+
+- 来源标题：Google says MedGemma 2 AI model now widely available (GOOG:NASDAQ)
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+medical+AI+model+MedGemma+2%22+Google)
+- 官方地址：[https://www.nasdaq.com/](https://www.nasdaq.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Seeking Alpha
+- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Seeking Alpha公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEY0Z1lxdWkwaGdmcTdreUZ5U25JRVYzQ2FrOWpQSHpZRkxWMjc2YnM1bDY2dzlHcG9qWkdMVkVOcFlyMzdlb3o3VFR1ZzNETEw0cVUwcENDdFRySTZyZ2hQMlBKWF92eDFhaWd4M2t4SjF1UnoxdHVmYUZwNnIwNzE1MkZscURRdGJmRTFSVFM5YTdw?oc=5 · https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0JJQWJhd1pDcndad2k0eVp6VjZONXlLVkhjRjQ2eDVYcDJZekN2RzRVcjl2RlhfQkNnazRQTXNHY3J0NGJDUlYwZll4VmNsNUVHcURvVVRzTUs0SmhCNC12bldlb3dvUThBNExiSGNOZGNuQ1hmNllaWGs3TnZPeVlBb2xzMGZ1OUxydmVQbC1jb28?oc=5 · https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2pQOG9wUl9UY3JfNUFZWjlDVHFXU1I5YlFEME1lTk1velFCc2VmYjllSU5ublR0N3NkQ20wSHpjT0JUd2J5YWYzUVVIU05seGtDSVFwbDBrN1pUOF9laXNVZGI1SUtrZHE1a0pPbjFOQnl2aDZqNU1wYU5zV3Q2VjJtZHFyU0Z2T243eW9ZYW5hWkU5QUV4VFhaVnk1eFJwNGE0S1BFSzlkQzJWdm9XNWtPR3hSdw?oc=5
+
+### 93. The Observer 未公开名称AI产品
+
+- 来源标题：The latest outage: Everything? Disruptions with Microsoft, Chase Bank, flight systems and more leave students skeptical on AI Integration
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank、integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=The+latest+outage%3A+Everything%3F+Disruptions+with+Microsoft%2C+Chase+Bank%2C+flight+systems+and+more+leave+students+skeptical+on+AI+Integration)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：60/100；审核状态：needs_review
+- 发布者：The Observer
+- 摘要：该候选涉及银行业务，被识别为客户部署，成熟度暂定M3。当前判断依据The Observer公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVGJBcC1mbGdlQzhGX28xNEJfdy14dXhySUF0N1loeTRFTDZtTHptQktiQzMtcGxGZHBDX28temhsQ25kanFSZlNHcHltRENxZ1RNZnc2TGstSHJHMVN3YzhNMHhBcU9GUTZWZ1VEb3VMbzV0X2JPbWpjdVdMeWRtcG9iZ1ZldkNjbnlaV1VjY0JZQk9ndTRYZjlKQWV4NFU4VHRQejJsLVRvUXU2eTJMYnlNNXhSYjZXYXhhanVidVNRb1puMjk1ckhUTnB1SnhHOEVLRVgwdlBUbGU2cUszZE8wamROcFVIZHlZN0J0WG9RY25lcTdjUUtNVDNadw?oc=5
+
+### 94. Tech Review Africa 未公开名称AI产品
+
+- 来源标题：Rwanda holds talks with Alibaba Philanthropy on fintech, cloud computing and AI collaboration
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Rwanda+holds+talks+with+Alibaba+Philanthropy+on+fintech%2C+cloud+computing+and+AI+collaboration)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Tech Review Africa
+- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Tech Review Africa公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWZCdEpvZ1lPZmktN1BYQ3Y2SkNoNzFkdkFSdXJRQkt5bldULWVCT3pCcUM1eXJ4aE9qLVQ4Y0tNTUI5dWN0SWxyVF8zempBTnFwT21weUdvVmQ1TUZjSGNVc2dMTFE3OXVPU0hCWUw5Yk1qVWZJZ2FLQms3UW5pUkd3QWNpSTZQQ2VUZWtMSDc3MXJJWkJWdFNuYkwzQllqRGJwUy1nOGVkQzlYZnVPRm1leEIyWmZDSTEzN3I0emdMaFpVRjlKNDF6aw?oc=5
+
+### 95. Investing.com 未公开名称AI产品
+
+- 来源标题：Baseten raises $3 billion at $30 billion valuation to scale AI inference - Bloomberg
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Baseten+raises+%243+billion+at+%2430+billion+valuation+to+scale+AI+inference+-+Bloomberg)
+- 官方地址：[https://www.bloomberg.com/](https://www.bloomberg.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Investing.com
+- 摘要：该候选涉及金融机构，被识别为规模化应用，成熟度暂定M5。当前判断依据Investing.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlEzUmNGY1pyYVlHWXhCZ254VF9CU2dDU0FsLW0yTFViSTdyRVZOc1lrSW81NHUtcVRoUnF1UERHNEstZXVkU3d4aGhVYkdhSEp3NVFtTEpTdm9qdEs2RWV6eFNTWmRSN0IxdDhkWUJtLXMwdnVhWkV1M09jNjFDaWt5NzMzSzlTZTVlNGxETlk5VVQ0Tmk0bjJ6NkJDeUlSRFBYUTVSZGZtdVhBUUotUkwyVm5IZ2xpMHVmM1hOcDNvbDROUDBOb08zMWgwWTZJeGxJLWlKNXRLZUE?oc=5
+
+### 96. Cities Today 未公开名称AI产品
+
+- 来源标题：How cities can scale AI for climate action after COP31
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=How+cities+can+scale+AI+for+climate+action+after+COP31)
+- 官方地址：[https://www.citi.com/](https://www.citi.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Cities Today
+- 摘要：该候选涉及金融机构，被识别为规模化应用，成熟度暂定M5。当前判断依据Cities Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEZCRk9BeE9ha2dOQVZ5RmdjR0Z1b25WbVFNQUVFdG4wNXpRbUxJWmhpdEFzeFU3V0xGb2tESW1Vc0Vic3RfbDg4Z0tDVC1Udl9pMGphYmxwZ2xORmhOcGZFSXpyQ2o1eXZSZDVuNU5vZDl4d3BOcGNyTGxVOXVvUG1faktuaUE?oc=5
+
+### 97. Axios 未公开名称AI产品
+
+- 来源标题：Exclusive: Antidote Health raises $200M to scale AI-powered health insurance
+- 产品名称状态：名称未公开
+- 产品分类：保险
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Exclusive%3A+Antidote+Health+raises+%24200M+to+scale+AI-powered+health+insurance)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：60/100；审核状态：needs_review
+- 发布者：Axios
+- 摘要：该候选涉及保险，被识别为规模化应用，成熟度暂定M5。当前判断依据Axios公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
+- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFROZThrUy1tZ0ZNUk9oSTJfQ0pYWW9LQzV1YTItWGFPRW9EVnJ1eFAxT2p1WmlGQmR6TnppYUtWc181SFN0RnRTMjN4cWxicTBfcVdSTU5pSW9mN095OTQ2cGFrNVBKRHRuRXQ3Q0tjeGJRT0pfWkJjRWNVYW0ybTFHNVVTYVdPM2thZDZTWHUySWZ0MWE3b20xWndYaWs?oc=5
+
+### 98. Binance All Finance on Binance
+
+- 来源标题：Binance unveils 'All Finance on Binance' at Blockchain Week 2026, setting out its vision for a global, AI-powered financial platform
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Binance+All+Finance+on+Binance%22+Binance)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：60/100；审核状态：needs_review
+- 发布者：The South African
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据The South African公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSEhJd1hwOFlwb3h3dm9oTWd4SWRZQzAzXzZFR0NjVUl2OFB4cHRZMDZNR2RnUDZkbEV5Znk1WV9fNkFJNkY1NG5makZ6aDZJdnN1akhQRUpYY2FRRHZyRU9MRGZ3TmtUUUVDbjBqNkJKMzNjbTZsd2l1QlFOeUpJNXhUbmRqNDVDN3JvS1p1cXlWalpvVjRyU2ZFbGE4dk45NUxIVlBHWFdkLUdnclpwSlZMRkEzZXFtRVZvRmY5M3l2VmhzRlRDbW00U1lvSjlKY3luYjZwNWpqd0JMT1pFRHNHd3JhUzUxd1dKdjRZZnpsOVdKRFUzOE5lT2VvRm8?oc=5
+
+### 99. Crypto Briefing 未公开名称AI产品
+
+- 来源标题：Morpho Midnight goes live on Robinhood Chain with fixed-rate lending
+- 产品名称状态：名称未公开
+- 产品分类：信贷与融资
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Morpho+Midnight+goes+live+on+Robinhood+Chain+with+fixed-rate+lending)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：58/100；审核状态：needs_review
+- 发布者：Crypto Briefing
+- 摘要：该候选涉及金融机构、信贷，被识别为客户部署，成熟度暂定M3。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
+- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMickFVX3lxTE9yNVJUQndKcWNoRzRsOVlBYVo2SzU3ZWsydkM5cC0wQlNHb3daSkRWYzFUOVo2eWFjUVNUSHcwLW5UaDB5VmVhS3BvMkpCR1g4VzZuaGJtSDlidnVmRVZqa2hCWnM0YmRTMXpMdDJhRmNHdw?oc=5
+
+### 100. Finance Magnates 未公开名称AI产品
+
+- 来源标题：Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Revolut+Moves+9+Million+French+Customers+to+Its+New+Local+Bank+in+Six+Hours)
+- 官方地址：[https://www.revolut.com/](https://www.revolut.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：58/100；审核状态：needs_review
+- 发布者：Finance Magnates
+- 摘要：该候选涉及银行业务、金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据Finance Magnates公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMitwFBVV95cUxNSURCTFZCX0pqNzg4anNBd3kxREhmemNSQUcxakQwelUzLWJtUGlaN1VaQ0tQMmd5ZFR0WFpKN0YxYkRsMkNYRjJQcXc2RFJEVlotMkNrZjAtX0Rna25FTGQ4S2hDV0tHOWpTM0NEMWZfX2hBZFJsRXc0SFc4VVZmSUJralI0SHl5WHk2Slh2aHYyY3NmcHFvVWJEYW55cDBCcE5XbGN5N1lGeVJRX09ETlNMQ3VKUlE?oc=5
+
+### 101. FF News 未公开名称AI产品
+
+- 来源标题：N26 and Mastercard Extend Strategic Alliance to Scale European Digital Banking to 15 Million Cards
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=N26+and+Mastercard+Extend+Strategic+Alliance+to+Scale+European+Digital+Banking+to+15+Million+Cards)
+- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：58/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及银行业务、金融机构，被识别为规模化应用，成熟度暂定M5。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivwFBVV95cUxNeF9ZUlUxbFJ5MVJwcktKZ1RkMWNKdTBqTjZhT29ZSUxaVHhYZGZzbkl3Ml9sMEZoa01HMC0zSGxhaFdYNVNqVXVIa01MbVNxMVo3YUh4YThCc1JxU0pfQ3Z5cXpkdWZNMTE5cUIxRFlfLWoyTG5raFB2UUVOOUU3dkVNZ1lkMHFwT3A1ZGRpaDJQM0JZWHplRjdJR2preVZOc1U3S3pUTGd5TXZJNjBac2E5M19IWFJRWk9iNWZ0NA?oc=5
+
+### 102. TOKENPOST 未公开名称AI产品
+
+- 来源标题：Wrapped XRP Becomes Available on Solana Through Hex Trust, LayerZero Integration
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Wrapped+XRP+Becomes+Available+on+Solana+Through+Hex+Trust%2C+LayerZero+Integration)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：44/100；审核状态：needs_review
+- 发布者：TOKENPOST
+- 摘要：该候选涉及金融科技，被识别为客户部署，成熟度暂定M3。当前判断依据TOKENPOST公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lb09xTGxWeUdJWGctdmhZbGV1RVdzSGhnRzUwV1l2d2VBcldpNlJQQWVSWTN6SUFSbWNQMW9rVlVSZHJuTldpejdaOEJwTmkxbl96QTM2bU54XzA?oc=5
+
+### 103. Salesforce ChatGPTforce
+
+- 来源标题：Salesforce and OpenAI launch ChatGPTforce integration for CRM workflows
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+ChatGPTforce%22+Salesforce)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：44/100；审核状态：needs_review
+- 发布者：TechGig
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据TechGig公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0c3LTY3b0NaOGNiVTlVYjlFWnJxZ0pPT0U4SjMwSjRfLTh2akNXS0VhbjdJOXJmci1yckVLTlBwbVRidzV0bnZ4ampOc1BRTVJleUdENFhnTVIzeVlUOXoxY1RiZUlFc2NRVkdONnBKS3I4UFF3WFZIRnFwalZObDRPMW1PTjVWTUxwTTJCdC1zblpMNFhycDBUb29kNTZucFVwbzZBdThsd2YtZmfSAbMBQVVfeXFMT0hkd3dhTnc2LTBVeXYySldvdnViNFhkSFNRV0x4TEVJZnFncUZoSWNyeHI5dEZ1eGNQaFFRQ1NOOTA0YWYwbi0wUXMwTEVsaUVxR1RBZjVuWWJQbHNIcDdtZFlqS0RYWmdJYWU0Uy1xTVo5YlZETjh2MzNfOXVKblJSMjk5ZjVmZ01NaERkeXlxRWlRVlY4bE42Q0J4VjlheXVDb0RNOUQ2RVR6X3BIamRmZ28?oc=5 · https://news.google.com/rss/articles/CBMixwFBVV95cUxPcHFhdThROXAxRGZhV1FJOWpJWHlqMlBtTkNad2c1Y1R2R3JCUlc2YVFQQ0xacFA2aXdYMEVZSjAxTU13NFNNR2RaNHNmeGJ3MUJSODRUZHg5UFY5eFNKZnlrNWFPbVprSk9IREgyRTZKRjhDS1JQY0wxclh1UDEwWUkwN1JZQ1VtcVo4cDJLRE1tb3dTU2k2dVJmd1p2VXVGMUtXeDRqMjZqVEpJdVo3bkFhYnh2WXZKaXVNSDdCMW5hOTlhWHdV?oc=5 · https://news.google.com/rss/articles/CBMikAFBVV95cUxOR21sSFZRZ3djNUI2QXhRa2hfaTFuanBlQWV3bWdKT0RINGtiT3ZwWHI3elN6dENMUHR0YjloLVBmcF85T3dIZ0xoR3k1VkZlUEJMUy1YSDdoVTdfNU9vbXdNNFhmeDRPNF9WZFgwVlV5YTROcHZRT05GTy1aRXExVF9jbUR0NGxkTlpQRHZBZTQ?oc=5 · https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGp0MVhyejRVb2pyUkZ0VHU3YzJVd0RUODR3ZDgwRjQ5S3RwLTltdTBKNkJQNDlFZFJkSW03V0kwSDBkMG5DQlpmaVpQQVUyVUV6Sy1LMWxfM2FTdVBueDJfaTdDUnQ2SHZhMnMxU08zZEc3UFR3LWx5MXlQcHlCNGVBXzhLb3pzVy05LVZLbkVzb1B3WXV2S0ZR?oc=5
+
+### 104. AccountsIQ Group AI Connectors for Claude and ChatGPT
+
+- 来源标题：AccountsIQ Group Launches AI Connectors for Claude and ChatGPT to Transform Financial Insights
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22AccountsIQ+Group+AI+Connectors+for+Claude+and+ChatGPT%22+AccountsIQ+Group)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：FF News
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxQbzIwcTRyZkJVSGoxMU9OM0FtV3VtcGc3cEM3YzlOV1BVT3VRSTBmb2w2d1BLTzBfM3lpV3VlVUR3UXRwVjVuRWVkdmRnOVZPbFRVbFdLZjc4OXdPLVZ2R2JEaVZEdHFVVHRpdlFHMGw1V0dCdE14cGpxRmdmV3hGMUh4VEU1WWdXQWs0bFZIN0RaeTV4d1kzNWZOSmtUUnRSeFhCb1BralN0WGZuNmc1OGowdw?oc=5
+
+### 105. The Next Web 未公开名称AI产品
+
+- 来源标题：Method Security raises $140M at a $1.4B valuation to scale AI cyber defence
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Method+Security+raises+%24140M+at+a+%241.4B+valuation+to+scale+AI+cyber+defence)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The Next Web
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据The Next Web公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxPWV9aR1UwY0N1amRaVkwzX1FNLXEzMW4yVi1CbC1BWVhWRGRVREcwanVFVFJtYkxMU2N3bk4zVmdkNDRuRzBMMk1oME91WGtHYjdLdC1tRzI5X0k3V05tMXBoLVZxbnNUNDRSZDVMcDdLRlRva0hYam0zcGgxdEMxZXRvQzI4NkZVN0Jza2VTTEVfdw?oc=5
+
+### 106. Digit Foundry 10 Free Browser-Based SEO and AI Search Tools
+
+- 来源标题：Digit Foundry Launches 10 Free Browser-Based SEO and AI Search Tools to Boost Google and ChatGPT Visibility
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Digit+Foundry+10+Free+Browser-Based+SEO+and+AI+Search+Tools%22+Digit+Foundry)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：IndyStar
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据IndyStar公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeGdPUTVwQVN3UXg5TVA5N3B1TXQxNENqZndVZ1RvLTVtNjZ1WUJEaGtTQmp0X0xuRlcwVXIwMWxNcWdUTFE5eEJrVFR4WHc5WHA1N2U4cTlhMXA5S096YjR2Qno4am5uaGcxUE5RbFFlMTA5UWgwVEpFWFJBeGQ3VzNjMmFZNXNYSmUtbjlYX2JKemRxbzNJWWc2VzNEb3UwV0l4ZE8xR2xtLXkzcDc4dTlkVjYzY2U4ZDN5Q1pZNkRnR0oyMVVCNG9fallBLWpDMkZqNTgxME1nZUEtMkhwVk1lR1NYNEl5cVRWU2FuOExuQQ?oc=5
+
+### 107. Amazon to 未公开名称AI产品
+
+- 来源标题：Amazon to deploy faster AI chip that competes with Cerebras
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+to+deploy+faster+AI+chip+that+competes+with+Cerebras)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The Seattle Times
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据The Seattle Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0plbHF5RkZvbzNEMndWWUJvUVBVTHN6dGtQbkYzaTdDZy1UR1NDY0JsRS1nNVVnamw0ZVJDZGhTSGZaT0FsT2hHaTk0d2RqMUVOSV9vX3RQbVl0RmZaR0pWUU96RlZzYXo0OEdtVVFyUUNWSnF3SDQtRUJGTGQxY1UzeGlBZVpFM1lpXzVYYmxOYldDdlpjc2RDZ2hBaFE?oc=5
+
+### 108. TradingView 未公开名称AI产品
+
+- 来源标题：Dell Stock Rises as Nvidia Partnership Gets a New AI Upgrade
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Dell+Stock+Rises+as+Nvidia+Partnership+Gets+a+New+AI+Upgrade)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：TradingView
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据TradingView公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE4dlVmUDNrempRS2hmZWQ5ak9HZ0d3R0pYU3EyTFIxU0FOY01CUWdXQTlvMnE0NWRUSzgyVmtIaWpDeHFMWjFWdWotSmxvSU0xYUVxamNlRWVSOEU0MHBXeVNLb210bjk0VFBfWkx2ZXlxVHUtcFYyVFJQcTNTSTFmY2RYSVdZaGhJSVB0RGxCYjNvTVZhamtYT3pHei05Y3h1Z2RPbXpPZ09zWnE1RnJ2WTJnSWR3aUFtcw?oc=5
+
+### 109. Google Favorites in Its AI Search
+
+- 来源标题：Google Rolls Out Favorites in Its AI Search
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+Favorites+in+Its+AI+Search%22+Google)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Brief IA
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Brief IA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHV5eVhIZm0zdTZESFBWN2tudmNXVGlQUVg2d0owejZqcGNRRXhJVjRSZzVXcVVyaFVuRkh1UHdkX29HNzg0TjdlaGU3QTJ0MTNOYlJ5S1NseVN4MU04dUZXQUxCRDQ1bGlTLUhPTmx0R3gtS0JxZkptRjF2SWpGWFhNQQ?oc=5 · https://news.google.com/rss/articles/CBMidkFVX3lxTE1uU2N1d19ieGVlcm1wMkhUU1QwNGJpbDBUaUUxYkxOZ2E2anZzUExSb3ZGakwxOUNiTHFiQnhudnN0OWFzVjIteUp4ZlhZWTVudVozc3QtSmVwamRMYXFoQXlITUJ5ZGxFOTBrdzJsLUI1SkEyc1E?oc=5
+
+### 110. BBVA 未公开名称AI产品
+
+- 来源标题：Onur Genç: “AI is a huge opportunity to add more value to our customers through even more personalized and proactive services”
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Onur+Gen%C3%A7%3A+%E2%80%9CAI+is+a+huge+opportunity+to+add+more+value+to+our+customers+through+even+more+personalized+and+proactive+services%E2%80%9D)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：BBVA
+- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据BBVA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZTJxdkJRMTk0YU1GaFRMX2pnSjlQMGZRbk5lNHQ4UV9weGZ5WU9XMk1KMzhqVTZJaG5iZUkyMFlmeFdCZ3FXYkhLblNIcUxQYmRZX19UMjJERGFheFlZc0ozZm9BQVVqbTAzMDZoU2xRbXZlZE9PV1BuV1pHZl9YMG9sMDJpZ01UMkxSYW5nbHpabjNtSkQ5ME45Zm8zMDlOZU03UkItWEhfR3Z3RXZOdEM1YWRnSjdCQVdyVU5FMlpxdFR5VUxSSEtxX2pOYWUtVEVvN2F2SzY4cUFvYnl5emRSTEp5YlpQWEhieDViM1Q?oc=5
+
+### 111. The New Stack 未公开名称AI产品
+
+- 来源标题：OpenAI tested six AI models for safety — every one performed better in production
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+tested+six+AI+models+for+safety+%E2%80%94+every+one+performed+better+in+production)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The New Stack
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据The New Stack公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZZ1RPUm84NWtHRUdYRUQwcW5QUVdGSWlBelVGS0FuSjdjajdwQ3V1UEhudzZScFhyUWJ5aW9JcmVYaDF2LXA3YldPbW4yUWpXb0hmd1JsMU90akM2QlE3MEJn?oc=5
+
+### 112. OpenAI, Anthropic, Google and Apple warn world to 未公开名称AI产品
+
+- 来源标题：OpenAI, Anthropic, Google and Apple warn world to adopt advanced encryption as AI advances: ‘Do not ignore this’
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI%2C+Anthropic%2C+Google+and+Apple+warn+world+to+adopt+advanced+encryption+as+AI+advances%3A+%E2%80%98Do+not+ignore+this%E2%80%99)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：New York Post
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据New York Post公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0x5ZGVRcldXb1VFcTJfU0RQSEZOWUFOTGpTZnRmeElqLWx4NHZZSm5ZdTRPUFlTa1d5bXo5WkZTVzZuT3VCUnlPTjdNR0dfeDFrVWFSRU5QWk9nOXBVd1ZEdHRrU3lFakwzaG5MeVUxS1JmNTJxWGRFWGVqbXBGUmpxd2NwRXlKOE9LeVRnSzVVaVN6bnJJTWhWNFZCOTlDaEpiVkFMSWpWQVlXWVJKUzlJVWdSTmNqVE9Nb01WcG9DZw?oc=5
+
+### 113. Small Business Trends 未公开名称AI产品
+
+- 来源标题：OpenAI and Salesforce Expand Partnership to Bring AI Workflows to ChatGPT and Slack
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+and+Salesforce+Expand+Partnership+to+Bring+AI+Workflows+to+ChatGPT+and+Slack)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Small Business Trends
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Small Business Trends公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHBWM2V6ZjFpY3pOOWQ0c2RBWVN3cGQ1ZmRDSndkNHFxaXJLRFdwX3dWYXJEWTFWZUFRcDB3VzlqaS1JY1dRa1JRd0pYUklaLUxzTDZmRlJsMUlmUDJhYmhHazVXZWtIMzNZWnY0eXRoV0tEUHA0dVZfRnRIdHF1NFV6Y1BjUndMLTRlUDlOUlpiMzBqZWZNVmpRMS1YOU1hT0M3ODZhZXpJWXQtZ3lCVw?oc=5
+
+### 114. JD Sports 未公开名称AI产品
+
+- 来源标题：JD Sports Partners With OpenAI to Power AI Shopping Assistant
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=JD+Sports+Partners+With+OpenAI+to+Power+AI+Shopping+Assistant)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Modaes
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Modaes公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3lDcVFhNmY2T1pyWHRFbnZSX3N1LXpkckExMlp2OTF5Xzdoa3BiUzEyRlJGV0Z5TXZkQnhEaHNuLUN4dnZuZkJxRm1jM2MxRTBidG1jb05hUHFkS1pzVURyRTlka0hJdVNJamlwR19kTTc0MGQzM01mLVl0ZDVYWVV0aEZvX3lQa2diaGdBemZ3dkRTZ1UyRUttaXFrWWd3RmV0YXdhMHZRb2RhS045UmF5MnZWcjhXbUpvOU5vREc?oc=5
+
+### 115. NeoTeo 未公开名称AI产品
+
+- 来源标题：OpenAI business AI adoption: what 3.5x measures
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+business+AI+adoption%3A+what+3.5x+measures)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：NeoTeo
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据NeoTeo公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTE1jN0hjOVV3VzlZY0tDcWtFcl9lMjVrbktGb3U5RV95bXpXcGxzN1lXT0tjdlNSWjhnclpnMjBBWXBoR0RXdXZuUU5TYWxFNlY4anM5X1VUY2Z2ZFIteXhrYy1CdHEyM0tCQkZoZnFJUjNWSkJVc1ZPczIzNA?oc=5
+
+### 116. Reuters 未公开名称AI产品
+
+- 来源标题：Anthropic to launch applied frontier AI lab in India in early 2027
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Anthropic+to+launch+applied+frontier+AI+lab+in+India+in+early+2027)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Reuters
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Reuters公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5
+
+### 117. Google Pillowfort
+
+- 来源标题：Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+Pillowfort%22+Google)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：SiliconANGLE
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据SiliconANGLE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEt0OXFXQzFPXzFtX1RVck1kcy1vRWI5R0U2Y0llSXpvT2xrRkV3R3dKeGM2bDM2Q3Z6cDVrVWlsX3hOaHE0LUk1MEpsVEpxd1VTYUMyUWpYUnhiUmZoNXF1cWFQMFJKR1hoeEU0ZDZfcnVYd01rNjZIMDBQVXFRakZvbzE1djhfM2pNVE9SUGxSbk9zVjJyTVRUUGRHQmhhLTItWUxqRUkwMklvMVZJWnpJSllKbWhOWGc?oc=5 · https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUExsSVJjb2VHbnAwcE9BRmI5VHRNWUs0cDRoeU5pVDR2TXpzM1JiRVdQd09ld3o3QU54U0FtVVg0X2RrVF9YbWluQk5DUTN3Z3FoamgxSjdhWFBhdXpmUkdfSFBxSkRRM1VXM2VUYmN5eTFfTmRhTHpRZWFYcUszUkVDbzlBSVdrd1VtUXVaV0llQ014UXVmNURkdHFua0l0NTUxZmhrb1dZSUx6QUhqZnpMSEF1SnBSSTZZMTZGNzNCV2lSNHhZOGJZR3ZBRU5DOGQ4Y3lEMmZtNnhzYTduLWxjRGQzaUdmN3c?oc=5 · https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkZtcUtaeHRwcm42VEsyejVfWk1DSnNqcVdIWnFoejBoMUY2Y1lCdUNiMlBxYVZmd3FiZDZNdlpXclpZMXEtQzZvaWxVcFhybjh6cjltWVB5bDNzZHV3V1h2Uk83T2NLWFJ4eGNVRTJrNnpzX1ZTeHQ3UEFtWkFkYnQtc2NlX0xNZXNnQklqb0NSOXl4TWJJempSY2J1b19TdzdBRUh1UQ?oc=5
+
+### 118. UC Berkeley Haas News 未公开名称AI产品
+
+- 来源标题：Google and four leading business schools launch the AI in education observatory to rethink learning in the age of AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Google+and+four+leading+business+schools+launch+the+AI+in+education+observatory+to+rethink+learning+in+the+age+of+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：UC Berkeley Haas News
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据UC Berkeley Haas News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0daeC00Q2N2RzV1U1dFTjk4d2xtbExDV0hKOGlJV1daMXhjRnRRcmRRMVRQTno0eF9yLVBEMFZMT3RvYTJ0aEljYll3djU0ZXpqNzZlcmhndkRqYjdkUXFUMkJPcU5FcEVqc2RnT1VQaFFCckJIQ3BjZE9sdDF1YzZBOEV0M2tuNlRwZS1iVXQ1U0I1aFBNUWZhNkVabDdISVowaWJEaW9lX1RfOUVUTlpldGtnRHJCWjNCZjc0SXF5Y2lwMTQ5MlBWMDZHaDdma00wQXVzaWxzeWhIVE1JZ3dBZklRbzg?oc=5
+
+### 119. Google MedGemma 2
+
+- 来源标题：Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+MedGemma+2%22+Google)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The Decoder
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据The Decoder公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2ZlSjhxbnUxYWJwOHpXUmY1cGs5ZzRZME9ybHVGdGFpRkU0R0k4b0dzSUhDUFRnUDBiQU5oNDZWNVZ4RjVCMTQ5WmI5dS1MSnREX0ZreVR2THBHbEZNT3RuekJVUFJEb3JGT1lhdTFmRWRVT3otc3JYalZCN2xMV0JLUTZPNUNGZUFtNTlzZ2ZZZmJCWk9TTWlack9Ud1pzdkxTOElsY2RGZkRQclZEdVltSUxPci00VTNTNUE0OGk0Zw?oc=5 · https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlRWendQNWIydlhsV05GTlBoT25SNHgwWHNCSmprZTlfVENrc0lPYjVPVUoteWJSU3hRdkNpeEM2VXpDUFZvWEc1Y0ZreUNEZC00Tmg1em5PMGw5M1h2VTNoQzNfY0h3d25yWVVlQ052c3Fia29kREJVLXhiWUlsOWJjRlo4ODBGZERyZQ?oc=5 · https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbDdJaUc3S2h6MUpob091QVBhQUlWa0FpVUtfQmZiZDNTbW1VcWpOT19sd24zWXl4QVZfLWZRSlpzRlhjbUJnc0xwMHYya0VOUXdTdFRxTGY3ZjhSMlVMRWRxRks3b05EdUdGVkpLMHgzZnhwcWpJWEhMeWt5Qlk?oc=5 · https://news.google.com/rss/articles/CBMidkFVX3lxTE44RHBtUDV5dGxDekxPZ1pMaEx3VEhKU0hDbHlhcGp2ZUJoMnNVU1VWMDUweG51bTl4NDh3UVVGNk85RERwYlFYdzQ0ODMzay1IZ0lyQWFfSWNJSEpRZ0xIR0lRWkMzQTUxQW9vbEVfNzh3UUVNUEE?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2ZKdmdvVjhpTTJYVkxhTkZlMGx2OWxPOEdEWUpfTlZCSk90OFN4TEpFb0g5NDBwX2Fsdk9BT1Zadm55M1cwVU5tRE1jWVpXcVdRV2Y1TGlvX1lvZ1V0RUpQMWowRmhaWmdaN1dsY1lOSzRSRkRObzhoVWU4ampneW9xemdSYVp6aHBQZG95RQ?oc=5
+
+### 120. Redwood City Pulse 未公开名称AI产品
+
+- 来源标题：Parents sue Google over ‘coerced’ AI product integration in schools
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Parents+sue+Google+over+%E2%80%98coerced%E2%80%99+AI+product+integration+in+schools)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Redwood City Pulse
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Redwood City Pulse公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxNTW1JZDBFMk1MTWhjWS01cngzNjRmSEtuMzlLWElseEZLRDdVV2FBc0hvQXdsNFppQ2JVb09Cc0l5M3B2ck92VmVSTGdYUFBoLXY0U2JJYjlkVXJXUDFCNDV0b0Y1NzdkNGtQRE9OY0VxNVMzYlFqS3JNRTRBVVFlQm9QdGRUdVhtQ3YzVFdvQkk1NW1EQ0FTZjNnd29NZ3BRRmtFY1dlNmprS21ZTkhDOVRhYw?oc=5
+
+### 121. Google AI game dev tool called Pillowfort
+
+- 来源标题：Google unveils new AI game dev tool called Pillowfort
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+AI+game+dev+tool+called+Pillowfort%22+Google)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Game Developer
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Game Developer公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0JOcV91MlVweGJiRnNjSk1JZ3lzVFlDWU01N3N4c184ZjY5em9DcmpBek8wMWJueGlyNjRmaDRnVXVEWF9TZDUtRzFqVmk4ZG11MDRObGpCVF8zUTlrYzlHMm9hd2w2RHpLT01pUkhTakhLdVFQT3V5YjJJbFZ1WWFzVUtnUUVpTlh6Ymd3Vnp3MDhycEVkVmg2cWZCUHphLWZyd05n?oc=5
+
+### 122. Google Labs Pillowfort
+
+- 来源标题：Google Labs Launches Pillowfort, an AI Game Builder Built With Monument Valley's Ustwo
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+Labs+Pillowfort%22+Google+Labs)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：BigGo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE42dF9zTW5OSWt1VEU0SWdKYUhqdzdsZzhWZ0NJNXdGY2p2d05oQk84cUdXXzR1clIzMUpoQUl0RGR6eHVJaXNqdXZmQTM3N2Rpa1FJN2txdE5MMUJ2NFNmZHFSYUVXbks3VHkyalN1Q1RJUDI2ZEE?oc=5
+
+### 123. Google MedGemma 2
+
+- 来源标题：Google Unveils MedGemma 2, Its Most Powerful Health AI
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+MedGemma+2%22+Google)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：SQ Magazine
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据SQ Magazine公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMidEFVX3lxTE10dUN6R1dJcGhhLWNkbnhWVTF5bG95bUFfZG55N3VFcWZyUXFiODVMdDZwanIwM014NVV6ZFNGRXlNREdQYk5FMmpMd2xlVGpyeVdLcVdjVXprdFc5cU9OdnNyR1dBYTViS3BYQmF2Q3RpY3Nl?oc=5
+
+### 124. BleepingComputer 未公开名称AI产品
+
+- 来源标题：Zero-Click attacks in Microsoft 365 Copilot enabled data theft
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Zero-Click+attacks+in+Microsoft+365+Copilot+enabled+data+theft)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：BleepingComputer
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据BleepingComputer公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFJ1djliTGNIVGhsNF80RHZ5bWZBemMwelJvYkYxQlFnNmc3RFhmblF5QmpQaHRMWnVDLXBheUNZSjZFcFJhcTFSb0RrTk9Gc3JERzZHV0MzZmFOanVZY2FaQ0JBR243M1ExQ2xPZmVSdUxfNGk3TlZLa3ZkVmJyN2l1SlA2QTZLdDdsRC1IaEI3V3FIWHNlckRSQmc2dWZzQVNfbDNlcTRQdXNNUWVV?oc=5 · https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFU0TGVwdnRTRW4tZVh2NEVFT2ZUSFNxcTl5dHFDTU9kVzBUSXlzaFlMMVF0cGVkOWh1djFYa1V4MmtGRGx0YktEMmpHdm0yaUxkd1YtWU5WTW1kZUpWR05XZXpUcDVCSzk0RTdON3lweWRralVFY3lfZXF6czdLRGVtei00UXdPengyZlQ0V2hiV0k?oc=5 · https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2NvWHVwQVB0VHlDNS12bDRVQjFESHo4aEpCMlRCZGo5VXpLYjljZVNpOUdVRU00a1J3V2NrRnBRWUhaRk9nTEVUa29XVWtBaXE2cEFOdDBKOHVSOFRYUFlfdkctT1NrSEhxZkNTU1ppdFBlV0dMN3c1MmtfNEFYTndZR2ZSblpRZ3ZPc0xjcWt3R2cwUUlMNERILTdERXo4QzY1aUtFNmZjaGJzX3c?oc=5
+
+### 125. Unite.AI 未公开名称AI产品
+
+- 来源标题：Cato Research Finds Three Patched Data Exposure Flaws in Microsoft 365 Copilot
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Cato+Research+Finds+Three+Patched+Data+Exposure+Flaws+in+Microsoft+365+Copilot)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTE9vWGJUNTFLaW1rSzFSdUV6WUR5V1diV0I1RFdSOTBlS0R5Yk9fd251eUNnOVV6U1FNbUVDdkJjR0pUMElfUHU3N1dpN29ldHJhaFdIQXdLUW9aTWhNcGJyYWxtTUktbVpBcXlKMUhFeU5SdTBKcXpsTmFWUQ?oc=5
+
+### 126. PR Daily 未公开名称AI产品
+
+- 来源标题：3 new Microsoft Copilot updates to save comms teams time
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=3+new+Microsoft+Copilot+updates+to+save+comms+teams+time)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：PR Daily
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据PR Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjhOMlFJRDl0clBxU0pBTkV0c0lDeVF1NFVxR3Y2bG5DeVpRaU1EUWgtcElOc0Z1NGJFdHlzYjVmaFVucWxVajlnajJyUFNmZ0NaYTBzOGR0cGp5bkZNX09Ldmc2c3BHZ3VBeERJSVVkUGFLN3NQUjdkVU5jQmdtZUlHZ1lsN3VF?oc=5
+
+### 127. explainx.ai 未公开名称AI产品
+
+- 来源标题：Copilot Workshop, Cloudflare's RSA Warning, and Microsoft's FreeHand
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Copilot+Workshop%2C+Cloudflare%27s+RSA+Warning%2C+and+Microsoft%27s+FreeHand)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：explainx.ai
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据explainx.ai公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWtuYi15eGU0ZHRMWVhjRmVyLUtoczVqelBLUTZLR3A1WHFuQnZXT3Y3UHRNcWNzN0NUOGdBa3paMnFiQ1IzaHNaSkZPajR2ajBxWGFoYUl5WmRlTllxNm5QN3NwdEsxR2k2M1BobWl4cjBGWmZwcmd3bzhPRnc4aUlNZGlSYWlXSzJaTi12NA?oc=5
+
+### 128. Amazon AI-powered alternative
+
+- 来源标题：Amazon introduces AI-powered alternative to Microsoft Office
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+AI-powered+alternative%22+Amazon)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：TechCentral.ie
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据TechCentral.ie公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXpGMU1teFM1X2p5djY5OXVGeXFVZlNNdldlN2tybk1panBPYjdHSFlHTGh0NnpzZUw4VTdZWkkyWUp1bEUzQmQ1WlAxbmVHcnpHUFlXYXZELW1TZDFmb3RtVmhpZi1uRjFHdlJfWTBaMjZScEdOcHJfVDNNa1BINENPR2sxZi1VaUc0eFJ0Y3FmQQ?oc=5
+
+### 129. Meta Muse Charm AI Device in Limited Quantities for $299
+
+- 来源标题：Meta Launches its Muse Charm AI Device in Limited Quantities for $299
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+Muse+Charm+AI+Device+in+Limited+Quantities+for+%24299%22+Meta)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Thurrott.com
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Thurrott.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxQek0zZHUtWjFueUliajhmMlNocUJmcHVSNzNfTUhNcWlBSlc4dlhSWHhNN1pIZmFQZ2RxY0lyTUhqWDZRWUtwX2MxRTZqTXgxU1NORXJvMl9ucGhUS1YyTDkxS2U2MXh6ZncwM1BHOTRWNlRNNC03Y0tTQzhmWWtHV0JvcjVEYWNjQy16QnBZTEl5R0lPY2Z0WEdla3c2QmNlZ2Z0SWpTcw?oc=5 · https://news.google.com/rss/articles/CBMieEFVX3lxTFA5eGJCLTdOUHRidVpLcmExSnA3R1BVcTFVU0RRSURGQXVtT2tFR2JxYkhBdmRycWNqMHd3eXRGWWpiWjB3TnFydUF1WVNpcThUaV9PTGZtQ3RrNXNuXzA2Y3AwN0RvaUFoZE5xaFlZX2ZkdXFTaWpHTA?oc=5
+
+### 130. The Mac Observer 未公开名称AI产品
+
+- 来源标题：Meta Muse Charm’s AI Notes Feature Is Unavailable in Illinois and Texas
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Meta+Muse+Charm%E2%80%99s+AI+Notes+Feature+Is+Unavailable+in+Illinois+and+Texas)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The Mac Observer
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据The Mac Observer公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmhDVEMtMThVQUpBTFhsRHI4Zm9WVGdIUWN6YmJDOTZ1SkdDMmxwdTk5cGVkUk95Q2dwQks3dVNfWWxTUDBYYmlGTElqS2IxTjR5SlE4QkhheGlMd2s5anM0WjBqTk9XLS1mUWtvRldKRm5DZTJUcHk3YkZLbi1CemxCZnFSVGZaTDg0SHJYREh5c3R6S1RJalU0UzZiZXVBUDN0MUZoNA?oc=5
+
+### 131. Global Dating Insights 未公开名称AI产品
+
+- 来源标题：Facebook Dating Expands Instagram Integration and AI Matchmaking Features
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Facebook+Dating+Expands+Instagram+Integration+and+AI+Matchmaking+Features)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Global Dating Insights
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Global Dating Insights公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxOUW1KUE9YM1JMblYxZE9pYzdORlgtZjRLUHBVUnQwOWhQZnBOUnZwenJuVXowYXRkMEtGeXBWNWFMMEh3RHpJVlJWcklhZWFTTl9iQU1MeTJfcXdQckhXTmdseWZScFZ2STI5ei1CWlduWjRqTmRTakRSTkhkTXF6cTFMNkJwUjhVRjJDd1c3VHlKVmRRVmVyMDc3UUnSAaIBQVVfeXFMTk1MMVBOT2djaDM3LWhEMWZQX0NMU01zc05EV2lFTjdjZGlPRWN4RVhNdm1tTlR2VDNtY01mVjlZMlJrWkpsT1JHclRPRzBhZlBJaWJXbzVrNTBwazNQaHE4OG1xUXBVX0NqZ18tOFgzNW8xLU4zMl9pOXhIal9kYTZLakNhRXlZR2stN1htZDQ2WVFqWGRLN2V5SFlac3V5WlZB?oc=5
+
+### 132. Meta $299 AI Gadget That Puts a Voice Assistant on Your Keychain
+
+- 来源标题：Meta Launches $299 AI Gadget That Puts a Voice Assistant on Your Keychain
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+%24299+AI+Gadget+That+Puts+a+Voice+Assistant+on+Your+Keychain%22+Meta)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Dawan Africa
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Dawan Africa公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVVrX2ZlZXMzZG5ON2ppZGJpY2x4V2J5S3ViV0FfeWFpVzMxUFktT0VwYnNPU09qbFdMUzNGMVkxX0lfcnI0Q2JmVWVFcW5SdTVqcjQ4aTdad0M0aXM4dWQ2LVZuSndBbC1kdHpVeEFuTWVUNllHemRIbGlOWkNvYVZZaVhQNHFUWm1OR0hidjFkRWhIdklPYm1LZlRFblc5VXIwT0Roc2RBeU1h?oc=5
+
+### 133. Mercedes 未公开名称AI产品
+
+- 来源标题：Mercedes Partners with Meta AI Glasses
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Mercedes+Partners+with+Meta+AI+Glasses)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Gadget Pilipinas
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Gadget Pilipinas公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiekFVX3lxTE1oVnh4SjlTMkhrUG44TTA2VDBSZGVqX09temxQTE1fN3Fna2x6VmxXT1lSdTdNbjJxVWY1THhzRDV4dG9aRHlTT1JQaGRmUldkZkd3Rlp1NU5SckRQVUR3MDh1Z0t2WVpnYUQ1b2JMaHgwS1R0ci03d0V3?oc=5
+
+### 134. Meta Eyes Smartphone And Smartwatch As AI Hardware Ambitions Grow
+
+- 来源标题：Meta Eyes Smartphone And Smartwatch Launches As AI Hardware Ambitions Grow
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+Eyes+Smartphone+And+Smartwatch+As+AI+Hardware+Ambitions+Grow%22+Meta+Eyes+Smartphone+And+Smartwatch)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：ChannelNews.com.au
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据ChannelNews.com.au公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEZ6ay0tM0lOd3BsV0tIczRVbnNQelhhQW4teS0yaThPOUVXYXE1TlZHRkNhRUxzR3JsUHZoU3RsdG9pSnVJUlNfOEFnbld4cFFLSTNuOGVhZ0tiX1NqZlptNnZjdUVUeFVQZ3kwVjBkTjlJeFo4MGtGZzU2ZC0wWnpoSWs4NUpKcHdOU1JyU1g0SWkyMXMxdE9kdHlnLTlKQnRJdWNWQTBwQQ?oc=5
+
+### 135. Hickenlooper AI policies amid Nvidia controversy
+
+- 来源标题：Hickenlooper introduces AI policies amid Nvidia controversy
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Hickenlooper+AI+policies+amid+Nvidia+controversy%22+Hickenlooper)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：KDVR
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据KDVR公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxQV242T3NKMWhHSkxUNjEzc2pkQjh5Um5Qb29YQmVFWldLNUhyY3pkTU5pMS1LS3B6ZVZqZW5ERGRUYXlzalM0ZkhzUEQ5bFloT094Qy03UE12MmhwaTdNM0JWVC1ieEI2Yk1YOGhUblVoYTdrOW9fR3VLbXRqWE9idEZORnllNC0zeUZ6andjX1Y4QdIBlwFBVV95cUxQZk1ZQUFmSzRVMVlnbDZaTDh0MjBPdXotNEtlbXlVZTNOdUNjdkdkV0xITUxTZkFCZjU0NzdjdXJEeW4tVXNlcmpNU29QX1oybmFneHpQRS1CUnhzOGNxUV9wUEszcnhXQnVzUm5zMUpmMHEzUVBiLVlIUDZ6eWQyd3E2MUMycmdhVXpCcHBtVGVhekt2U3hJ?oc=5
+
+### 136. Yahoo Finance 未公开名称AI产品
+
+- 来源标题：Will CRWD's Expanded NVIDIA Collaboration Drive AI Security Growth?
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Will+CRWD%27s+Expanded+NVIDIA+Collaboration+Drive+AI+Security+Growth%3F)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSi1qNTlWakhiLU5HSEVlV0dCTXlmU01pcGZKaGRLOEJUT1FPb29vWVhHbnpvQUFlSGZsZ3FyMHlOcmlMeWRJX1lVWGpaQ1U4aEhhbXpzTE5tM2R2X09vSGd6dUw4Qzh6bDZEOW50LUl3Tk5EUjFROXN2WDBJdFZVa0QzRWY3bDFLUV9VZ0hhWlNEZ3EzYXpqQnVRRlY1NzFPQlJvNTNDb24?oc=5
+
+### 137. IoT News 未公开名称AI产品
+
+- 来源标题：Nokia, T-Mobile, and NVIDIA AI-RAN trial brings edge AI to LA
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Nokia%2C+T-Mobile%2C+and+NVIDIA+AI-RAN+trial+brings+edge+AI+to+LA)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：IoT News
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据IoT News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmNldjdBeWVLWkV2RUxsYUxoZzhnT1plMTNOZ0U4RWU0X05ac21sZlF4Snh2Rm5kN1JZb1d0THFJSER6akJCbmZIeTFFZzZITkI2ZVhYYnk1R3A3czNUaXNrZ2dhUHBvLUp2QlVub3F6dUJGbmV3YTF0UGVpajBoSg?oc=5
+
+### 138. Amazon Ergo
+
+- 来源标题：Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+Ergo%22+Amazon)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Forbes
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Forbes公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivgFBVV95cUxOb19VRlZ3LTJ4MGhBTkk0MzB4b3FIMVF5VW1jUmJTZ0hPeWNkVy15bVc2NF9TZ3R2dXpVa3Z5Ti1EcmNOeHlwMXlqbk84RjN3NVptbHJPMHFpdFl3c01ITG1acE81cHJfQm1yTllwbzFlSU55NWRDcnZGYWRnV3ZQMktjdHdNa0Z4UmV6dVV5WXR6YkIyc3Z6QUFGM3dlbTZhMUlIZFBTZzBRQ3VzNXYxamZXRWNmOFEyb1gtVnd3?oc=5
+
+### 139. About Amazon 未公开名称AI产品
+
+- 来源标题：2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=2026+AWS+re%3AInvent+News+Briefing%3A+AI+innovations%2C+AWS+news+and+launches)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：About Amazon
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据About Amazon公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5
+
+### 140. Amazon.com AI Migration Tools
+
+- 来源标题：Amazon.com Unveils AI Migration Tools, Partner Training at AWS Keynote
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon.com+AI+Migration+Tools%22+Amazon.com)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMimwFBVV95cUxNbUo5dnVpZi15RVM1d0VzTVdiWnRIMnFKRmF6Q0tqNmgwQllrcHlqNzV5dVJkZEd0NkFzUU55UHhaSUF3M0tjcFNvdWEyeW5JNHdEcFQxUWFlN283Wm1kMjVUbXBYdThHNEJ4RUhwVDhmYXp4M2VXdWZubnBqNVdLeW5OZW56a2lrb0UyUHZBNXFMS3dnM2NzYm9ERQ?oc=5
+
+### 141. Magzter 未公开名称AI产品
+
+- 来源标题：Amazon joins frontier AI race with surprise launch of free open weight model Ergo | Khaleej Times - newspaper
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+joins+frontier+AI+race+with+surprise+launch+of+free+open+weight+model+Ergo+%7C+Khaleej+Times+-+newspaper)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Magzter
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Magzter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ0cxdnJEaHdFYWY1OElXSFVUcngzWHVmRE9TQU5FSTZYTDJDUFUtRFJnbUM1ZnZjRjQ2TExraHVKeFQxcDVNQWxqZnJIYnU3SzdMQTRCb1R2NmhsZ2Ixdml5VjhLZzZuM0tmWVVLUXhaMExEVFFQdVliX3JteXdRaWRrU1NZNmlLRUxMb3ZuVko1NGpnVW9KTjdNV1NzRXFleWdMLVpFUjJVamlnbTR2NXBhN1NpRkwxTldqZWM1cnc3SjIwcy1RZ21LNmhURFdwYnZB?oc=5
+
+### 142. Mistral AI model for car crash simulation
+
+- 来源标题：Mistral unveils new AI model for car crash simulation
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+AI+model+for+car+crash+simulation%22+Mistral)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Reuters
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Reuters公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：可能存在实质创新。公开文字明确提到面向金融任务的专用或基础模型，属于可能的模型层创新；训练数据、基准和技术差异仍需核验。
+- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5 · https://news.google.com/rss/articles/CBMikAFBVV95cUxPMV9yNzNZRWI5cXRwSFlNYVo1S3R2eWhKbk9SYlJNLWVFVGVpSUJIRS1Nb2l3d3dSRDdEbVhYY3c1cjQ3enREOC01MDlZdG1jb2NrbHdYTzdWalFONkF4aVVkbm4tT2pVaW5yZ2lFaUMzM3J5dlZLV0tIREFpcUpLWDIzR19wNjN4NGVuU2htaXU?oc=5 · https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1EzZkFMVGtDVUM5ZGZ5aWtPbGFBNUcwQUFPSVJQSUU5ZEZ2QzVNY0dtem5kVzhxSk55dWN2cmgwMVN5VkFqMllhbXZ6R0kzZzlGVDRia1lCY1BjZWQzbjdoTEN2OFVFZHEzRXg2ZFJSQjNpUTRZOGFkak1pdw?oc=5 · https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXpSbHktSzFPX3BpdkxfNVU4S3plUDdzZmU5UWlrTTl5cjVYYzR1b3l5SlY3dlltZGc2UnJUVXlIdEVxWEg4UlM1WFZMVkZ2Wk5Ma3B6LUs2dTY1TzBGZkw0YVQ2NVpDX2JfS1pYejRaQ1BhRGU4Y1hNdlltQm41ZDFWa01pTlRrODYzUUJ4UG52aFFJTWtJSEtSMURTREp1azRpbnF6ZmtWSWRTaGpyVGU3UVhYU3Biek0tX0FoWQ?oc=5 · https://news.google.com/rss/articles/CBMinwFBVV95cUxObjJUQVNvQ1FoRU9QNGJSOEFXOHpjeXFYTzJkSTMwZXBMRUJuNmk4bG5FSG9nc2cwOXl1aHFLbi0wODFYLWQ0QnBtdFdBOHF6S3paSWJfSEZaMmsxdkhPMjdGeDFGVXBIOFpnRmg5WWotNG5IdjZRV21sR0F2ZzJTaWRvM0pGVXFQSTRvSVI3R1VScGllUTJnQ1RlSWItOTA?oc=5 · https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYTVfZjlRaDNqOWUwSTY3aDdQY0hfczFYXzRoRjhaQUpxQTRoVy11VHFyQXpGTExpWi1oeDVOeXZvOWpRVDFla2hiQXNrQlhKYkhHeV9LWGxzOEdYMmtQR2w4QTR1QmszYWc3V2ZMUFN4MW5XVUxYMEsxTVp6bnFsWjAyeEVITDNtNWg0TFdmYm9FNmVBSU1jVExuZFNseDVVbS1sb1RtUDU1SHBBdmR0MVEwa05sSjJvODF4MnY4SzlvaEFMSk4xNUVxQ2xjNUNERFdyVXVBbGh5UjRxbnd5YmdlRFFvMERoWWFnTkExcklBUdIBwgFBVV95cUxONFZCbnNvTXZua09SaFlENEVKeGwtcUVNRFNxZTBCdmMxUVFpcHZoQjh5b2JDTkpnc19lSFVFRDFveEh4aTdnSXVqTzZTbXpYSlhrVk11a2ZQa1pVS3F6aTVFenh5NFVuY3FjOVJlRzV5Q25XOGxGVlVOZXpiYWlKaVhXY1QwcktkREs1UnpaWGQxRzVHb2o5U2UzcXBTYVdkNklST2h5ZFFzcG53cEJuWmFQQ2hXNWtlWDBnc2x2RnJ3QQ?oc=5 · https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3lMT1ZXNHJ2aEhUMElMT3V0cE83azFzTER5TDZzbFc1dk1IWTZZWUJBbUhpTDhsS3dxN1ZxR3ZSMmZsbzdGb1o4MFRvcFVnWG51elRwM1lJMF80X0ktYWFteU9FNThmanB1WUh1Q2hQN3VtM0hKUXFJRk5KR0luVzBHQWFZSDA?oc=5
+
+### 143. Mistral Crashtral
+
+- 来源标题：Mistral introduces Crashtral to bring physics AI simulations to automotive engineering
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+Crashtral%22+Mistral)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：SiliconANGLE
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据SiliconANGLE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWJlS0NuQlRQWmpwdU83TEdfY0pSTFpLZ3FETzl4N0REWWwxWURjcTBWLUU2Z3ZST3dtSTg2RzREYjEtZldYbW85aHBnbHJxaVdWek1YUHhpY191cGJfOVFxeGJaUENkUzAyZ1JMV0haN3FkMkhXU0FkRHc1VUl1UGV1M1ZOVTltaU9vN3drMGNiT2t4cTJVaXgtZ29aZE9tNG5JS1pFcTBKanU2dkFpa0Y5ZFkwWmd0QVljV0hYbTQ?oc=5
+
+### 144. Quartz 未公开名称AI产品
+
+- 来源标题：Mistral is unveiling a physics AI model that simulates car crashes in seconds
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Mistral+is+unveiling+a+physics+AI+model+that+simulates+car+crashes+in+seconds)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Quartz
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Quartz公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTFBzWk9lQ3Q5ZnE0T0ZrUmF5TmVnTXpPNWFDQVZpWFJHNFlnTElUc2RfaGNNZ0pjeDlDTWVSTEZiUzd1WTYwRzh3SzRzTGlHb0NEMjItM1BHZUlPTVYtMzVlWmV5QTZjVldpSDAxbGlDdndqM3I0YTR0RWpmOA?oc=5
+
+### 145. Mistral AI text watermarking and a public checker
+
+- 来源标题：Mistral launches AI text watermarking and a public checker
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+AI+text+watermarking+and+a+public+checker%22+Mistral)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Pasquale Pillitteri
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Pasquale Pillitteri公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjlDS1h3ZndEZkJDWENSbFFhM2haaEpWR1RvR2dmUXk5Y3hmS3VMOFVYRmxLVEpGN29rZV9paTRIcTJpTG9FcDFsMkItOE5KMGpGZzBoVlBzZHJqaVFYWjNMamptT0FxSHR3TDJhLXg1VllCSTUwQUtnSDhMTjR3d3RTNm9uRGI2MDlSRw?oc=5
+
+### 146. Mistral AI output marking and detection
+
+- 来源标题：Mistral rolls out AI output marking and detection across its products
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+AI+output+marking+and+detection%22+Mistral)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Crypto Briefing
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMicEFVX3lxTE81UkFtNjlDQmtuWUpDZzRwWlZHa2pOWnlLZzVPTDBGSEtlb05jYk4zUGl2WEhNNm1XSlExcmV5bm5wRXYzdXd4NkpoOTZleGxraGR4bmRMX1hFdDdPZ2J3LWtZdHJKSFVwWDZidkduQ2s?oc=5
+
+### 147. Mistral Crashtral' collision prediction AI targeting auto industry
+
+- 来源标题：Mistral unveils 'Crashtral' collision prediction AI targeting auto industry
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+Crashtral%27+collision+prediction+AI+targeting+auto+industry%22+Mistral)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：디지털투데이
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据디지털투데이公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3UxcUhpalUzX3NQYUNmdGp0R0FEdFBBT2x4bDhYZWp0RXkyNkwycExqbmpRM2M3aUtFMDhpTVFKSUpDSHltTklMS0paRWdHRnVac0R3WGE3YWFkclE0ZnItaU8yNlpiMDk2OGFpQ3h6eXQwdG5VdVdxLWpHMnkxNHc1T2EzMm9kZzJjb3BQU2k0V1FNeTlPczhsSERlWWFFS2l3ejJRTUNzWUstbjdYRjB0Z2J5eUxQ?oc=5
+
+### 148. FPT 未公开名称AI产品
+
+- 来源标题：FPT Partners with Cohere to Advance Sovereign AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=FPT+Partners+with+Cohere+to+Advance+Sovereign+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Business Wire
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Business Wire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZHkyZHRlYnNvdy1rSy1aN2hoMm0tUlJNMFpMa2JUUUktWmQydjZZVXBIdzdLTUY1TGFLTk1RZENta1NHMXlPSFVzY2ZXTjZLM3pNMF8zZUVGMFFJdkN1MGlvWmRoUWk0OFF3WkJDd0l2MTBpd0UzZ3Y0bElZMnVRWldjTGlnbHdfaDJvcjRjN0l6dzFYMkszbk9WcUZpcmtwLVB3TWdpb0E?oc=5 · https://news.google.com/rss/articles/CBMizwFBVV95cUxPRjBnOUZfNFZVMDdnZlh4VEs2T1FSNVR4RnZXdlpIczFFNGNTOHYwMzFXSWNLY2psdUNielNvSVdmTG5jVFVRSEhnczJ3UHd3OE9mR1cxWHMwWEliald4cEVZb2czU3hFYWU1TXJycE1tWFZST1Y4T2dKQlozal9zemh6TVd0cU4yLW9ZVzRjVkR2bGpxbUl5N01oZlRLYzk4bExac2k1WjZ1Y2NNY05QWGs0dVpjVlZSYlVMZXVDUUdtRWVUaDZxam9MX2JjQWc?oc=5
+
+### 149. CRN Asia 未公开名称AI产品
+
+- 来源标题：IBM and AWS target enterprise AI deployment in Asia Pacific
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=IBM+and+AWS+target+enterprise+AI+deployment+in+Asia+Pacific)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：CRN Asia
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据CRN Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2hVMzk0MFFDTzVkZmZSZDc1MWw5OHZ5MUtrSTMzcFJyR2RzUVFhU1RTV2JyRU5qYlVtTXlJRGVBUl9YajgxVE1vcENDbGoyR1QxLXVFa1VIcy1aTkhrd2FOWjVVWW1ldHBKeDU4dTI2V1AyaGU4U3MyUExZTUMyNmUwZng0djhmRDB3M0pOVW11RDdYMTFUd2Ezb1VjZjF0ZEFVUEplNEVNQjJyN1BYODdwT05xeERl?oc=5 · https://news.google.com/rss/articles/CBMitgFBVV95cUxQZFpnZUFOMHVndWhGV0M0eFVMZk1kNjNzWGIxdUIxc3A1SWVJcFJFS2NMVVNRaVFNbnV6R093TnNkQW1EVjFFWDZ6N1VJQkNiWGRLS2VKeG9rRjVldXBnUXNJWWMwNlBRQzFnSVliYllMbzQ1Njl0ZGU4WEYtV0ptdGIyaVRBRzYxQnpuQ1RFMG1NdGVVS1BSY0hjTjA2R0ZrX0tlOGJDbUVvU1E3TU1fUlVmLVI0Zw?oc=5 · https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWJmZldRQVNtWlVUSXNiUDh4dWVMZHFlWmc2aHg2UWdqMWViWTBsdGI5UnRVakNMSlV4ZTVTZzMwZ1B6a2NzUFlod0VHZHJ6bGQ1X3RGekhIdHJtcVF2elFtVFdNNTF6SHNsd3EzbXFqZzlxNUpRWk9TTmZmWE94bV9VdldNakp3eUpvRQ?oc=5
+
+### 150. Ondas Gains 5% as It Palantir-Backed AI Battle Planning Platform
+
+- 来源标题：Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Ondas+Gains+5%25+as+It+Palantir-Backed+AI+Battle+Planning+Platform%22+Ondas+Gains+5%25+as+It)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVd5VzdZcV9xaFZuU29xcE1QR1h3U05hdUZtdUFNeHgycVlNS3BnYmE3WlpBNFo1ZndmWFBNUEJlQ3IyVHB6bEZjaWJzM0tJbnZ2Wnl4U0RWSXFhbnU5TXg4S0E3N2dBS04zb2ZzWEFCSHJKNkhBcW9XMFZZNDM5aXJZSWFhRlhENmJOTlY0d1NZdENJLUhjTHdn?oc=5 · https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRnZNMzVhMjZqY280blFoOHdZbEMyWE9Nd1d2dnNpODRQMk9UTERtYlY1azlPZ21DSGpMeGFQaXdud0JfUnpFdHVTazVxNTB6cVFZTE1aaWY2R095SHBGNEZFQ2pfVlFqcXRfdTdnRkcyaHNSZzFMNFdfUEJibFF0QVRkd2hxSFFpZEJ3eDdtNW55cG11VEk2V01waGgwLU94d250N3pzNnMtOFJJVFBlVjNpUEdWcjZtZ3ZDcVBDdkhMVzZMRmxoWHpodFFnaVdGWkhIT3lyVEN5SzBsZXM1aTdxcFk2Y2tYOHJmMklR?oc=5
+
+### 151. EU-Startups 未公开名称AI产品
+
+- 来源标题：NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=NHS+doctor+and+ex-Palantir+engineer%E2%80%99s+Assuric+raises+%E2%82%AC2.29+million+to+accelerate+safe+AI+adoption+in+healthcare)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：EU-Startups
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据EU-Startups公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQXV5NE1kWnNkUXNyRkd2MG16d0U1Y0JfVWZyakhiQmluT0xCR0tKakNfbk9sSWxqSmhFVmdTa2Zfd2x1Y29SWGNjS1FmMFVhckNzN1lsRDMxUUtSRmc0YkloT2pGSUZoVnJsZldUTlIxLVhneVpPQUI5bUZLNkhUQ1BkYjlHRWdaY294MlRVQ2Q5ZU9yaGVJN3hoemxYY3k1bFRMc2xDM1RyQVZ5b1IzZVpvdkxFYkVfeUR0WWFUSktZNlNualhTYWtYcGVLQW1aeXZYU0NYMnZVSGYwaGk2Xw?oc=5
+
+### 152. Chalk on Snowflake Marketplace
+
+- 来源标题：Chalk Launches on Snowflake Marketplace to Power Real-Time AI Decisions on Snowflake Data
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Chalk+on+Snowflake+Marketplace%22+Chalk)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHNLaWVCU3RpUEV5RzJHN2lvczgwVHcxaElPQVpDQms0YjhJY3UydldFdzZIYWhRMkF3ZkZ5VTZFQmhrSmxaMXpXemhKMEY2ak1uR2hJTzNUUDlhbnFBUHY4Yld5cDJUbWZkbEE4RUpFLXFxRFN3ajNaSTRWTGpyOGlOaFVDZURPano5T2E1T2ZtMXJFLWRVQjJJWVFPMlJvVFJrUXIzRUFVZw?oc=5
+
+### 153. Salesforce open-weight AI model that turns spoken requests into actions
+
+- 来源标题：Salesforce releases open-weight AI model that turns spoken requests into actions
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+open-weight+AI+model+that+turns+spoken+requests+into+actions%22+Salesforce)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：SiliconANGLE
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据SiliconANGLE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHlYMmJQQlF5TE0zRXJfLUczbV93dW5ZVldLaHV4VUN6amVhM1llaTl0dXJxaWl0bHNYVE5Cem9HcWlJcmtEYnBRY0tlenNlRUJKZUR6MkFYN0x5QmlYN3RHcUJTZm9vaTRILXBPWm8tekdsdU1hNUhSNUpzaXZ0ZmpzWFNFOEY4djM5NmxTUFhNYnFuNlc3clVSOU9PS0t3RWhTemFHUzYxYV9Y?oc=5 · https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEFtYjZKeTRkeG9hc0dfSllzdlZMMjlVNWZJNVZDQlpvTEYxd3FsYUNjU2dvcWk1aUV3SEUtVFdJbGpBYUZYbFI5VHROWlcyZUQ5d0lPMmdXYWVWcGZTdkVJWjJ6V2FqazFMSmZidGxqZlFNS2RPR1VacW5ZbW1sTUhlYkRCanVjUGlENWU3UEthNS1zYTVBU19wTjRrc2VVNkdYdFJ3TU8?oc=5 · https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMkppSGxWcHktc2hUdzkyd1NaWnMyVGZUaDZpVC0wUExCNWdsYnFxZkJuRWFFaV9ZWm5OSWR4dXNzVnRWRE5hNWp1TzUxcU1oZUxGd1FLVldHUktOWG4zdmx0ZmFtVHdoUGVTTEhqMVpDbnRv?oc=5
+
+### 154. CTech 未公开名称AI产品
+
+- 来源标题：Salesforce and ServiceNow are now building AI tools to steal each other's customers
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Salesforce+and+ServiceNow+are+now+building+AI+tools+to+steal+each+other%27s+customers)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：CTech
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据CTech公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xVDM4djJpVTBsalNoUGxzSWlMWWlUMWJDTWF5VTZ6YmZnRVE3cXpSQXJEQ25jemEySGFkNGE4MzhGZzVvakUzTVk4dC1uM0RGZWttNjFRRjhRak9yWU9fMFk3dmJsWk0?oc=5
+
+### 155. kalkine.com 未公开名称AI产品
+
+- 来源标题：What Marc Benioff Said as Salesforce (NYSE:CRM) Reported: A Record Quarter and Accelerating AI Adoption
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=What+Marc+Benioff+Said+as+Salesforce+%28NYSE%3ACRM%29+Reported%3A+A+Record+Quarter+and+Accelerating+AI+Adoption)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：kalkine.com
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据kalkine.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMizgFBVV95cUxNUTUtQW5QVjREdzVSQ1REQXFQNnlHRHl5SkJHV3V6Y3pkMVFQQXF0dkdLZG5IcXpzbUpxanRqV0FjZVBGbk9MMWNrZEl2QW9zU2R6dFRKM2poNmxFay1INlB0dEwyMnBLb25HWXZNZzd5NTljZXF2ckVreVBvSFZJZy1ZYmRZSi1KRVBVLUZhR044WHRMdFRfLXhocEM0WXY3bm9PeTR5ZUl2U2VUMVhNTlpRcmZKSmZxaWJkazIzTlp3RTdlN2w5Q1lqSlZHUQ?oc=5
+
+### 156. Less Than 50 Million
+
+- 来源标题：Microsoft’s Copilot Has “Less Than 50 Million” Users, per Karen Finerman. That’s a Problem for Its Capex
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Less+Than+50+Million%22+TIKR.com)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：TIKR.com
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据TIKR.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE93TVFmMENUZnZfOFVjYUE1NklXUnl1RF8yZTF2cGNWR25wQ1FJSEdwUVI1bDBUWGJlUGpsSG1YYU1DOXltZVF2TTNneGg2QVRPZTVpU1RTVDhqUUdFNHUxQkxLdC1tc3RtQkQ1QWlVSEItbVNGTEN5bjVPOUZveExtc3d6X2ZwS0x4OU8wUmYya0RDMk1vT0tFTU45bVRScWU0UWVaSjNzSVRKVVQxbUZSM056akNDMWNWWEg5bUdoQ0U1dlRGVFFXWHoyYjRhNElV?oc=5
+
+### 157. BigGo Finance 未公开名称AI产品
+
+- 来源标题：Nvidia Legal Chief Conveyed Chinese Companies' Views to U.S. Government on China AI Chip Sales Terms, House Committee Releases Testimony Summary
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Nvidia+Legal+Chief+Conveyed+Chinese+Companies%27+Views+to+U.S.+Government+on+China+AI+Chip+Sales+Terms%2C+House+Committee+Releases+Testimony+Summary)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：BigGo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTFB1aEc1Zl9mRkZwNGxCVmJXR01ReVV1cVdHYVEtYjgzeXJiX01sTmdrdkxuVDJQdVNkT3dKbXhNQ3paUU5sLWtSdFY5Y2VWNW9ZYU5LRlVVVVpORkh5SElrenZzb3lMdUs5SFcwTUM3dmZtSlBZMFE?oc=5
+
+### 158. Baidu CEO Says Businesses Slow to 未公开名称AI产品
+
+- 来源标题：Baidu CEO Says Businesses Slow to Adopt AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Baidu+CEO+Says+Businesses+Slow+to+Adopt+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Wisevoter
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiggFBVV95cUxPUGp3RzVNeDdqMy1vTm4tYUNYM1pjdGhjbFVnamxubnRlVzFwSlVfTE5lRFEzdV9vTzY5VGJ6Z1UzNVo4Q0txem5wYjdNcUpxMkFuVHlPa2UxdWtvZngteWxuX3RIY2MzRFRJTXFCdHFJb0xKa2hqbHZsMS1QbEx1YUdR?oc=5
+
+### 159. Tencent CarbonX 3.0
+
+- 来源标题：Tencent Launches CarbonX 3.0 to Bring AI into the Physical World for Climate Action
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Tencent+CarbonX+3.0%22+Tencent)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Tencent
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Tencent公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXRXWFdWQlpmNGt1STZ0cFpmQmVFNFd4Rjl0VHVmbmp0WVVpaVhfVFBVVXBMaXRyNDlHZUFEdWdoRjlrek9nd3pwM2Z2dkllc0RLRWhxRi1rSFVwM1VTQVdrQmxUeXAzYkF4YXVRakdGM01kTm5WNktUZlA2Z3U5cEFIV3V0MjRGN2dtM0V6SEN2TV9kWjlXX1FOVUFaOUc5RDlrMGoyR0pMcUFQ?oc=5 · https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUhmM0JPRkkyUjEzdXJyUWhkRjdaN190dDR1c3Vnb0p6clVQNjJZZXZpcDJUY3k4T2FCT0xDZG9SWlpqZ1U2ZUZLaVNCdU5BUnI2WldBVXpsX181dHR5UFR1aHFqTE9wakRpcXNPanhvSlM5YmxrSDBEMUJ2TktUVkxGNA?oc=5 · https://news.google.com/rss/articles/CBMijgFBVV95cUxPWl9BUWg5OEx4V01hblFmU2VVN3NpbjVxRldLX1V2cTA2UGhqMmVHSXRiZUdsMWtjblVCMWdhblRJZkxhekZMVFlTZ2pHRkJBTGljSlVhbHJSVlotcW1Ia0hELXlNcjY0OGJ5Z29RRE81NTVuZHNkY3hsOEw4aDNWNHo0Y0Q0OEJiUzJCUENR?oc=5
+
+### 160. IT Brief UK 未公开名称AI产品
+
+- 来源标题：Tencent & culture forum launch heritage AI award
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Tencent+%26+culture+forum+launch+heritage+AI+award)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：IT Brief UK
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据IT Brief UK公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMif0FVX3lxTE1UVnlRc1Zub1p3eEVkZUpmZ3lIcS12aGdaeFFGT0tzMEo3WWZZM2VTbVM1cTI5UWJxTmpPbHhTQV9rNjhZMVJTWXFxYnlrbElZRHFlOW1Zc19fUE5KaFg5V3RBZXZOV3NDeFVzRXgzSFFLeDJRVnZnU1BZaHNJZ0k?oc=5
+
+### 161. Ecobiz Asia 未公开名称AI产品
+
+- 来源标题：Tencent Expands CarbonX Programme to Apply AI in Climate Adaptation and Industrial Decarbonisation
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Tencent+Expands+CarbonX+Programme+to+Apply+AI+in+Climate+Adaptation+and+Industrial+Decarbonisation)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Ecobiz Asia
+- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Ecobiz Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUFhDblVTOF9CdHVJeExYTllubWxvRHZEWEl5aFlEX0FCamdxNUx4WHVkQXkzY1ZzREhjcHlLQlkySEVweHpCRng3SEtfQ3kyb3FlZ1phM29wY2RTNUg5elZaZG5hdGZNSkdXbG53YldmTGJEbDVLRVpubzE3TXhHVVlkVldSbllCcmh0ZHdIc0cxV2Y5ejFBUFBkakZhSUpJOUVMaXJaYVZQZjQ5ZWF2RHZINzNnY3d3Wk44?oc=5
+
+### 162. Tencent Cloud 未公开名称AI产品
+
+- 来源标题：Tencent Cloud Partners with Beyondsoft to Deliver End-to-End Cloud and AI Solutions for Enterprises
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Tencent+Cloud+Partners+with+Beyondsoft+to+Deliver+End-to-End+Cloud+and+AI+Solutions+for+Enterprises)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：The Malaysian Reserve
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据The Malaysian Reserve公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEhJVGRadjFUSm9BMEVqS2JUT3F4by1WMlpJU0hhemg2UGVLQndxbmsxTThQTEVwN1N4X210cWRxZmhqZjJMZjVjcmp1V0VHNmdNRVhoR1pwYjkxQlU0ZEYwTlpOMDhISWdmT0Z5eUlfUXlrcG1DdUE4WDN6ZVpHMy10VkFkek1UbS1oLXRYcGlyNVNUWjRyeWN2SDlfcU5UX1RIcTZNbXhPMTRtSExmU0pSWnM2Umw1MVJRWVd4RmtsV3pwcmNoclVXZk9CMVd3aHhvbTBtWUdTblhsbnFfQQ?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkl5WjN2SmxFMGt5Yi16SmdXXzBOaVBxVWxyZVBoY0xfQ1FuYnAxV0FlNi04ajcxamExdXQxSFRwYWN3anppb3huRHROa05HbHBuNFlGaXZTMUpTQUVZX0RFRmpKTnItYTFCVGx4Ylo3QW9FZjNCUUxUTmZ2VEFTeVN1NXlqUUhLU1VjQmd5aw?oc=5
+
+### 163. TechNode 未公开名称AI产品
+
+- 来源标题：ByteDance opens Doubao Work’s AI coworkers to enterprise customers
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=ByteDance+opens+Doubao+Work%E2%80%99s+AI+coworkers+to+enterprise+customers)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：42/100；审核状态：needs_review
+- 发布者：TechNode
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据TechNode公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm9aZGJDcm9hbGh1ekcyMmYyM2otZ2d1Q0ZjVnhJeGhvVjRvcFVXVlAxU09YamNYT3U0UEZiMmJTWlZIYzRrRHhuVk82RWMwOXpBa0hNWXV2WWZEUUpLT1FiMHFHOHU5cGgyMDd6T1VRNVV6djhRRjIwNkVxQjVoRWJicEQzYUpRUG1HbG1Wa2s4WEVROWhUWWRQdGhpbHc?oc=5
+
+### 164. Nvidia space-based AI data center
+
+- 来源标题：Nvidia unveils space-based AI data center, new open-weight models
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Nvidia+space-based+AI+data+center%22+Nvidia)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Bol News
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Bol News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0x1MWFGZ3ZNMnpIVjV1RmFaUmxJNXM3c3hQaks4S1k2TGdXZ2dLREl3b01iYmxlNVRsbGpLckNSY0haN3J0MVlINzJjQlNRZVBtQV9mV2hQdm9aN3RDYXhJalFzbnVKSzZaWEYzNTlFYnVPdTlkQ1NDTUNvTlBXMDZrYkZ3N2JrQkpnWVFGb2JYSG1TNks3X1ZxYTFESGo0?oc=5
+
+### 165. Capacity Media 未公开名称AI产品
+
+- 来源标题：ITW Asia 2026: The connectivity challenge behind gigawatt-scale AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=ITW+Asia+2026%3A+The+connectivity+challenge+behind+gigawatt-scale+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Capacity Media
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Capacity Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFRJa3QxSnctZ09rVURhc1dtdmptclV0QTQ0OTdKNUtTSHZMR0QzN3RSc0lUVFE5bVY0TGRITEktb0QxM2cyZFBncC1GQUV4S3NYN3liZ2pSOWo3eVoyV0pBdG9ZamxjV0Y5Q1U4NGlXMktheXV0VWpraWZaaTVBakVhaTFWa2ZJbEc5REhEU3NSeUhVdnQ1RkxrUER4bTA?oc=5
+
+### 166. Scale AI 未公开名称AI产品
+
+- 来源标题：Simpson Thacher + Scale: Reliable AI for Legal Work That Matters Most
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Simpson+Thacher+%2B+Scale%3A+Reliable+AI+for+Legal+Work+That+Matters+Most)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Scale AI
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Scale AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTFBTS1dDWlZnTkduRHF0MFBhWFM2d2ROVGQ5N0llUmluUm1ZSmRCcXdNTHhyVDNpNnB1NlpHN0RmTUdSa1VYWjF6bENRR190QkpURTNOXzhNUHppeXZuNEx5N3pOMDJmQVVhT0VpTEk0aWxGWksyVm5WNnJzRQ?oc=5
+
+### 167. Zawya 未公开名称AI产品
+
+- 来源标题：AWS and OpenAI partner to help enterprises secure, build, and scale AI
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS+and+OpenAI+partner+to+help+enterprises+secure%2C+build%2C+and+scale+AI)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Zawya
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Zawya公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHJsSUpVT0ZINlJhbEJreW5Fay1RY2NqNzNka1VERFdYMHcySUEwNmR3MHNMN1d2dW1DSnBlTUVOc29uX3FSaVpkZmpfcnBxeXNDMDRzSlhXNF9SbTJXWURldUNpc1NPWmx2OFVaR0c0Nm1MOExBQ1pfY2QtcDNrVENRbmlvVFlxd29NaHNndjM0bGJPYk4wUkZLMEZKbHBQU0RyRl9heVRtUVYtYzFLbHl4ek5abmY0ejlTUXY4YnJJVXppQklKVW9R?oc=5 · https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzZzNlBLT1B3Um1FZEJzTGdNV2xHRXBtblVuN0pGczVEV1ROcDNaeGtVU0J1eEdjLWlwVXVQR3JydHBLd092WWcwMU1kYUxMZndPMkZUUzJrNTF6bGdZdDZyRXkwQy1lMzFjVmN6UEdzbjVvcnVNSUN0UW5tMEN4NzlMajBWLWFmT3h0WVVyNjIwckNDTHVVTUZaSC1UM2lqdWk1VEpkY1g2c3RoaXc?oc=5
+
+### 168. UC Today 未公开名称AI产品
+
+- 来源标题：How Security Can Say Yes to Enterprise AI at Scale
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=How+Security+Can+Say+Yes+to+Enterprise+AI+at+Scale)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：UC Today
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据UC Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxPaEZ1Mml0UlpZSzJOem05UGVSOEMwTS1TQnFEM2c2T2pWTkRpR1VyeGtyanVqSXU4MUMzM2RQQ2dETEc5WEJsYkU0NXpvV3ZXLUg0aGZIUEI4RkJ2Q2RkWWJjd2RZRFcyY0FoalpaaGM5U2V0Y2NDeTZreG54UnloaUt0MWRBamhGUTVOTlo3ZjdJQQ?oc=5
+
+### 169. Unite.AI 未公开名称AI产品
+
+- 来源标题：Hiverge Raises $40M to Scale AI Algorithm Discovery for Enterprises
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Hiverge+Raises+%2440M+to+Scale+AI+Algorithm+Discovery+for+Enterprises)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmhNNno5UEVfeDlKQzJlOUdPRUc4NzRXV2NtUGFfdHNocTZ6cEFtT0FJWTN1Skx6YmJ4ZWFSQlBkc3pMNFo0TnpFQ2F3OHgzdW91NjlGYjB5NWszUDY5MDhnWjBFejBsZWFSRGNjdjlCTnl4NF95YmgtZXZHTTRLUk1zUlNWRlBBenliN0pfRlJRdw?oc=5
+
+### 170. Unite.AI 未公开名称AI产品
+
+- 来源标题：Scale AI Develops Custom Side-Letter Tool for Simpson Thacher
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Scale+AI+Develops+Custom+Side-Letter+Tool+for+Simpson+Thacher)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxQckZvNU1yUUd1dVp2QjZlZnJWT1BSYVFQb0lWSDVlLTlaWlhCdEl5bkFvVzhVSGVLblh0Wm0wdEp2c1hwUVcxcFFYN3hXejNSVTBncnlILUVWaFZnX2Z6S2FPQzlYUm9RQU9sVV9hbTNhcHZFVktudzA4WGhoVlJDQ1VaLU9weEtfSFdj?oc=5
+
+### 171. HPCwire 未公开名称AI产品
+
+- 来源标题：NetApp and Supermicro Collaborate to Power AI at Any Scale
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=NetApp+and+Supermicro+Collaborate+to+Power+AI+at+Any+Scale)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：HPCwire
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据HPCwire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFVFdlNCUU9sc0JQOVhsS2JKUjFKZnM3RUYwcXRaZWhmTFpFMmx3eVNtemZuNzF2YmoxRmxMVFNpU212bi1sWnBWanFuQTNwTlB4c2lrVTFJbnhCaXY0RkZ2OTc2OUJnY09DSml5bEQtTUowSDJlNmlDYm51QmNpNjlSR3ZDYVVXN0RjNWxOX1NrQkhRc1Judk90Y0tINS1lOVZyaV84RXlRRHRN?oc=5
+
+### 172. R&D World 未公开名称AI产品
+
+- 来源标题：As autonomous labs scale, AI discovery is heading for ‘serious tension’ with U.S. patent law
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=As+autonomous+labs+scale%2C+AI+discovery+is+heading+for+%E2%80%98serious+tension%E2%80%99+with+U.S.+patent+law)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：R&D World
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据R&D World公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：应用设计创新。创新点主要在应用设计：让AI从给出建议进一步连接受控的交易或执行流程；自主程度和安全边界仍需核验。
+- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlVjdnRzYXJiVlNGbDVINlBvTVo2dVh4ei1uMVBvLUc3cTEzYjB1ZlRoc0h5aHBaY3dMbUV2UWsxLUFXVENOdHFTOF9QVU8yLWFEWTBSY2ZyeDJFd254VTNtSEFNdUVTUVdRWS1VM3RlaEVuclZuNklZTmNvZ0MxS2JnVWhva1k3aXpnYmV1emdvM00?oc=5
+
+### 173. EnergyNow 未公开名称AI产品
+
+- 来源标题：DATA CENTRES: Alberta May See ‘Gigawatt-Scale’ AI Data Centres Under Construction This Year
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=DATA+CENTRES%3A+Alberta+May+See+%E2%80%98Gigawatt-Scale%E2%80%99+AI+Data+Centres+Under+Construction+This+Year)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：42/100；审核状态：needs_review
+- 发布者：EnergyNow
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据EnergyNow公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHVkaGNLYmRZZ2NqUm1DakVZNjltZDVsaGJjNGtzai1jaWVxY2lYMjlpRndMNWItdHdPeEJyelFSMU1KTlJ1OTVWUE1TYW00N0NpNXZTZlNyZVZBTkpBa0F6T0JWS2JnRWJmVnJxNG4wV3dhNVcxZjBvaU0tbEpCTk5YY3huQklCN09DdzdwWnBsd0RfcUtjMDBLeU5HcHNQX1ZqZEdWeDE?oc=5
+
+### 174. Tether AI Research VisionPsy2 for on-device AI
+
+- 来源标题：Tether AI Research releases VisionPsy2 for on-device AI
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Tether+AI+Research+VisionPsy2+for+on-device+AI%22+Tether+AI+Research)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：42/100；审核状态：needs_review
+- 发布者：Traders Union
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Traders Union公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFhWM2hrZ3FGUzdILWx2MFp2bGFuNTFjUXFQMkQxdEZ4aVFoRTNPLUdKdEhSblUycDgyTmNhYjdGMjhrRURXak9uVDdyYlVZWGt6dVIweThZZHRMQUJDQUtIU0tyNUkwVVBrN0pvZ3ZmX1pWNERmek43d2NKdzhhMVJWSlZ0ZG9QQ1pxS0ZYVWhhbHlZMEdUNkp3?oc=5 · https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYUdudUlKUWlVOXp2ZmlmeWk2WFdGdXhwbmJsQzYtMEhPSGFBeHZoN1UzbmdjTUFFSEd6eXVQYlJPZ19hYUJPNUc2NVNvNUREcG1LOVJzaVRiVTl5NVJjNm9vRDF5STVSOTRCbXNhTXc4aUhxQzE2dTJXb0o2T2JVdkFhUUwzQjlrUTN3U1RZeWU1MXZJbXVveGhNT2RweDI5UzdqS3FabUZ6eWNWUm11aVdnNmRsako1d3hIM0Vndk1QYVlwdXNCQkFDMVBIeGdmR1pzZVVwcEFLN1d6OGpUWA?oc=5
+
+### 175. 巴西银行联合Wise 多币种账户服务
+
+- 来源标题：巴西银行联合Wise推出多币种账户服务
+- 产品名称状态：描述性名称
+- 产品分类：银行运营与客户服务
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（银行），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22%E5%B7%B4%E8%A5%BF%E9%93%B6%E8%A1%8C%E8%81%94%E5%90%88Wise+%E5%A4%9A%E5%B8%81%E7%A7%8D%E8%B4%A6%E6%88%B7%E6%9C%8D%E5%8A%A1%22+%E5%B7%B4%E8%A5%BF%E9%93%B6%E8%A1%8C%E8%81%94%E5%90%88Wise)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M3 / product_launch
 - 相关度：40/100；审核状态：needs_review
-- 发布者：BitPinas
-- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据BitPinas公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
-- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
+- 发布者：移动支付网
+- 摘要：该候选涉及银行业务，被识别为产品发布，成熟度暂定M3。当前判断依据移动支付网公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE55X3JhLTNXeFpMQ1JLMUdrbHQ3VHlQbFo0VzVaV1NhRU9JRlZzZTBpQWVmOGM0NnlscG5IX1BIdFpvYlJiQ180dlVTM1gxaVZZLVYzS2NFc3MwWW5Gczc2S2tmOWZfOUY2YTFzbVpJNmVzOTFGOWc?oc=5
+- 证据：https://news.google.com/rss/articles/CBMiY0FVX3lxTE10czd3ajdJTGdkdDJqMUNoSlZnNUhvVUxpdGhtLXc4MFlLY00xY0R5UEFDTlZ0Y0ViLWZNM0lSY1BEUmQyTU9RTTF5ZmhTTWpLQm5aT3BOMFh4Q0Z6VjlhZ3pEQQ?oc=5
 
-### 10. Unite.AI 未公开名称AI产品
+### 176. Stock Titan 未公开名称AI产品
 
-- 来源标题：OpenAI Reaches SpaceX Agreement to Keep Models in Grok Build
+- 来源标题：Nasdaq's overnight session starts Dec. 6, adding exchange liquidity for Webull customers.
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+Reaches+SpaceX+Agreement+to+Keep+Models+in+Grok+Build)
-- 官方地址：暂未确认
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Nasdaq%27s+overnight+session+starts+Dec.+6%2C+adding+exchange+liquidity+for+Webull+customers.)
+- 官方地址：[https://www.nasdaq.com/](https://www.nasdaq.com/)（官方机构主页，非产品专页）
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M2 / commercial_agreement
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Stock Titan
+- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据Stock Titan公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivwFBVV95cUxQRndndkxRSWtFenpDeFQtT1hzU2hIVnZGX1c2N01YeHJLT2l0WVhMUEtuaEp4Z0lqUGI3NE9rUFM3MUN3MDVQMUZmUWNTX1E1N2lLeVo0aTNwYkJVNFRwU0tJVE1ndTYtS0R6R0x0OGlKT0dNal9FdTlmdGp5RXNtY0NpUkpHWHhBTlU0aE9HMkVocnlHZmk2Qm90SnA1OEVVUUhKdTdIS19BTjlwc3VDN3N3TkNpOEthTTNEWGtzTQ?oc=5
+
+### 177. Howl.Link 未公开名称AI产品
+
+- 来源标题：N26 and Mastercard Extend Strategic Partnership to Power the Next Era of Innovation and Growth
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=N26+and+Mastercard+Extend+Strategic+Partnership+to+Power+the+Next+Era+of+Innovation+and+Growth)
+- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Howl.Link
+- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据Howl.Link公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NTjBUZDdLMkZ3dkdXOXkwOEZQLU1QY2p1MFkyU1NfQUw3VG5ORzFfdUtyRjhEb3d2WjFV?oc=5
+
+### 178. Patna Press 未公开名称AI产品
+
+- 来源标题：Patna District Administration To Create Land Banks In Every Circle, Launch One Block One Product Plan Across 23 Blocks
+- 产品名称状态：名称未公开
+- 产品分类：银行运营与客户服务
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Patna+District+Administration+To+Create+Land+Banks+In+Every+Circle%2C+Launch+One+Block+One+Product+Plan+Across+23+Blocks)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Patna Press
+- 摘要：该候选涉及银行业务，被识别为产品发布，成熟度暂定M3。当前判断依据Patna Press公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
+- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxNTlhmUnFod0VRY1hDUU4zYVJ2MkhFeTRObGpnVnp4NmdxcUEwQ0hqdkl2dGhiN2tHMUpCeEtJT2ZITDc5YUdGdGp5WkctX0VEd0IzRE1uVTF6c1RuaUFDZ3pZc1hxNk5wWVlsYkNsbTFBVnhILTZqeDE2SGQ2bnJPX1lOSEtKY0M3eVhiNWZDb1JsOWFPYjVkMTl0Ni0?oc=5
+
+### 179. GDRFA Dubai WhatsApp Visa Renewal Service
+
+- 来源标题：GDRFA Dubai Launches WhatsApp Visa Renewal Service
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22GDRFA+Dubai+WhatsApp+Visa+Renewal+Service%22+GDRFA+Dubai)
+- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Head Topics
+- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Head Topics公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWlZaDhNTVFYdWpVaUNNUnB0OUJjQnliQlU0ZEdoQzhUZHJXaUJVTGRkTU5feTloQkxjMnRyQ3kzWm53S2xlUTZ6UXc2Y3FVNVhHRU16Ny03Ym9SSFNabnA1dVZwbTRrLUVjTFlSZy16VWxuMDFGaEdBRTNad1lmUmp1bmdtTFlwZzVvMWdicDV5dUVl?oc=5
+
+### 180. Financial IT 未公开名称AI产品
+
+- 来源标题：PhotonPay to Introduce Seven-Day Settlement Capability Through Mastercard Fast Funds
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=PhotonPay+to+Introduce+Seven-Day+Settlement+Capability+Through+Mastercard+Fast+Funds)
+- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Financial IT
+- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Financial IT公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjJpVWxZRHQ5dTg0RXo3ZWFTVFlETklBZ05sWUs4MWtmTkMzWEVzVFVDeF9zSFA0UjF3TVJGU0FuTlV0REtjYngtdV95RzhtQ2xpLVZMQzg5RlQ5a21HYTctb25BT3hNb09VVWZGYXNOcC1uVFRrYzVnOTNjMkJoa2t0SmpndjZjbTQwNHQ1WTU3cFFmN21oeGgwVVBJbFBsZC0tZ3BEME1JR2xHVmVWSEtQcjdWVnRDZzNB?oc=5
+
+### 181. Seeking Alpha 未公开名称AI产品
+
+- 来源标题：Microsoft: Brace For The Second Wave Of SaaS Apocalypse, Possibly In 2027 (NASDAQ:MSFT)
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft%3A+Brace+For+The+Second+Wave+Of+SaaS+Apocalypse%2C+Possibly+In+2027+%28NASDAQ%3AMSFT%29)
+- 官方地址：[https://www.nasdaq.com/](https://www.nasdaq.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / pilot
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Seeking Alpha
+- 摘要：该候选涉及金融机构，被识别为试点，成熟度暂定M2。当前判断依据Seeking Alpha公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXgyT20zVmlQMmt0b25MN3RKY1pkMzViOFVzTlM0ZzhVTXZua05VNDkySmxYY2VVQmxLZGhERklfMUtTQURWT1lXZ2pxckJDRzl6NjhTdmhtbWxCMW5yZXQ2TEZyYS0zV0EySl9EVVpVV2dIakdmMnByVWdCd05wakpSQnYtX25tYzJaT3AtWjlhVWRSNVpLQ1FiVUJoeW9mUVdVR2xWbUpvS1hE?oc=5
+
+### 182. Gate.io 未公开名称AI产品
+
+- 来源标题：Gate.io Integrates LayerZero’s Zero Blockchain Into Web3 Wallet
+- 产品名称状态：名称未公开
+- 产品分类：支付与钱包
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Gate.io+Integrates+LayerZero%E2%80%99s+Zero+Blockchain+Into+Web3+Wallet)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：40/100；审核状态：needs_review
+- 发布者：CoinTrust
+- 摘要：该候选涉及支付，被识别为客户部署，成熟度暂定M3。当前判断依据CoinTrust公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWhxZkFDX01fNVVFcy1HMUZ5MVNqYlVFWms1SVhuSERvaEFxMmxkVkZTcDFLU3hxdjFCNi1SSGViX3lBb0EzeVVlRmRwMjVCRzYwMms0NmFlb1E1TzhRbmJzalRIZENoLTIwM3U4bWZTLWZETklCNXdoM0ZmOHItQVQwbDg0TVBmOGZ5VmdyNF8yUWsybk0zQm1GRzdhRmQtMVHSAacBQVVfeXFMT2wzcnI5emx4LXhDQlNsUGloelQ2UVFpMTlzd2VYMVpMaHpwWXRUUEloWm51MWJTX0FvazktZ0dXMVc5RlI0bE9GX1VTNkFhOTdYVUVJTUhSUDZyYTdYbkNFUWFtejlvYjRtZmJRMDVYYTU0MDM4NHFnTFZWMG9vWElFNnhuLVFqOWVWZXJxNlR1T0FJYWZJZVYwemdFRDNBNVh5UUY1LWc?oc=5
+
+### 183. Bybit Copy Trading TradFi Waitlist and VIP Priority Access
+
+- 来源标题：Bybit Copy Trading TradFi Introduces Waitlist and VIP Priority Access
+- 产品名称状态：明确产品名
+- 产品分类：投资理财与资本市场
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Bybit+Copy+Trading+TradFi+Waitlist+and+VIP+Priority+Access%22+Bybit+Copy+Trading+TradFi)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：40/100；审核状态：needs_review
+- 发布者：Thailand Business News
+- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Thailand Business News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
+- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3VpRWp1a1ZRNUNkYV9LOTdRSVlSRkVKcm10eXNGYmNKWkIydXpob292SVBQZnI4TTFzZFBrTUh6OExRenN4aERoVjgybmp3enFvYXYyLWRxMnhzTjlXNng2T042Y1JWZzJmVEFDUlJIZG52aG1OeWoweDVwVDFyY2xWa3N0YmNFT3MxSWl4VVJMZGoxQlJ0TFRDN3FadUF4bkptR3lodGRWc01wbVpqVm9hcjdYMkU?oc=5
+
+### 184. AD HOC NEWS 未公开名称AI产品
+
+- 来源标题：UNUS SED LEO price: Bitfinex details Solana privacy payment launch
+- 产品名称状态：名称未公开
+- 产品分类：支付与钱包
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=UNUS+SED+LEO+price%3A+Bitfinex+details+Solana+privacy+payment+launch)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：40/100；审核状态：needs_review
+- 发布者：AD HOC NEWS
+- 摘要：该候选涉及支付，被识别为产品发布，成熟度暂定M3。当前判断依据AD HOC NEWS公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMixgFBVV95cUxPbm5qRWR3d3M4dko2djZFTDBVZFVGSm9fM2FpRnV1dFBkNHlRZW56ZFEzZDZ6SVo3Q0VpTWwteFJzNGo5UmpvcWx2dzFFZG5kblRDdkdrbnJIRXliS3RoNDhHNXk2MXpjQUx3SzRZM0t3OUpDTGVXbE5QVFFrcF8zRzAzZTRoNU53VkkyaTE2YXpaZThDWEk0N2RjWXRfMnd0YzIxaWlmbDdtYTZkc2dfOVJrM1VVQXlSMlFMTGJkN2hzaENGd1E?oc=5
+
+### 185. SSBCrack 未公开名称AI产品
+
+- 来源标题：Ripple Delays XRP Ledger Lending Launch After Validators Flag Security Issues
+- 产品名称状态：名称未公开
+- 产品分类：信贷与融资
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Ripple+Delays+XRP+Ledger+Lending+Launch+After+Validators+Flag+Security+Issues)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：40/100；审核状态：needs_review
+- 发布者：SSBCrack
+- 摘要：该候选涉及信贷，被识别为产品发布，成熟度暂定M3。当前判断依据SSBCrack公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
+- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxQR0tyZzVFYk5tM0dyTlBOY1BQSml6UGJDS1NBM1RoMWZDb3VFME9wUThHREdzTHdmRVZDaU55RFpDVnRta084aUhqajI4REg3U1ZOekVtOWZ4S0VKbUNtSUpoVzhRTVZQRkR5MXpBSktRcjJXTmhjNkJ5bHV0aGg2R3RqX2NjUGVEYUxpWm1JLUlSUjdTZFhkdUI1cnlpUmJXYW5LYlFXUQ?oc=5
+
+### 186. au Webポータル 未公开名称AI产品
+
+- 来源标题：AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS%E3%81%8CAnthropic%E3%82%84OpenAI%E3%81%AEAI%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%83%9F%E3%82%B9%E3%81%A7%E6%8F%90%E4%BE%9B%E9%96%8B%E5%A7%8B%E3%80%81%E8%87%AA%E7%A4%BE%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%86%85%E3%81%A7%E6%9C%80%E5%85%88%E7%AB%AFAI%E3%82%92%E5%AE%9F%E8%A1%8C%E5%8F%AF%E8%83%BD%E3%81%AB)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
 - 相关度：22/100；审核状态：needs_review
-- 发布者：Unite.AI
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：au Webポータル
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据au Webポータル公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkFVUlZuSElCVS1mdnZxdzlIVFRwUlE4ekdUWmlpY3VEM2tLTm11UTVsNnhxTjlYamRfV1hkUU9vdWxLZzdrN2Q4X1ZwVU5FSzN0R3pFVGVVSGZEa3EzZFo0TVlkYTlZNEw4TEFlVHZjbnVlMmxDQUdIX3czZDlLRlhJNmRvaG5mMGc?oc=5
+- 证据：https://news.google.com/rss/articles/CBMibkFVX3lxTE10RlBrQlNvYVRpMjBqM2NBV2ZYR0VhSUpuYlFRYW85elp2UEF0WjZzX0NXQm95aVF3OTNWOTM1bUF3bG56NmQyN1ZuZk9MOVFYYjVOOUZITFA3NjdHSUFKOVNUYnBXZkZheTNBMDV3?oc=5
 
-### 11. GoDaddy 未公开名称AI产品
+### 187. AD HOC NEWS 未公开名称AI产品
 
-- 来源标题：GoDaddy Deploys OpenAI Daybreak to Automate Security Testing Across Product Pipeline
+- 来源标题：Chainlink price: Fidelity International scales tokenized fund with live NAV data
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Chainlink+price%3A+Fidelity+International+scales+tokenized+fund+with+live+NAV+data)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：AD HOC NEWS
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据AD HOC NEWS公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSlV6MmRmQnZUeExpTFM3cnFXNzlWSllOa09UcGZkSzRaTUZENjRLcTFUUGh6ZkZFMWdGY0NiVUl5cVREMHlkVGZ5Q3N2S2N3OGd0YmxNenB0eFQ2azJDSWdOMTVNLWZPeDVNbC0wSHd1QmJMX2VIRmtaX0dheWc3V1V6Z2JJUDFiRWRyclNlUGxpT1RXTjFUY2dTM0V6U3dIR0JmZWtiSmZlcHJSTzYzcm40UlI0QjlxVHBaVmpfVmFlMUxTQjJhQ2g5UGIzRWZxb1NnZWdrNDg?oc=5
+
+### 188. Zocdoc 未公开名称AI产品
+
+- 来源标题：Zocdoc Integrates Real-Time Booking and Deductible Checks into Meta’s Muse
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=GoDaddy+Deploys+OpenAI+Daybreak+to+Automate+Security+Testing+Across+Product+Pipeline)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Zocdoc+Integrates+Real-Time+Booking+and+Deductible+Checks+into+Meta%E2%80%99s+Muse)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M3 / customer_deployment
 - 相关度：22/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：HIT Consultant
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据HIT Consultant公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE5abUhYV1FrSVhFRTYyV05DM3k4R1FBSksxcFZzRVh1R1BpY3I1REgyUllKb0pvREZEelNhemNhcUJqa2dZem9BaTZVa1FONWF1M1RRTU1DM0xuZ0J0MWlNSk1SNkFaSEdqTEVrRTA3XzFnMS1WQUE?oc=5
+- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0VsTjFlMjl6NDczWUZRLVNmU1Z2TnM1S1pIZmRHdnl0eTNkYWxOTno2Mk1RYlpVYlk0cFZTaXFKbUxYdTcwUXJhSk81Sl90ZXc4WC1vZ2x5S2xzUkFNbFgweUxUd2RGdlpKeE9SanhEakR1MktoN09wX3JvQWNiRjgySnBkeDJXUXdOY2FEbmxyNWpRR1lyY0p3RnB3LUR5?oc=5
 
-### 12. shattered.io 未公开名称AI产品
+### 189. Bloomberg.com 未公开名称AI产品
 
-- 来源标题：Nomura Eyes SpaceX as Nvidia’s Top Customer: 75,000 Racks
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nomura+Eyes+SpaceX+as+Nvidia%E2%80%99s+Top+Customer%3A+75%2C000+Racks)
-- 官方地址：暂未确认
-- 有效时间：2026-12-03（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：shattered.io
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据shattered.io公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkYxWEptZXhySDBQeXctMU1ZdE9oQXhZRks0bHNUa2VIRWx1VGN5MEkyM2xmaS1wY09jbHIzT0ZiVk9fVE1PdTRIMUJaOUtmb0w5cWU1WGwzcHY3RHZtSGFKNGMyQ2VBbVRvWG8wRWlGbmRfZVdWQ2NUaFRZVHo0dzVubHZxVURBenpiZGxkeEswMG1rZVFQUXlR?oc=5
-
-### 13. www.tokenpost.com 未公开名称AI产品
-
-- 来源标题：OKX Announces OKXICE Tokenized-Asset Platform for Eligible U.S. Customers
+- 来源标题：Warren Buffett Wanted to Invest in BofA. First, He Had to Get Past Customer Service.
 - 产品名称状态：名称未公开
 - 产品分类：金融科技基础设施
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OKX+Announces+OKXICE+Tokenized-Asset+Platform+for+Eligible+U.S.+Customers)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Warren+Buffett+Wanted+to+Invest+in+BofA.+First%2C+He+Had+to+Get+Past+Customer+Service.)
+- 官方地址：[https://www.bloomberg.com/](https://www.bloomberg.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Bloomberg.com
+- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Bloomberg.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGxTTnNVcVJIOG1aYnRPeGJGRUM4UmRTZHpMZEM0T1V4cDBSeHhyZERZbXlJMENZUXRJVk9jdFZuOEdDNWxWaTA4TUxWVXAtSXNaMGs3cVdXeFExUVFYOHRsNEJqeGoyS29SNFk5WVprZmRxa1FHSUxGQlVRS0JGcUlmdlpHUTc4b2p1UHZDeFVvX2E0QmVPUVJxMjB6UGdEQnA4V3loMUlYd0pUSVNrZzd5RVoyZw?oc=5
+
+### 190. The American Bazaar 未公开名称AI产品
+
+- 来源标题：OpenAI reaches new agreement to keep models on Grok Build
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+reaches+new+agreement+to+keep+models+on+Grok+Build)
 - 官方地址：暂未确认
 - 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M2 / commercial_agreement
 - 相关度：22/100；审核状态：needs_review
-- 发布者：www.tokenpost.com
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：The American Bazaar
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据The American Bazaar公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxNODJKVVZqTTVRS04tN2R5NE1GcVFkUmkxV2p4bzhiTUkyVTJCaF9oM3UtbVg1RG52MlhfWE9CYW1lSFJOUm9ZXzRoSmZJdUlOM3pacVVEclJMZERtN1Vzd3E2V2NTT2hoRzhFVF91ODMtTUtjY0dZN2FCem85dndJN0tBMVRidmd4UDNEZ0hIbHI3dURxbVM2ME5RVzZyeFBxd1hCZG1hY3pJakNRZWc?oc=5
+
+### 191. OpenAI Foundation fellowship
+
+- 来源标题：OpenAI Foundation launches fellowship to bring tech talent into nonprofits
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OpenAI+Foundation+fellowship%22+OpenAI+Foundation)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Devex
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Devex公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxPLTRGV2N6M2tqcXQwdmhucnR5YXVWMkxxZ1lFRWNROFFrLVNtLVZrSHUyeXB5TVVIelQ5OVRvcHFhbVdZZ1ZvUGNrdEpCT0J6YVMzWFE5R0xwcktlM1AxelJhTWMyMm9zcmU0Q0ZvYkZQLWtvZlhmVm5LU0dfTGdEYjJBbVJISFlSQktOdmZtN1pVcXdHTEVRYnM1SEgzdmtFYThEOVFFSW0wb0dB?oc=5
+
+### 192. Yahoo Finance 未公开名称AI产品
+
+- 来源标题：ChatGPT Accounts for More of OtterlyAI's Paying Customers Than Google Organic Search for the First Time
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=ChatGPT+Accounts+for+More+of+OtterlyAI%27s+Paying+Customers+Than+Google+Organic+Search+for+the+First+Time)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxOUnpEZ01SX1J2eGNtWG9heE41MEZrYUhteW01ZmNZTWlsbXBSTXhUUXcyY1dFQ29OSS1RX2tzblpERWNnZjlNaklzVHBXODJRTXJTa2tOT2hMd2JNcEFRSjNWYkZXQmdhd2xsRFV4MU12d3VzWDJPdFpxWDBZMlNXVjVreTZGeGxMUWVkTmJrVXptckRldTlyb2MwVmtqQlZxZzVjZVdB?oc=5
+
+### 193. CX Dive 未公开名称AI产品
+
+- 来源标题：Qualtrics appoints Microsoft, Amazon veteran chief customer officer
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Qualtrics+appoints+Microsoft%2C+Amazon+veteran+chief+customer+officer)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：CX Dive
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据CX Dive公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE1sU19TQjF4cUt3U05qUkprRU1ZQ3BRUS03dWQyME9Nb3dzblQ2S1BfT1lqd3RUODZhQW9ybmJQNlVrZFZZd0JJWTRPZFdVdVZXWnp6ZHRzZnB0MGpWTVhNdWk2UHJmV0VzS0lHRnY1eEt4bjc5clhWc09xV0M3cHV1VlFZeWxsQ1JubzJBVkhLMlRqeFJhSE9fdGVJcGgybnVMTDRVSER1ZE1zeVQtM2thbGVhcXJDSjM5RzBjcUZIek5E?oc=5
+
+### 194. markets.businessinsider.com 未公开名称AI产品
+
+- 来源标题：Lunit FMS Now Available in the Microsoft Marketplace
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Lunit+FMS+Now+Available+in+the+Microsoft+Marketplace)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：markets.businessinsider.com
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据markets.businessinsider.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxNRENvdzhtS1pFTV9vOWI5R3NIVWxMUWw1LTZTMXR1ZldtbENfOFJkTG41bzdVd3ZPbVJraGx2T3FxQkJMdzF3RGVxUEcxblNNOENPUWdXR09qMTFsaEtBTW1uby1OX0tYQ3pnLXliVVNGSnhOOE5uS1pydURra1hid3dQN1FXTi1TTTZLaFFCUjE5U2d2NkFjOWxmMmNQaWN3b1Q0d3g3UTZ3RU5MajN1Yw?oc=5
+
+### 195. Premier League 未公开名称AI产品
+
+- 来源标题：Premier League announces partnership with Microsoft
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Premier+League+announces+partnership+with+Microsoft)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Premier League
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Premier League公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTFAwd0VPNmxjSS1Vbkx3ZWFHX0pHWFJEY3l1VndfcEkzMklWTDFWZDY5Ykk3YUpJcUxnbkVGUzViQUVJamxPWTBKXy11amlxUXYxM1JHeDZ6Ny1LbkVsRlI2VnJjaWk3TUF3VExCUWtqMXlpeDBSYVU2bWFZZw?oc=5
+
+### 196. Channel Insider 未公开名称AI产品
+
+- 来源标题：NinjaOne AWS Integration Adds Amazon EC2 Inventory
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=NinjaOne+AWS+Integration+Adds+Amazon+EC2+Inventory)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Channel Insider
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Channel Insider公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTIzWGhPeDFYdy1lNVp1U0YwMFk0ckwtYTFnVU9ZVjdNNkVCVWk3R0REbHhwc0hQeWZfbUtzVkQ5enJZWi0xZkx6Q1JHMzZsM1d0cUc2RlJMZG9lb182N1o5dndFSG80MHNLVy15T1FPNGNUbFdvOE5FdkdrODR6b2NGY2JNbFNydjRiUUxuYXM1RUlNUVctakpCbmlEbHZvRmpsTXc1aGE1U25VZ3duYkZLZk01OWdDeWln?oc=5
+
+### 197. Amazon buys 120 Blue Origin for satellite internet push
+
+- 来源标题：Amazon buys 120 Blue Origin launches for satellite internet push
+- 产品名称状态：描述性名称
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+buys+120+Blue+Origin+for+satellite+internet+push%22+Amazon+buys+120+Blue+Origin)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Ticker News
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Ticker News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVRuSUk3UDJZbU1mdy1SYVFiMXNrTXl2ejdmSHhlVktrM3RaLWgtNWhjY1lHQkZrSUlMaFJtam1fZDVBZ2EwS2wxZW9oV21zTVhBbkZQc19sdnNROEdmVV91VW1sN2hvM1NtRTRSWkZiSUVSSlZzNDZCWkE3dEQ5QjJn?oc=5
+
+### 198. TechTarget 未公开名称AI产品
+
+- 来源标题：Composable architecture key in IBM’s SAP Commerce Cloud implementation
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Composable+architecture+key+in+IBM%E2%80%99s+SAP+Commerce+Cloud+implementation)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：22/100；审核状态：needs_review
+- 发布者：TechTarget
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据TechTarget公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzQ3REh6X0dZNmFjemF0WkhrbDNkcG40eFNnUWF5bEctU3NNeTNLRm1PNm1pTFNDWVJ2alpkRjFJRS14b0kwdEVqM2tHaUttTVR4YWM1Z2VWeW1PYWl1Ul90dzJGdE5qMTBFR2VQWHR4ZTk4Nk5QN3pPdXRsRlRkZnNhdmxUck1xRmY4M3VCUEVYWE56NVdGOHBjZ1FDajM0NW81d0d4dHdoc2N1VUE?oc=5
+
+### 199. PR Newswire 未公开名称AI产品
+
+- 来源标题：IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=IBM+CEO+Urges+Immediate+Action+on+Post-Quantum+Security%2C+Points+to+Technology+and+Expertise+Available+Today)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：PR Newswire
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据PR Newswire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQkZQd0ZLTnVvYkhUWmJXdjFqODlZWEJKRDNYT1NiaGp2QkNnYUNLaERZVTRHQmNXc3FnTnQ1bHFHT2pLODJmcjJvSFlqcXI5SE04Z0h0VUJKaWEzNWNLakkwZ0RXQm5YeWt4amZrOFhIc0tBUXRPTXp5Q0F2eUtxaXZocEVJZEhXaVhaWFVPT2R6MC1OOHlTeWRTNzd2cHh0N0Z0Y1FWaWJJUktLd2Uyc0hEcUhScmFwcmFBZ0FiWmtJTFhrTXFETGMxSE4tQzFPaXhFMEktYTZrcm00aUg3bjNBTzhfSjFKNmhzc3hUSmR4OUxE?oc=5 · https://news.google.com/rss/articles/CBMijwJBVV95cUxNRU5xRzNqMUl5S2g1Zm9ZYWZFb0Z5UE40eUxCTlRQejROUkdYdDBDYkoyNVEtWnBDWUFzTE9BWW0tbGMyU3FOUzh0dGhpWWFPR0doc1B2UEsxZDk1OXpjNjM0RFY0MmtQVkk4dkpFSndIVnZidF91SUltektWUHFndUlYWmxVZDZYZTFuZVBtcmg1ZFhWWkRCX2RvSjJQMkNoWHJCbUFkYkRmMVRKT29mNm9BYzdxeGdKMUdETTA2TUQ5cDBtYUtOd3cwcXdCOS10UWRzUlRmMTdDY1JyczZybmkzbUJuYnJmSFRXX0xtcFN4cFBSa0cyU0NpOVoyd2dKZ214azl5ekEyMHp0Q2Uw0gGPAkFVX3lxTE1FTnFHM2oxSXlLaDVmb1lhZkVvRnlQTjR5TEJOVFB6NE5SR1h0MENiSjI1US1acENZQXNMT0FZbS1sYzJTcU5TOHR0aGlZYU9HR2hzUHZQSzFkOTU5emM2MzREVjQya1BWSTh2SkVKd0hWdmJ0X3VJSW16S1ZQcWd1SVhabFVkNlhlMW5lUG1yaDVkWFZaREJfZG9KMlAyQ2hYckJtQWRiRGYxVEpPb2Y2b0FjN3F4Z0oxR0RNMDZNRDlwMG1hS053dzBxd0I5LXRRZHNSVGYxN0NjUnJzNnJuaTNtQm5icmZIVFdfTG1wU3hwUFJrRzJTQ2k5WjJ3Z0pnbXhrOXl6QTIwenRDZTA?oc=5
+
+### 200. AD HOC NEWS 未公开名称AI产品
+
+- 来源标题：Palantir Wins $300 Million Polish Army Contract as ARK Trims Again and Analysts Lift 2027 Targets
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Palantir+Wins+%24300+Million+Polish+Army+Contract+as+ARK+Trims+Again+and+Analysts+Lift+2027+Targets)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：AD HOC NEWS
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据AD HOC NEWS公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaVRyVFlpVWZVcW84MHpJVzVvNHZhLXhURG5jNmFZOWRhYmhwMjBXVGhvd29hc2J6c1g5NllPNE5ILTBfQkVaYTlUVF9lU012OFFKeXJEWEpqOTRPYXZXTnU2cTFoQlUzVWd4UllWdHlXU0ktbmdXY1NhQ29Ra2RadDdfc2otSHNNRW5CWm13dDQ0VktCWFJBZVVzXzlORTF2MnU3Y29ORTJjdWtEeVNVVE42bHluUmlBU3ZROV9RRVFBWkpLMF8tRDhhdlMySlh5TUdkMmIxdzA5cVZzeXFDWThyV3lfamZaZERZbnZZTldWX0tjUGQwZHR1N2s?oc=5
+
+### 201. How OpenAlex went from week-long batches to daily on Databricks
+
+- 来源标题：How OpenAlex went from week-long batches to daily releases on Databricks
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22How+OpenAlex+went+from+week-long+batches+to+daily+on+Databricks%22+How+OpenAlex+went+from+week-long+batches+to+daily)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Databricks
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Databricks公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMimAFBVV95cUxOdjBLdDRNcFcwOHh3RVQ0Q1BHaGhlaUZxMHhoaEFPaXBJX18xWjR1OGEtVXhzWG9BQ3dpb1dMdWVxNm5iN3hVY2pSSkRmZWRmQjE2bEFzaW9JWS1Gc0RkMVBWM1VIcHZoOEVLdXA5akpvY3c5dG1SNnVhdEJUNjdJTF9UQ0pBWEJHMmpQQkJtM3RiTi1ic3pVNA?oc=5
+
+### 202. Salesforce Open-Weight SOV-Omni-1-Mini for Voice Agents
+
+- 来源标题：Salesforce Releases Open-Weight SOV-Omni-1-Mini for Voice Agents
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+Open-Weight+SOV-Omni-1-Mini+for+Voice+Agents%22+Salesforce)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0g5OHktYmFGS0wzZ2p0dGFRaGpEN0RMWG9IcmFUSnA5aURSMU92R1ZuaHhfSTJjMVpOazJzY21kRktfWkRpTVpXMTVScnJMTlVGNWJrb2RacGlwSDlBT1VNOV9DVHFZQ2dHbnl6NGhHOWpVNV9nS3RnamFhU3RwWktCeXc5WEZ4SWFzOWJaZw?oc=5
+
+### 203. Salesforce Agent Identity and Agent Memory for Enterprises
+
+- 来源标题：Salesforce Introduces Agent Identity and Agent Memory for Enterprises
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+Agent+Identity+and+Agent+Memory+for+Enterprises%22+Salesforce)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHhxX0VaVEFKdUQwSl9KSENRcWFOZDI0VVdwN2tRX0NCS19PUEUzdWdaUjdxeHJ4OGhSWDlKYXVPWTBNckhkemRJQXplNVR5aUtDeWlFUWNaUEliSGpmV2p5ODVrMDhqSmdraWNSRXBuOHhZeW10cnlIR2c4d3I4TVBKb3RXUjBnZjFVR3hrZ1o1Q1F6aWc?oc=5 · https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM0VpOVAwWTZDYi1zN2hTb0lIVTBkWlpXUllJaTBPRUFUaUV0MTNWd3ZzSGx5Vk1hTzZ3dWozeVpScjVIdWxFUy1nQUNMdXZoRGI5NlJOU1luWEpuQlp2WjlQTC0xYkdrWXBpTmxuUGh0Wm9teGRyTVctMlBXcTNQVHpuWjN6aVRJNUN0VWJZeXlqbkRUeDgwb29Eb3VLQ3ZuUjAtTnlDNzhIT0J0cndLa3JrYUtWa1FRUTZ5eXJvbHQtZEVxVEYyc2N2aVdzTmhEYVo0TDdMRG9jZXhQYVF4UHBSSWg0VGVubUNXUy1B?oc=5
+
+### 204. Yahoo Finance 未公开名称AI产品
+
+- 来源标题：Oracle (ORCL) Joins Push For Faster Post Quantum Encryption Adoption
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Oracle+%28ORCL%29+Joins+Push+For+Faster+Post+Quantum+Encryption+Adoption)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmpXN0tNU2xlbmN6ZHYzcFRqSmVDbGhaUGNzSFprVkpXMFFtbHBLOFphNWpqMEhaLUlzbm9wSi1Oc1hpcUVFV0lKTXpCeWl1YnROMmd0VW5SVGp2TGlOOF9hMGp0N3h5Wml6QUYteEpSaEpDbm9GNUdpVWdvdUJILWQyM3Y3ekctdmM0ai1fVl9PUjVWQ09kdQ?oc=5
+
+### 205. Dealroom 未公开名称AI产品
+
+- 来源标题：ATD cuts costs by up to half moving its integration layer to Oracle
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=ATD+cuts+costs+by+up+to+half+moving+its+integration+layer+to+Oracle)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / customer_deployment
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Dealroom
+- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Dealroom公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHBXaVdMTUg3RXo1ZTZkeF91cThtRW1KQlZlS3BQS3RkY2E3NDdUcGNYemZDLVBienNSY1V0bDZfMDdJVU1LNExQYnZuVUJweTNZVzNmVUxHNmV2UjI5d1ZWNWRUVE9xOWNjNE5GMU4tUFktWHEzcy1GcC1oNlRqYnpTY1hTUXJTbHgwOWxQdmVvRllNSkx2a2Z4Q015V0ZkN0VJ?oc=5
+
+### 206. Wisevoter 未公开名称AI产品
+
+- 来源标题：Kern Medical Expands Oracle Health Partnership
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Kern+Medical+Expands+Oracle+Health+Partnership)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Wisevoter
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1VUa1haSUd5cm1kZFlFeXQ5YmwzOG5zbjJqemd3eXBjN29wQnRXcUY5QVAxaUhMM2F0YWl2aVBSbVYzSGFxMlhfTXNjOXRoMDJZU1NEZENvNjQ0SzRSdGd2dmNnMHJVTTVTREg4aVJCQXM1YlZ1RWh1S0gzcmRjQ05tN19sRGZOWWx1bzVib3RWb2JydjMtTkNyMi0ySmNQYnloNjJR?oc=5
+
+### 207. Zhipu's GLM-5.4 on Baidu's Ciyuansuo
+
+- 来源标题：Zhipu's GLM-5.4 Launches on Baidu's Ciyuansuo, Priced Same as Proprietary API
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：TO B。公开标题或摘要出现机构侧信号（api），暂判为TO B。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Zhipu%27s+GLM-5.4+on+Baidu%27s+Ciyuansuo%22+Zhipu%27s+GLM-5.4)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：finance.biggo.com
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据finance.biggo.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE5tenNYa2JlOHVoWUZuMFhBeDJQdWZ5MEVHRGpMcDBpckotVmxZamctZU8taWR2VkNFQWc3VmNwUUt0dHBrbjhqNm40SURVTS1vQVhEQnc1cmRYb0VlQmVyQ3YwSmhoLVJJTktaeGZ3SmhEQUI1QVE?oc=5
+
+### 208. Crypto Briefing 未公开名称AI产品
+
+- 来源标题：Alibaba prepares to release Qwen4-27B model via Hugging Face
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Alibaba+prepares+to+release+Qwen4-27B+model+via+Hugging+Face)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Crypto Briefing
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMidEFVX3lxTE5RR0UwRUY0SjJqZkRXcmZvV3p2Uzdaams1c3piMGRVTUkxQ1FpNnU4Rk0wLUhiaTJ6YzFjd3RWNmExY1JWN3V2QThPSmoyYUhRYndEZTJyUkZpWHUxeEN0ZWYxQ01yOVZfUWJVRDhFdlUzOXkz?oc=5
+
+### 209. Alibaba Cloud QBot
+
+- 来源标题：Alibaba Cloud launches QBot to shift coding assistants into proactive agents
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Alibaba+Cloud+QBot%22+Alibaba+Cloud)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：TechGig
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据TechGig公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
+- 证据：https://news.google.com/rss/articles/CBMitAFBVV95cUxOZjVIdUxjbDJYZ0VPWTlsdTlDSGRicXRIOGZpMjZGUE9HTGJqX1VyUkIxTUpNZ3lOczBnb05oVi1CYUdURW14aTJVMUNWZEJROW5HdVRfMzFVc3hEWUlQdDhQR29tN21nT1lOWG1QRUJtSFYxTU1weXZlUmVRNTJMY1FlT2NwRGRiRUZmeHRIZHhxbVVHWVVfQ3MxYjBrZ29hU2xlTHp1QWx1SlNmVEFZZ21kY2HSAboBQVVfeXFMTkxQeGphMDI3NjYzVF9pWEZVd2wzSlB1MXRseFBOQ2VXZnlFOWpGMllkaTdxTXIwYnJSdDl4M0szS0RYUHZJLVhSLXZQRUFpNFNHWG51QmRpZ3pvX3Zadk92bEJWNlZyeGJrcnJma3ZJZlRpRU1RRnVtODJpdUtlUWFsVDJ4QVpaUThOMVpHVlZTUzFwdDcyV3o3ZkpRV0dkaTdOaVJzQkx2S1p5c0otcHpvOGg4RUZWYVRR?oc=5
+
+### 210. Tencent Toast Web Version and a Creative-Apps Section on MyApp
+
+- 来源标题：Tencent Toast Launches a Web Version and a Creative-Apps Section on MyApp
+- 产品名称状态：明确产品名
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Tencent+Toast+Web+Version+and+a+Creative-Apps+Section+on+MyApp%22+Tencent+Toast)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Pandaily
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Pandaily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMif0FVX3lxTE1hU25RdWI4ZzVQcmgwakJFMURTX1dvZDFkWXowRXR0LWlGclQ4UmlrLUYtVEZzel92NWZFU3pCX0JRQTV1X3dUbmd6THZyU3hROGlXdHp0YVphXzEtaWFOZHQya1RRUFJ3NVJPakhlSzZpWUt0ZVMyT20xRktSVm8?oc=5
+
+### 211. 36Kr 未公开名称AI产品
+
+- 来源标题：Exclusive ByteDance Seed: First Unveiling of Large Model Technical Insights & Official Development Roadmap
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Exclusive+ByteDance+Seed%3A+First+Unveiling+of+Large+Model+Technical+Insights+%26+Official+Development+Roadmap)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：36Kr
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据36Kr公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiU0FVX3lxTE14RG5QOE9RaGpudGZoU00yLXczYlpNRDNjbTN4djFhSFdrai1LZFFQWi1DNThka0I4dmlOQ2pyRF8yeVhrVnNjMXJVRG9qMGVBZmE4?oc=5
+
+### 212. Circle Euro Stablecoin EURC on Kraken's Ink
+
+- 来源标题：Circle Rolls Out Euro Stablecoin EURC on Kraken's Ink, Widening Cross-Chain Reach
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Circle+Euro+Stablecoin+EURC+on+Kraken%27s+Ink%22+Circle)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：BigGo Finance
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yNXVVQWg0RTJBZ0JiWE91dGhzXzIyOXBTZzdLQ0diOGhPWnJxSnN3aVZ1S2JOaFdKREhsVVg5NzlDOE1sbDgwLWJHa1dkVExsaVltVmZRaC0?oc=5
+- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE43RURsRUhKdlJnOS1DdzJQOEJZZEFwUnZFbnJxR01iZTU1UUo5RzBlQUYzVmNNd0k5Z0hOOWFuWnNqRjg0UVVxMW5qV05pdTNwTk4zLU5KUXZvaktzR1UyRnNNVE9WalFvODBmVk9oS0xoVTlxN0E?oc=5 · https://news.google.com/rss/articles/CBMif0FVX3lxTE9nYVBDVkhBdUNoa3RrWVJXeFlvbU14ejJ1N0J6bTl0SUZRakF6VWZvMUdoSWlaeTR5X2lUWTlyNGVaTUl2T29CTUJ4UGRuQ2Fwd0hBbFA4NlVCLWgxd0Z3cFpocmpDQ3doNnBJbF9LOHozZkQ3RkF3ckdnM1ltMGs?oc=5
 
-### 14. dots
+### 213. OKX Upgraded Smart Portfolio Bot for Crypto and ETFs
 
-- 来源标题：SoftBank Group Shares Rebound Sharply on OpenAI's Expansion of Paid "dots" AI Agent Plan and Paid Subscribers Topping 100 Million
+- 来源标题：OKX Launches Upgraded Smart Portfolio Bot for Crypto and ETFs
 - 产品名称状态：明确产品名
-- 产品分类：银行运营与客户服务、其他金融场景
+- 产品分类：金融科技基础设施
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22dots%22+BigGo+Finance)
-- 官方地址：[https://www.ubs.com/](https://www.ubs.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OKX+Upgraded+Smart+Portfolio+Bot+for+Crypto+and+ETFs%22+OKX)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Coinfomania
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Coinfomania公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxNTnFDSFVWTUkyb0R4NjV6czZXSERzWDZyZFFLZXl5MV93b0VjU2RvRmtBaFJnamRxY000bVhlenBHRG51R25UX1QyVC1COVNNcUh2TGE0ektBTkg5S0Q1UVdUM2NBd255WFM0TnNPUU5wMEVtMWYyemtZcElHZGUwNWhadEhfX0dQcGZCaWc4UQ?oc=5
+
+### 214. Howl.Link 未公开名称AI产品
+
+- 来源标题：Funding Circle Extends TNT Sports Partnership to Back the Emirates FA Cup and Women’s FA Cup
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Funding+Circle+Extends+TNT+Sports+Partnership+to+Back+the+Emirates+FA+Cup+and+Women%E2%80%99s+FA+Cup)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
 - 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Howl.Link
+- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Howl.Link公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BZTRoYy1JYjZRbkpDcHJnWFhQZnFLdnNJVUtneDJzc3lNX0RWNlYxWHpoMTIwVnZ6TEJV?oc=5 · https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXF0Y251YW12YXl2V01ZcS1YQ0djTlNrX1pFb2NfZlFraWFXdzVpeHpFa0lOMkpmZFVkdlJwY0NGOU8teWJMbWZTalJFU2xhS3J5Wk14NERNUEdSb0FOY2VWS1NvTDhVQkc1YjZTVXhtWnNzNm55UFRBY04xZlRFc0VLVUJxZEVUU3Y2NEt4V2JsRURRcDJSUXFEMlVkaXVXWnpaMDd0RkhEckUwTW5YcA?oc=5
+
+### 215. 36Kr 未公开名称AI产品
+
+- 来源标题：Rare OpenAI & Anthropic Partnership: 8 Leading Tech Giants Urge Critical Cryptography System Upgrade
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Rare+OpenAI+%26+Anthropic+Partnership%3A+8+Leading+Tech+Giants+Urge+Critical+Cryptography+System+Upgrade)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M2 / commercial_agreement
+- 相关度：22/100；审核状态：needs_review
+- 发布者：36Kr
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据36Kr公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ESUpCYVZVSktmcndHNVRuZDVoQlJuT3pFQUhVbHlRMGRKXzktd2h6TEVjNWpiVGlPTkFPUHd6WVc3SzNzSDhmUjUwaUtGWWppUmNN?oc=5
+
+### 216. Circle EURC
+
+- 来源标题：Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Circle+EURC%22+Circle)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Blockchain News
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Blockchain News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5
+
+### 217. AD HOC NEWS 未公开名称AI产品
+
+- 来源标题：Canton price: Circle targets mid-December native USDC launch
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Canton+price%3A+Circle+targets+mid-December+native+USDC+launch)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：AD HOC NEWS
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据AD HOC NEWS公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVM5allpTFFETVgzMVYtRVdIYXFNbVVYUW1UcnNWeHViQzdKUFlOVnhJeTdBSGp3bFEybTlRMGE2Zk1kRnRPa1YyWkVoRTlRX2JRcFRyc3lCRFJvdVMtd1dSRW5qQkk0dXQ0UjJXbjZfSkZDMUo0YV9LOUFSUHAzdDBHREhSR1Z4SnQwZklSeXQ2SFprTHlEQ1N2UlBaRGlRY3NFalRJVXRURmQ4dlBPTE1lTDJXSVIydHczTUVR?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYlZ3Y2ZuWGF1YXFVMW52am9nWWk5MW03RTNMcWZpSlloX1R5Z3Z5TnoxUGFhMWVsWlFpNW5TWmZtbHU4QUJNcWFzam40cDdTRDdHZXJvM2ptLWVkNWVxcVNoQWRRWDIwQ0twNXV2enZITTBHTUNmT1hXemxJUWxlWDhDVzRYM0JfQlBnX2xsZ3lLMmV3allXeDdxX25ONFB1YktTaHVNWW1NaVBLYnVGS3IyaGZsd1ZWMmx5c0lhY1U4Zw?oc=5
+
+### 218. Circle Group MILOS TOS 4.0 Terminal System
+
+- 来源标题：Circle Group Launches MILOS TOS 4.0 Terminal System
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Circle+Group+MILOS+TOS+4.0+Terminal+System%22+Circle+Group)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Wisevoter
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcC1rd2ZLU1hzWFN6a0pEZHZmRldYQTYxWjRGcEtLXzF2Wmp5WE1XUGFaODNSTjJvQWpqZFI3bnRkS3p2QmFJUzZWLUR6UHpqakVwUXU2UzlUb0hOMkhpOE5sdnlBY3ltdXhDd1R3M3UzVnNycFlhNzJiaHVJLVc0RE1TbVYtenRw?oc=5
+
+### 219. Blue Circle Foods Norwegian Salmon
+
+- 来源标题：Blue Circle Foods Launches Norwegian Salmon at Giant Eagle
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Blue+Circle+Foods+Norwegian+Salmon%22+Blue+Circle+Foods)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Wisevoter
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3RrNnd1QWpTVnREZGtXdmpDT3VmNFRRSGlWQnA1U1FlQWgwd09ya2ZHQlI2SDB6cDZNY1U0UF9FbFFuWEpZTHY0dnhFMXB2S3hTN0s1cHJfeGxTejhLZWlTZWVwMWRtRk5RT2pkeGRHeGdQMDZ3aF9OSVkyOEotRzNyWEZEV2REc3lkYWltVm9MUQ?oc=5
+
+### 220. Tether's USD₮ on Zero Blockchain
+
+- 来源标题：Tether's USD₮ Launches on Zero Blockchain with Integrated Cross-Chain Tech
+- 产品名称状态：明确产品名
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Tether%27s+USD%E2%82%AE+on+Zero+Blockchain%22+Tether%27s+USD%E2%82%AE)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Blockchain News
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Blockchain News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMicEFVX3lxTE93Ml9aeXVZejBkamR4dDNZZzVsTDd4UzBqaG13RXpzeU4yV1ZBNFN5VGFUbVdTVjdxemJDN2dMR25uX25Dc21xbkFNWkVwdFczXzRYclRzM1BOcGJDMWszSzhsUVc3bXJfR0hUY21BRUw?oc=5
+
+### 221. KuCoin 未公开名称AI产品
+
+- 来源标题：Fireblocks Researchers Release $3 Post-Quantum Bitcoin Lock
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Fireblocks+Researchers+Release+%243+Post-Quantum+Bitcoin+Lock)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：22/100；审核状态：needs_review
+- 发布者：KuCoin
+- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据KuCoin公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUMzZDdfaVI1WVV0ZHVzOEVqenZKTHhrSGVCYWRYdVg4NURrZDNRRGZXdzJBSGN6MFRaN1Q3Mi1IRXd6aWZVdzFReUZreUxfLWdINnU3RFFieGwzVzlFeHQxWVZkemV2cVRhUDhXWGhjYkx3dklDRHU3N044QXV0di1zaFlNaFgySEJLbkN6NXEtcVg5UTBJ?oc=5
+
+### 222. Neo News Today 未公开名称AI产品
+
+- 来源标题：Zach Pandl – Grayscale – The Smart Economy Podcast: Episode 125
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Zach+Pandl+%E2%80%93+Grayscale+%E2%80%93+The+Smart+Economy+Podcast%3A+Episode+125)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Neo News Today
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Neo News Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUNERm1kNUVyVTE2d1YzbUJsb2NYOW9mTXMyVk1UVzMtOU9aWVRCalY4Mm90YWxRQmpmSF9Uc3Axd3dkMEJzSkpQdy03ODdnRDVmMEVqQV9zWGJEQ3pPRTY1OF9Dd3JXSkoxX0NIVi14UkJEYmlNQkpYaEdQWk5Oa21zcERRNXFWM3g1TzJxdU81aEZ3MDV3?oc=5
+
+### 223. Blockchain News 未公开名称AI产品
+
+- 来源标题：Grayscale: $59.4M Bitcoin ETF Outflow
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale%3A+%2459.4M+Bitcoin+ETF+Outflow)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Blockchain News
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Blockchain News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMieEFVX3lxTE1CbklfZm9BY3V4YlRJYmJKMFFIaVJsQ1ZPcGRybTdDWXZPYXZMc0w1TW1SZlFaZng3ZWI5WEZLaXQ4RzZSWlVtN2Flc3RILUFVRk9DbEU1NjdjN2thcGR0LUV1N0N6TFR3anNoVDQ0QUMwNGtpeG5ERw?oc=5
+
+### 224. www.tokenpost.com 未公开名称AI产品
+
+- 来源标题：Grayscale Says Quantum-Ready Push Will Accelerate Across Blockchains
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+Says+Quantum-Ready+Push+Will+Accelerate+Across+Blockchains)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：www.tokenpost.com
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyNFRTRFZ2aEpXU0hwSDNfUmhRdXltMGFZeWptZVFET2d2UGpZbHRJb3kwdmh2X09zbEV0Yl9uN1AySFMyVjVGSENxcnVrZTZZX0UyT1YxMktNamc?oc=5 · https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXBKMmY2bEl3dXRhYWJFTGZpN0VMOFUyX0E0bllYek1TbmJtYnVGMkVfeFRnbDZNamRnNkFoaXY5d0tFTnNCUEZkR2pmRzJpdXA0M1NQTWppZkgtSTR2ZmppbFpqXzdJUjF3TVhiNW5qM0QxQXB6VlJfVzJHbmFEWVdlR0RROVo0NGhENF92dmhhYi1YUnhmbVdEaVB6YUZUWV9VaXdR?oc=5 · https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNaU45X21FN3dlam9JWkZ3M0g1Qjl3d2s4U3JjbXZmdmFaeV92M0RxOWRfckdjUjg1U0tCQnBDeXRLVlkwY3ZkZDUwVUU1VEl6ZWVKMlNXLXEyMkE?oc=5
+
+### 225. Blockchain News 未公开名称AI产品
+
+- 来源标题：Grayscale: Zcash ETF Pulls $11.8 Million Inflow
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale%3A+Zcash+ETF+Pulls+%2411.8+Million+Inflow)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Blockchain News
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Blockchain News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMihgFBVV95cUxPWkRwVmVLT3c3T2tlVGozdXZUOGZ2S3h5SGdoeS1ldnlXUHNmbkNTQ1Z1aTM0dGpmeG5tQ2ROWFgtZmJibGNwaVcyNkVkbkNDcUZCek1fQ0lwRlpHblM3bGY4NkdRMklyM2JxcUdsUlEzcHE4MWhCNW9BUS14R3FYZUdiYkVLZw?oc=5
+
+### 226. Blockchain News 未公开名称AI产品
+
+- 来源标题：Grayscale ZCSH: $9M Inflow as ZEC Rises 12%
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+ZCSH%3A+%249M+Inflow+as+ZEC+Rises+12%25)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：Blockchain News
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Blockchain News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTE5TNzJfM0hCZXBJQ1NjdVUxbXZod2FYRlN3dURLYlk3XzlnSUkzcUhNUzVqT1loVHNHd1lBai1zazFsNXdXWVMwcXN6YVlMTGliM0dCN3BhanNlYUlIX1EtRmtXbG5GcVNTbUROVHVnY2VOQkg3QmVuQUZ3bw?oc=5
+
+### 227. www.tokenpost.com 未公开名称AI产品
+
+- 来源标题：Grayscale sees faster post-quantum transition across crypto industry
+- 产品名称状态：名称未公开
+- 产品分类：金融科技基础设施
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+sees+faster+post-quantum+transition+across+crypto+industry)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：22/100；审核状态：needs_review
+- 发布者：www.tokenpost.com
+- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtQ21GM3dZWDc2RWt4RzB5Nk5hdi1qSUVrbUg4ZUQ2RzB6cWZwVXVaS0h3LTQyZUYyTDN0bENSTk85QVpzQ3M4WjBBdnNGdFkwdEJ2dVVLd0Q?oc=5
+
+### 228. Investing.com India 未公开名称AI产品
+
+- 来源标题：Bernstein cuts Snowflake stock price target to $369 on hyperscaler concerns
+- 产品名称状态：名称未公开
+- 产品分类：其他金融场景
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=Bernstein+cuts+Snowflake+stock+price+target+to+%24369+on+hyperscaler+concerns)
+- 官方地址：暂未确认
+- 有效时间：2026-12-03（media_report，置信度 0.65）
+- 阶段/事件：M5 / scale
+- 相关度：8/100；审核状态：needs_review
+- 发布者：Investing.com India
+- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Investing.com India公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
+- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
+- 证据：https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMEpNT3NyQ3IzanlnWlF0eVgxbnkwdTJNR093QUt4WkxoOUMzX0lYTDdaa05HXzdvQ2hnS2xraUl0RlEzVmtiMmdEcjgyenNtQ1RtcUkzeUY3THlIdnM2XzQ5UTktTk42My12Rk9oemtlTGRaME9IdDF6U3M0T05GLXpOckJFOXRUMHdvbXhMeGJBV1N3cWdSZFh5Y3d0eFZlOEV4NDRORC1zNDBuTk5TWHpKb3NKWjJ3bUZtUjNMMGVkX1ZuV2dVaWJNY2xmd1NB?oc=5
+
+### 229. Visa AI Commerce Platform for Agentic Payments
+
+- 来源标题：Visa Launches AI Commerce Platform for Agentic Payments
+- 产品名称状态：明确产品名
+- 产品分类：支付与钱包
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Visa+AI+Commerce+Platform+for+Agentic+Payments%22+Visa)
+- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
+- 有效时间：2026-12-02（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
 - 相关度：98/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及银行业务、金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
-- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE1yVTNSbU9WWWxmZTdCZWJiZmtCSkJZaEI3ay1BT0syMGRKeUN2WlBTQ0tvZTFIRzNMR2NLS2ctQm1CaUtIUmVYYjhWeXR5VldkUEVBNjJaNVF3X0VsNG1BRFZuSjdxRzJ5VTMtNjF1Q0ZYMG9vbkE?oc=5 · https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDBEaVo5M21XendzeTdLQVNlSG5mQ1NXVDBwQ2RWZ0h1a0l5b3BUMnpfeHFySXV3T1dWQlBtZUR4ZGJORkhiOWdGQ1pUZDc4djhseFhfMlVUTkZRbjhZeUdTRm5KVVdNSV9aQmxtaXdDUFVDQ2Z5RWRwM1lLcV9KOU45STI2MTBr?oc=5
+- 发布者：CoinMarketCap
+- 摘要：该候选涉及金融机构、支付，被识别为产品发布，成熟度暂定M3。当前判断依据CoinMarketCap公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：面向AI智能体的支付场景，使智能体能够在授权、身份和风控约束下调用支付服务或完成交易。
+- 预期作用与价值：预期降低智能体完成商业交易的系统接入成本；是否实现端到端自主支付仍需核查产品权限和风控边界。
+- 创新判断：应用设计创新。创新点主要在应用设计：让AI从给出建议进一步连接受控的交易或执行流程；自主程度和安全边界仍需核验。
+- 证据：https://news.google.com/rss/articles/CBMingFBVV95cUxPSTgxRWxlWEhDeWt1V29namczRk5wMGl2U28zdlo3SkV3NDVCbG5zNWFJWWlubG9qeUtfVUZHNzB0N1FaSDR1VkZGaGwwcUc3akVKMVdVV0Q2ZDZrTEdkcUttWHd1eERyQmVsWWNYLVpOemNUT2ZFU0phUDBwVlE0MWQ3ejBpOHdHNEpXeElUVTc1bmpvdVJybzcxVUR0QQ?oc=5
 
-### 15. LinkedIn 未公开名称AI产品
-
-- 来源标题：From intelligent supply chains to advanced materials, industrial AI is reshaping the energy transition. Shashank Garimella of Shell and Amit Ranade of IBM Consulting examine the possibilities of deploying AI at enterprise scale on #TheAIVantage, presented in
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=From+intelligent+supply+chains+to+advanced+materials%2C+industrial+AI+is+reshaping+the+energy+transition.+Shashank+Garimella+of+Shell+and+Amit+Ranade+of+IBM+Consulting+examine+the+possibilities+of+deploying+AI+at+enterprise+scale+on+%23TheAIVantage%2C+presented+in)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：86/100；审核状态：needs_review
-- 发布者：LinkedIn
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据LinkedIn公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnlWVzR6VWZvSzNmbXNYRzh5akhTLTNUV0RONVY4VTlfRG9VUG1lSXJzcUZSNVczeEFIdlQ3SHF0dkswcXAwQ090cllOc1pGemRtRjc5TGNPWUlqbnh3NHN4SjBzTXM3TXBseFAxVkd1b0Z2cnpGVFpJdXpCeklJS2l5R3oyYmI4ZTctbzUtZjE?oc=5
-
-### 16. Nokia 未公开名称AI产品
-
-- 来源标题：Nokia Partners with Neysa to Scale AI Infrastructure in India, Deploys AMD MI350X GPU Cluster in Mumbai
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nokia+Partners+with+Neysa+to+Scale+AI+Infrastructure+in+India%2C+Deploys+AMD+MI350X+GPU+Cluster+in+Mumbai)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：86/100；审核状态：needs_review
-- 发布者：Convergence Now
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Convergence Now公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaUExRGdleTlMbDNmQW5tMVF4eDg5U2ZPb19KY3NSZ1BiVFZ4Ym0wU2V5VTJUTlVJaXJjZ0NkRFU1RDBqSUNuY0g0dWVSSWVJamFiUDRjRC1NbzQxWE9PdlhiV3VOZF8zcWlqdklBeF9zVW02NV9HaGJNcm4yNENTMDh5ZjViZDZWMm51VVRZVUFfbUNkdzBOY0htMW91YVRiczJ4QXlBTlItYkY2Wm9VeVVIWlZrRnhCbFI4UldnRWJlUFVoVGtnZElzd3BLT2hUOU5EOFhrRmdIMW5XWm1B?oc=5 · https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa193MG5taDFVUExsd0M4aGY4MWpJazkzVmlQa3M1N2k3Z3VueW5hQmtjM2lMS014ajYta25MWVJRbHM1NUUzYmd2b1dsSGtldTRrV0RHTGJOTmEtT0JZQ3VvWDVKaG45TktQZDFxcndqSmVpNFItcW1lXzU5dk1MWUFxNUxSRDliWUdXa1Y3VUxpaDlxQzd4VmZFdXNPM2VCLWpjWHVFNnI1RmFKN2Z5OTZPTWxWSmtpODlINHVQT2dNeS1SbDE4N3FvT3BxSDN1YTJDZ1NURVN4RUtIMHNaN3BvVdIB6AFBVV95cUxOMVZqcVFiRURNNUlaN1FqYU5INjZkd1JlLUQ3dUlFT2hyVkpuZ0N5MEN1cjlZUEJpeU9GcGJEY0NFSDl4a2VFTUJWUk54U1VSZWNaUzBEam5HeUViczFCUlR2WjJtc0JmM29HYVJ6WllxZXNxeENKOXJaM1RXeWNpT0JZM29zTWhiaUFMNDk0WTg1b1pVdHM0U0ZwSU8zOHp2Q1FwU0I3WTF1QmZqSDRWeTZESS1XNlgzWDM2X2t2Um5QbmZILXZ4eVpOVmNGMkJhZXpNOWJlQ1ByTDQ5a1dMMUVXLUhxZXNH?oc=5 · https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3dlakR2bmtqMkNiOHRCejV2cHRYWXVPdWdlX0ZpR01ISXM2SFlOM3M3UjI4U0VwdllaUkIxWmlGQVFvMkVXam5wejBQZ29RVnBWY2NIR3RtbTNyVUlWVmduRXRIcy1YNzJfMVBzY3d5OF9QSVFwZ3JMbGZxTkd2UXI3VkhtV0picTItUHZR?oc=5
-
-### 17. Meta Muse Charm AI Device For $299
-
-- 来源标题：Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+Muse+Charm+AI+Device+For+%24299%22+Meta)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：84/100；审核状态：needs_review
-- 发布者：The Decoder
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据The Decoder公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMiygFBVV95cUxPTVBlV18zNzZSa2oxV0g4ZThocUxrYWxKVTF1UHlOcDBaemcwTkM2dnh1OERSRHNWTmU1bmFxc1FNSGJBaHpwZjZCZWg5YXA5aElPeUlCQkJFWmM3UktsQ2RiOTk5UTlVdFdGVDhrWkV5WVpQSFNlVkJsN1Foa3hodEpwQ3h2RGJLbEp0OGF6NnFLQkJHOFFhODlHM2hCU055ZUh6MEQtQkNFTGZTekIxN3BsM1c0cjF3QWUxRFltQVk3dmg0SC13UlNn?oc=5 · https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTJCbHpBVjA0bXNDc3pjaExqVjlBd0k0UzRGUExHMW1pZmVFLU5nRVlJUDc5S0VnUmJvajBmTkxNLWttVG1wc09iYjZlSURYbHRlLXlDaW10azFHTkJ2eHBKek0zdV9XcTUtSnhOWTN4Z2drVkJSamljMnczMV9OVm0yMWNyd1BWWThIckJ4QlEzNHZRM0JZUFlMWGRwaFU?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTZuMUJyOEtGdjJndmNsUkZOX2hQcThpSmdCRXRtUTRjblAxRlV0LWNhZzZyQWdiZ1c3MXZ5LWR3QUt2ZWVHOEJDRHBtRkF5cUJiZ19FMkZ3dGhIOURQYU9jTnJ2VjdRMXgzVnNaZXpGUXNkSm12Y1E5cDVrNTV5aVV3d1h1dHU2aU9rWlVsTQ?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1VaZzdVakt6WVZTU1I0b1A4eHQ2RnJNRUF0ZXdLdGU3Um0xeTNGLV9GQVRKVEpmNzh0Wnh2Z0VGMVJMRVpKSWY2dDBFVGsyX1FaUC04THA3VEczV2tib1BTUWNiM2pLQkgwWXhxdFA0dE83QmtCUGZ1YzE0OUFUYXVGdENmRmtIbldpemF1UQ?oc=5 · https://news.google.com/rss/articles/CBMitAFBVV95cUxQYndSeV81YnFHQlhZUUtES3BFQ3Zqb2MxR2d4X1FyT3pMa3R3WDM1SmhrRzFiUWlucmxuYlZ2WTJlZGVUQmtuX3VSZFZJXzBWUVpaU1hjOGNzTjBiREcwVVdJMFN5NGl2Y1psWEtJMS02TWVJbHh0eWEtU19wbllNYlVBdTQ0SUVPY1ZVckhjMGplM0VjWmgtN0ZoZWFoMVV5VWtqbGg3S09Kb1hLZ2psRVBIMGs?oc=5 · https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcm9vUkRZeUd1V0pXN2UzcTZDZzQ1Y2FTMnBMdjdGMUM0YUIxZlZLalgzV2lWTHRfRUpURFNhV25aTUVZbW9LV0trZHkzbjVFclBJd0hPVUxfTGdmdlNlU2p4WTVWT0p1NzhFZzlhc1NoMHJ4UGJnb0pkaVFReXRKZVBDcVdqUmZl?oc=5
-
-### 18. Coforge Seven-Stage ADLC Platform
-
-- 来源标题：Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Coforge+Seven-Stage+ADLC+Platform%22+Coforge)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：84/100；审核状态：needs_review
-- 发布者：Analytics India Magazine
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Analytics India Magazine公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMingFBVV95cUxNa0Z3UkJIaFItMzJrTHByVktFbHM1UmVJdm5fMHJrT09rSlJvdmpvelBVV0tseEVWMU8wYUJSYk5DOXRybHFvbXlOZmZtUEF3WmFxUGJRWmxIN1UwM2piUGtYcEJXVG13bU9QM2x1S0NvaGV1bEx1eUR1bm1YcTB1U3BTRjNLVGd5RlNkcUxFMlNnVUhvYl93QW9QM3lDdw?oc=5
-
-### 19. Aurionpro 未公开名称AI产品
-
-- 来源标题：Aurionpro Partners with Samvad Consulting to Scale AI-Native Banking Across ANZ and Pacific Islands
-- 产品名称状态：名称未公开
-- 产品分类：银行运营与客户服务
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Aurionpro+Partners+with+Samvad+Consulting+to+Scale+AI-Native+Banking+Across+ANZ+and+Pacific+Islands)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：82/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及银行业务，被识别为规模化应用，成熟度暂定M5。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
-- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkpVb2VnMThxWDVmWEU1aHE2d0dma1JIb2JkZ3FyVUhPbDJjMTdKSUMxMkZ5blpwTUtObjJVS1pEcHFzNjhOVnJOdDdVb1RuRmtNLWlZMTZXV3BPQWg5VkJJaEhfYUpzWXpVLTZidGN1MzVpS19yMkRoMDdobXN2OWhEUW5CUXZnTXV0TVN1MUxwTjZkVzg3MXdVZC1tODM4Q3I5dmlwZUtvbEFqQkNIU0hnbw?oc=5
-
-### 20. Specright AI-Powered Compliance Dashboard
+### 230. Specright AI-Powered Compliance Dashboard
 
 - 来源标题：Specright Launches New AI-Powered Compliance Dashboard, R&D Workbench for Personal Care, and Ithos Partnership
 - 产品名称状态：明确产品名
@@ -413,9 +4193,9 @@
 - 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
 - 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZW9PRF9iRjFfMjhVRFNwcTl5RVMzcE1HZVNiWm5GTGFTYXBSdkg3b1dldGJ1UjJSTEUzaUVjM1hvVnBYNWxPVWdZb21TV25YMlczNjBwQVNFSk16TnowbHJVZk5XZWVEaGpVd2lZaXVxaUd2dm54MzRmTDJ2V3RYamV0emh4VTl6dEY1U3hUdDFKSmUzVFN1c0o3elJJVjJZOV9zdWtIWG5LM3NtUXpXN3Z4T2JZVWJUeUpfdG5FdUFjTGxUaS1BOWtLZEtuV3VJMXR6SFdUVzdwblBkQUpNUmNCNk1qbTFMSEFsaE92YktBMkpjOW1IYlFPczNKQQ?oc=5 · https://news.google.com/rss/articles/CBMipgJBVV95cUxPcHhuX3VncTFkSU9hNVJhODllODN5VjlkczJQZUlYS19WMjUzRC1tVllYMUZndm4yV0JyT041Z0tkVXdjYkdGZ3pYTElYblp5czkybllPaDNGSXV3VWxEV3pkdFJhdWxVekdQRm4tRkd2RkZHWUttR2pYQ1U5RGU4a0djemFCUXBRVzNHdEV5QkxwQkxlTXN5M1lUcjVkcXctUjdrTkNlbEZaNTdnVzBsYkRtb0l1SUY5c1NEM1A3WXltbWhJS3NDdzMzY1B0VGJhWTM2a09OSkZWQS0xbGFocEVNb3oxcHozOUFNcmpPMGJ0cHZxWmpCaXc5dXVkRFRkcDFJUHNkT3NEMndTS3F4WFotQUtlM0FnZ2llbm1wV045am5QTGc?oc=5 · https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGZzUEN5RnRpTFFtMllPdFpnRV80Q3RsbDZKd0dNVW1UdkZCblJMQldDSGpKNHEwWkdJM25RNXZWd0tZNldDalV0NkFJQTQtdUItOW9zMFA3U2Vtb3U3UTkwUlVoNGc1eWlJUW11QU11TGR4V0EtbUVSQXF0Sk9mNmljRGl6UnVoT05mUVJLeFd5NlBqV0xkRlJQVm5oTFJuTkdHcWNpdnR3cTFfN09iajViSTdaRGxxNk9YcFpVSE9pQnhkeU9YdjM1cy1uUHVadnFXNG5MZ2lkaGhtZ1BSOWxHc2dsbXJ3QUdxbGI1U252YVA5ZEtn?oc=5
+- 证据：https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZW9PRF9iRjFfMjhVRFNwcTl5RVMzcE1HZVNiWm5GTGFTYXBSdkg3b1dldGJ1UjJSTEUzaUVjM1hvVnBYNWxPVWdZb21TV25YMlczNjBwQVNFSk16TnowbHJVZk5XZWVEaGpVd2lZaXVxaUd2dm54MzRmTDJ2V3RYamV0emh4VTl6dEY1U3hUdDFKSmUzVFN1c0o3elJJVjJZOV9zdWtIWG5LM3NtUXpXN3Z4T2JZVWJUeUpfdG5FdUFjTGxUaS1BOWtLZEtuV3VJMXR6SFdUVzdwblBkQUpNUmNCNk1qbTFMSEFsaE92YktBMkpjOW1IYlFPczNKQQ?oc=5 · https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGZzUEN5RnRpTFFtMllPdFpnRV80Q3RsbDZKd0dNVW1UdkZCblJMQldDSGpKNHEwWkdJM25RNXZWd0tZNldDalV0NkFJQTQtdUItOW9zMFA3U2Vtb3U3UTkwUlVoNGc1eWlJUW11QU11TGR4V0EtbUVSQXF0Sk9mNmljRGl6UnVoT05mUVJLeFd5NlBqV0xkRlJQVm5oTFJuTkdHcWNpdnR3cTFfN09iajViSTdaRGxxNk9YcFpVSE9pQnhkeU9YdjM1cy1uUHVadnFXNG5MZ2lkaGhtZ1BSOWxHc2dsbXJ3QUdxbGI1U252YVA5ZEtn?oc=5
 
-### 21. ai.payments.mor/payments-ai-mcp
+### 231. ai.payments.mor/payments-ai-mcp
 
 - 来源标题：ai.payments.mor/payments-ai-mcp
 - 产品名称状态：明确产品名
@@ -433,43 +4213,7 @@
 - 创新判断：可能存在实质创新。公开文字明确提到面向智能体的协议或跨系统接口，属于可能的基础设施创新；开放程度和实际采用情况仍需核验。
 - 证据：https://payments.ai/mor
 
-### 22. HSBC Apple Pay in India for credit card customers
-
-- 来源标题：HSBC launches Apple Pay in India for credit card customers
-- 产品名称状态：明确产品名
-- 产品分类：信贷与融资、支付与钱包、银行运营与客户服务、其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22HSBC+Apple+Pay+in+India+for+credit+card+customers%22+HSBC)
-- 官方地址：[https://www.hsbc.com/](https://www.hsbc.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：80/100；审核状态：needs_review
-- 发布者：FStech
-- 摘要：该候选涉及金融机构、信贷，被识别为产品发布，成熟度暂定M3。当前判断依据FStech公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTRrM1N1cHdobVRUSkNhd0hIdC0xNkd0MXNITXlYV2hhWjVwVHFKb25UUTdHZWIxcGpRR1FFcWVCbklUS3V5WUFYRzNoSVV6WHdMenBtSVFTRHMxdlM3X1k1SXZESUdDU1VsbzQ3SkNXUDRUbl9nNGJNMjNmNHd0SlUyM1NnYk91dFNMSF8zaTBiLUNSbHc?oc=5 · https://news.google.com/rss/articles/CBMiywFBVV95cUxOeFIwaUdmNXdMMFNtaHJuOFJKSlJrRVgtVmROY05RZGZ1ckVqcExtSkJYMHpPcktjUXFrMzUtYlNnOWNka3pCMng4Vi00MDZYVEVnQTV1Rkh5YTNvdkxKOXd6OVl5T3BZTGRBWTFZYTlXNUhLOWptc0pPS1ZmemNmdFlfUXVvS01vXzlHWGZzZUhPZnhwZWNLUmR0VHJHejhFMmszdzYzc3ZCUnN0SjVWbUxRcnVhWUg1clM1QnNuSzhJM1pZcTNILXQ3UdIB0AFBVV95cUxNUkxwNlMzLWRSdWxuR183OFE3bTVPQTZFZjhoV1VQLXhkblMxZFRRYy1zVEFHRW1BdVdTZ0Y4bF9uRl8tbnN2S3VOcDFUVlhXZFBOc0NCM3Boc0NsRzVxdTBKTUlHTGthLXNaWGdneXE3bm03RkRVTGdGbjZibVFqWFhOWjdpdElSdF82Z2cyclI1dUhaeTFDMFZndzlHRmVVYl9jc2VESzFZT05BUWxLNTd2aUhFS3cxWWdGUlNUaWxxdUFjM01pTGRlSGFBTHUt?oc=5 · https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRmJDazZKWGxkMkFEQ1RHU0dmWWxzNnZiUFhQdGhNT0tvWEJyRnNCN0RUclhOQTNtbncyQnpPeG1GOHBDbkZyUjYtNk5tbkM5ZTRVdW5XWGRlMmhhZm9VeFFQV2tEeTI5a0c3WDZpY25zNDBwZ1dnOW9Qd3hRbWJia3ZtM241MVhDYy1wTlJ2TG5GNVJrVVVVQWtFRlgwWjZ5MUFHdE14VE8xTVdfaXlNWnY0UEM0b1RMVFRyV3k4cHZ6S05SMUUwZkFYZjdFZ012ZDA5S1VXMlZDSHhDb2twcWg5QVRMd9IB6wFBVV95cUxNbnllcHpuVXp1U0ZMSDRDWnlSQ0c2Q2syR0pQRXY0TS1kb3F4TU1XNGVaeUxjWkZjcXRKVVJ6Z0pKbHpQVzA1aUszSTJ0dVJGUkF3T1VTTHBGUVJ5V3JoR09nRFdnN0VLUE85WU9xZG9VMm1pMGVmRnJ6TFZHUzhiLXhKejhBZE5lT0JpXzJHVjJOTjEwS3VubmpEWE9EaXhSTUU5VzBDcld5NWRRMENpLU1ab09pV2hNaERPbU1JUGJ6RGN1cng3VWlPQ052NFhTU3lKODRvcGkwSXlZeTVGZzNpNnlfRXZJNk5z?oc=5 · https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOTdvcUowOVdBRGduQ3VsbERMemQxMGFhQWs4ZE9ic3lIOHh6ZlZkdVhmT0RlUW1nS2wzYTZyTllIT0hrbFhscnlZSjF0Vm5Xb2I3ajVtTlUwWU91Q1JJNXJ4LXpFUVZjOWhicFBkTU1qdThKeHNMcDBBVnFRbWtXd01zdlNiclFldE03MjRSYng3Q2JTRFZuZTJ2aDdGVGptQS1XWUVxQXVwQ0pPcXJycDF4enVJbjZnM1RJcmplSWRVMG1uaV9QLTBDRUhzRi1Kcm9sUTF2NER0UHN6YlhKUEVSMldYX3NWYTJN0gHwAUFVX3lxTE5LNWU3cWp5MFU3V25GenEwWHd4LVNxRi1TckgwWTVNOTlwVmJySFNzZmdxcXRvQkxGcExrcW1hemV6ZDBvSVV5cXctY1EyQUN4bEdSMWpXNDhxZW9NR2JYNlJRWWw2QjNGdmVGU210bGRIQ0lpVEZkZ2dDSmxtYTRLMFBFdmNyRE02YkJ6Ym1uekh3bmswN0RJWXE0Z1drTm9faXRVRE9YOXRqOHBnWFVBbFM4T1BoT3pYS2hyMTJPeTF3YTlGUmFKZ1ZJT2dOWXhETVZrWGNyNXhucnBTUm0yUDVQQjRhZms5aDBEQnJDTA?oc=5 · https://news.google.com/rss/articles/CBMimwFBVV95cUxQblk2N05reU5vR2Z6NktpeGFXOWVzUFpTZkNvM1poNjhZQVN0cXBncDU4M0RfMW42dTd2NEZybGtPMkZuSlhNVkZsVWFfZkNOR1ZMUm54MHhIdVRDei1mbnNuTDdoYjVfSU9ybWxHX19hX3F6bUdMbFhnM1haUlBXc1c3Y2UtRkFwaGl0V1I5MzQ4VjAwa1Z5QU96Z9IBmwFBVV95cUxQblk2N05reU5vR2Z6NktpeGFXOWVzUFpTZkNvM1poNjhZQVN0cXBncDU4M0RfMW42dTd2NEZybGtPMkZuSlhNVkZsVWFfZkNOR1ZMUm54MHhIdVRDei1mbnNuTDdoYjVfSU9ybWxHX19hX3F6bUdMbFhnM1haUlBXc1c3Y2UtRkFwaGl0V1I5MzQ4VjAwa1Z5QU96Zw?oc=5
-
-### 23. OpenAI Dots AI Agents
-
-- 来源标题：OpenAI Rolls Out Dots AI Agents to UK ChatGPT Plus and Pro Subscribers aged over 18: how 9 outlets framed it
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OpenAI+Dots+AI+Agents%22+OpenAI)
-- 官方地址：[https://www.ubs.com/](https://www.ubs.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：80/100；审核状态：needs_review
-- 发布者：NewsCord
-- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据NewsCord公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRmNaNDRlRWNTRThVN3Nlc094b0lXSFhDN0FpVUJNaktTcTB5ZTRoYTRjMGxBTnFpNTZHVjNFNjdXWVFjSjNtN01sQmtybHpDemQ3SnhBTXI2aFhDdUIyc1hOZ2JJSjBFRDBGakZtVlZBeHRXa3RZMFd6ZUR6LXp4LXpscjdVc29QX3Y3MVJRMFFxb2d3YXMtMTlkbTNwVDhTWTl5SFgyQ2UwbUtLV252bnFpRDdDT2JoNkdWQWtyVGlKWlRrUFhaT2JLUHp1akx0anhrakZVcUs0SDZBcXJlYU9mdHRVTHRuQWc?oc=5 · https://news.google.com/rss/articles/CBMiZkFVX3lxTFBna2RjRFlYQmR6SXRZRUx5SmIxWm9kWlktN2ZDY0EyMFJNU0tEWGRuTjJ4MGdhTTRsd0Z0Tl9OYVJzV25JTW1tZVd4MUlvM1ZlLUNpZFZaNElXa1ZNRENuZk9rLVc5QQ?oc=5 · https://news.google.com/rss/articles/CBMid0FVX3lxTE0yNldUeldaNkdNMW9QR29YX29DQUNraGFHNG5uYVhyUGJ4ZzNRUFg3UDVlNG5oNlZtTzdJYnNQVjR2alJPOFE1bWpoNUluSjZrYVFQc1lfZ0lsUmRkQWR2R2hiUjRoT3B2Y0NMOEcyc2dGTXFxc3NJ?oc=5 · https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVl5cXF4cVl6RVVrM29aQ09mQW1FRjloaVNPcC1JOWFDZ0RVb3RpOFVoSTNnd1pKc0dCN1JiMmpPX1RTWWZsMkNPUTM0LURPQndFN3NhOWlMdlk4dU03QzFBaVBZcWFQaTZ2a3U3QTcwU3VxcndERWhFY3FaZndOUy01XzU?oc=5 · https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5
-
-### 24. Yahoo Finance 未公开名称Agentic AI系统
+### 232. Yahoo Finance 未公开名称Agentic AI系统
 
 - 来源标题：Launch of Agentic AI Tool ‘Muse’ Validates Meta Platforms’ (META) Heavy AI Infrastructure Investments
 - 产品名称状态：名称未公开
@@ -487,61 +4231,25 @@
 - 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
 - 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXcwak96bkxfc3BSU1J0Qk9uYVpRazlpWmZfQllVc2ZEbENUMWQyTGFmV2o0cl84ZUVuV2wxY1FqRWgyc1gzMDk4UlRzYnBHY3dnU3Z4dHdhLWItZlppMGs0M1oxZHJoUFF6SWFzdXF3SzMtcnRrRkE2SkdSVmxlRXJ3elBXaUh0X29xcFJHQWVfQmwwZmc?oc=5
 
-### 25. TradingView 未公开名称Agentic AI系统
+### 233. Forbes 未公开名称AI产品
 
-- 来源标题：ServiceNow seen benefiting from AWS partnership for AI Agent governance: JPMorgan
+- 来源标题：How The Intersection Of Fintech And AI In Wealth Management Explains A Debate At The Center Of The AI Economy
 - 产品名称状态：名称未公开
-- 产品分类：其他金融场景
+- 产品分类：投资理财与资本市场、金融科技基础设施
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ServiceNow+seen+benefiting+from+AWS+partnership+for+AI+Agent+governance%3A+JPMorgan)
-- 官方地址：[https://www.jpmorgan.com/](https://www.jpmorgan.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：80/100；审核状态：needs_review
-- 发布者：TradingView
-- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据TradingView公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS2RHbFl5Uk1sSllMNEx2MGNFUnVJalhTMnZpNjUwRDVpLXFqb2xudlp5NVVmZGdXVFRJTFZWZThObFd3eGtqakdhWWJNZmlQMnRDVE4zXzh3NllJbm1LV2NFUTV0LTFtMzZfQ1pJWHlTaF9mcXdndkJBZXdTZnh6eHFPdFZzWEdhNHNNN3VYV1lRVlh5M3JGTDNKT1kxdld0R1JJcEFUSlJKZzFhcEloelluSDdnM25mMU80QVBaanRQNkx0dlBjT0JoUk9VSjhSekwtRnY4Z1NTZU0?oc=5 · https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHpCa1RnWURIb2JxWDRYbFBybGJJLWpsWU4tZktTRU1QWVpxMl9jcGVUY2FFT0ZGUnI1TndZT1VnOUVoVWFBN2R3NGhrbTFTbHVnX2pBRDFva1QtNUFBZnllMWR1UkZxbkFFYXhDNWpFbURyRVVLLWE5VXpibW5VeEZpaUJkOGlhT19Z?oc=5 · https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUNFNmo3cTd2aVExTno5S3lxeElkY2lZM29nb2NCM1FIeVF6ZlllbDg3b1lhRzZHRDVHMG9nSDZwbDVkdTFrNnZzQnJpU0N4em1Hb1Y2MDg0M0JyUE0yMlVPV2I0ZXh4WDdHR2l5TThXUFN2NG0yaHVuSnRMNXgxYVNLT0hFd2hzWFJMWW9nd1d6MENMTmQtaTZtN3ZiY2xwT2oyQ090SWRvOTFEeW9XUXE2NTNxZlZNemZvOXNPOHlEQ2VNa1E?oc=5 · https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uWENUc2VpQnFnYXNuZGdTVXNvZU4tSlE5RUpFQTlQRFdtTVBEaTJOdG5nUmpQNFYtbElkbTk4ajhodFRuRjdaeFplOTQ0WjlfdmNIcDllT2k?oc=5
-
-### 26. RWA Global Inc. $CHINA
-
-- 来源标题：RWA Global Inc. Launches $CHINA, a Reserve-Backed Stablecoin for Global Settlement and Agentic AI Payments
-- 产品名称状态：描述性名称
-- 产品分类：支付与钱包
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22RWA+Global+Inc.+%24CHINA%22+RWA+Global+Inc.)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：80/100；审核状态：needs_review
-- 发布者：FinancialContent
-- 摘要：该候选涉及支付，被识别为产品发布，成熟度暂定M3。当前判断依据FinancialContent公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：面向AI智能体的支付场景，使智能体能够在授权、身份和风控约束下调用支付服务或完成交易。
-- 预期作用与价值：预期降低智能体完成商业交易的系统接入成本；是否实现端到端自主支付仍需核查产品权限和风控边界。
-- 创新判断：应用设计创新。创新点可能在智能体工作流设计，而非新的底层模型；是否显著优于常规自动化仍需产品细节或生产指标证明。
-- 证据：https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdU1QOWUtV2VqeTFqdWVia3Ric2QxYmVjc3hEaXBZaFU0NGJBVVNVSGFBcXZWT0lFd1M0VTV0TktkaE1HWEVXMkVyTzRMQzdHcEJVVklPbGU4SDdUbE56RzVtSFpHcG13YmJHRXBvUHJrQkREVE9mdnE2MTdLSWZsRFF6RVBzd1VNMTlRMG9kYXlHU1NUM1VKT1NrX0VMRVByU3c3aDRRYlpRUzNCZTltNFZIeTc3MTJQc1FiQnd2OWsxNF9ncjVsYllTSjcwd0NlQS13dm8taW94Z1pPQkNVaHpYc0FfWGI3VTBRYjlCcV9ISEFtZjNoSHVjc2RIdw?oc=5
-
-### 27. Groww-backed fintech Saafe AI credit risk tool
-
-- 来源标题：Groww-backed fintech Saafe launches AI credit risk tool
-- 产品名称状态：描述性名称
-- 产品分类：信贷与融资、金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Groww-backed+fintech+Saafe+AI+credit+risk+tool%22+Groww-backed+fintech+Saafe)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=How+The+Intersection+Of+Fintech+And+AI+In+Wealth+Management+Explains+A+Debate+At+The+Center+Of+The+AI+Economy)
 - 官方地址：暂未确认
 - 有效时间：2026-12-02（media_report，置信度 0.65）
 - 阶段/事件：M3 / product_launch
 - 相关度：78/100；审核状态：needs_review
-- 发布者：Tech in Asia
-- 摘要：该候选涉及金融科技、信贷，被识别为产品发布，成熟度暂定M3。当前判断依据Tech in Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
+- 发布者：Forbes
+- 摘要：该候选涉及金融科技、财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Forbes公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于金融科技、财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxPb09RdjVfNHl1U21ZV0JUNjRsNTVESVBOQ2FydTlYalVZVmc2V1ZoVXowRndkRUQtUXl5eEtJbkxGbWdoSmJaam5Fb2FnRWttRXVMalBwWXBFRXMwY2xUMVB6el93NEQ4OF91VEdRYmViczZFVFprQVZWbEp2R0NwN2NaX2Y2MlA4bUVTTzFwcw?oc=5
+- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12420832564b809bdca050b9bd38e8&url=https%3a%2f%2fwww.forbes.com%2fsites%2fchris-perry%2f2026%2f12%2f03%2fhow-the-intersection-of-fintech-and-ai-in-wealth-management-explains-a-debate-at-the-center-of-the-ai-economy%2f&c=13838514125216014800&mkt=en-us
 
-### 28. JPMorgan Insights IQ
+### 234. JPMorgan Insights IQ
 
 - 来源标题：JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth?
 - 产品名称状态：明确产品名
@@ -557,495 +4265,27 @@
 - 产品应用场景：用于金融机构、财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXpEb19KRkUzeGRMa2pvakNZdTVZQ3VlSUUyRUhIWmNPcEtDRlpGMHNpc2kzdDVmOHZSdWc0T0NGbjRqaldZM1pVV1llNjg4U01tQ0JKSW9jTUdkQTIwQ2ZHdU1kLWNEdjYzcXNvdTZ4Q0hmTzRFaXV6RFYxRU93MS1qbDFJS0lWZkZtTm9KSGFYeWNxSnRvUVBmaTg?oc=5 · https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHd3Ti0yaDlzNnREMUtyaFpSTEZVU2xJSmRPVnpkbmJlX2RaQTQtVHFFckVGdG1GaEp6bjZ4X2VnRDA2NWVCSEVSOVpaeFRGczVVZENSMlQ4cFBxYTh5UUthUW5hOHh0bzdqcldFTUduazFTU1dPZFhoRjM0TDdMdkw1QVBUcERaODViLWdISS1jZm9tQzUwSE93VE5TOXNFUThITVJpMER4VFU?oc=5 · https://news.google.com/rss/articles/CBMivwFBVV95cUxOQlJHRFJ5dHkydV9jWHByY0xkV3hYRzB4Zk5SVG1ZbmFMb2hKYWs1TFJUeTFrWXFHejZyTXFDanVScTNEVnEyZ2g1ck5pWElZejFaRGJ5aF9Xb1I1c3BPWnZidGtXbExhSUQ0LXNJQkdoR2tkT0RPdlkwR2NDUnJwbEFqYXFuZDhwd3JJWlpzUVV0NzBCQ2NBbkhnMzNFVXVuN2NVRG1JOFZVOTNEdjQ0a3JOTGJ2a2gzQWg0Y1owQQ?oc=5
+- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXpEb19KRkUzeGRMa2pvakNZdTVZQ3VlSUUyRUhIWmNPcEtDRlpGMHNpc2kzdDVmOHZSdWc0T0NGbjRqaldZM1pVV1llNjg4U01tQ0JKSW9jTUdkQTIwQ2ZHdU1kLWNEdjYzcXNvdTZ4Q0hmTzRFaXV6RFYxRU93MS1qbDFJS0lWZkZtTm9KSGFYeWNxSnRvUVBmaTg?oc=5
 
-### 29. FF News 未公开名称AI产品
+### 235. Yahoo Finance 未公开名称Agentic AI系统
 
-- 来源标题：Arvest Bank Selects Visa DPS to Modernize Credit Processing Operations
-- 产品名称状态：名称未公开
-- 产品分类：银行运营与客户服务、信贷与融资
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Arvest+Bank+Selects+Visa+DPS+to+Modernize+Credit+Processing+Operations)
-- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：76/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及银行业务、金融机构、信贷，被识别为客户部署，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTgyMzQxQ2hCb1o5UUYwRnpmNWNjOEVYLXB4SnlQR2JVYW10ajNObHZpUHRoeF9pdFRhQU81NXIzTGtoRTN0SmluTGZoTmZ2MnM4Q0p2bXZKaTFoQlFoQ3hndm9tQjRTMXJXNl9zdV9ha1FJV1FTaWVMX1NNblJXaU40SHl5MTJWRTRuN0tQTXJxQQ?oc=5
-
-### 30. Maldives Islamic Bank Visa Ujrah credit card
-
-- 来源标题：Maldives Islamic Bank launches Visa Ujrah credit card with BPC
-- 产品名称状态：明确产品名
-- 产品分类：银行运营与客户服务、信贷与融资
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Maldives+Islamic+Bank+Visa+Ujrah+credit+card%22+Maldives+Islamic+Bank)
-- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：76/100；审核状态：needs_review
-- 发布者：The Paypers
-- 摘要：该候选涉及银行业务、金融机构、信贷，被识别为产品发布，成熟度暂定M3。当前判断依据The Paypers公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUs3WGZoRjJmVnZjSnRNcFM4bFFKUF9pa0RsdDRKaERhOF9uSlphdjdTMEtqRUhsZ0xkRUEyQ0dJMUJnYjM5OHpVNEI1YldocWlzTkxBQnljZHR3ZndUNVBucXJBaF9ZMUY3RHBEdUNUZXcyWVgteTlzX2JVb1ZPSVVrTGl1S1J0WkZ2Vm8zZVh2NnExVGtIbjRmVW9PVkRt?oc=5
-
-### 31. eu.36kr.com 未公开名称AI产品
-
-- 来源标题：Li Xiaoyan, AI Marketing Integration Platform Practitioner: How AI Going-Global Business Scales Up | 36Kr 2026 WISE King of Business Summit
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business、integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Li+Xiaoyan%2C+AI+Marketing+Integration+Platform+Practitioner%3A+How+AI+Going-Global+Business+Scales+Up+%7C+36Kr+2026+WISE+King+of+Business+Summit)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：eu.36kr.com
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据eu.36kr.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYYjh0VlRiZ01Dal83dE4yVG9wYlNQVmxYNHBwN19mMDgzQWxQVUFSbWVaZzk1NHpNaFUwSkUydDg1N3k5VURWQWVKUmJLM2dsbGlV?oc=5
-
-### 32. Netrio AI Quick Starts for Claude Integration
-
-- 来源标题：Netrio Launches AI Quick Starts for Claude Integration
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Netrio+AI+Quick+Starts+for+Claude+Integration%22+Netrio)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdE1kQmFZZm9VWEYtT0F3anVMVjYxVGhKeWFTcmNnMldRV1dkRDZINy02NnN3Qkd5X1VDRTBaTi1tVlNxaGlCb3dqaHFmNm9UX2k1SFZiMm1GclBhLUZmaElyUW1lbUpfZURWV3NwTEdfMmdZMlhZanFHMXU0cl95NURZcnFSVTN3WUhB?oc=5
-
-### 33. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Anthropic expands AWS partnership with new AI tools for enterprise integration
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise、integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Anthropic+expands+AWS+partnership+with+new+AI+tools+for+enterprise+integration)
-- 官方地址：[https://www.bloomberg.com/](https://www.bloomberg.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M4 / commercial_agreement
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M4。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN2FXaUJ4LWtnTUduclZNNmZSVWxjLUpQV2J2N0xydEVObXR2bFduT2Z3OEhNXzB3RTF3d0R0b2NTRnh2bkwtX0dQWkI3SFZzOWxYNGcyelBYN0pFTGZWYTJObEdYNEU1aXVEdjlJRkNlam9MVWk3M3FaeEVPM05tbUp0NjFINEdWN05NWnF5ZXlNWGxJOHJYb1hWWjQwUURmelBtWkMxY0lOdw?oc=5 · https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQmp6aVMxSi05MWpMYTBmcGtvb0JjZWVpaHE3dU55U056eWRGWVNwLU1FVkhNMjE2eGpXbmZfRnEyUnpDWVJFUnVWZ1RmQlFfZzZSZjBrdkg0U0xja2NkaGZ3b1pTbnpFTlEtR3NRTHZfSjcwNWF1WjBYdEJGREJZMTdQaTI0T2J3Y0NTRkRDaXBDaVp1ZXBtaFlOeTR1dE90aDk0YTVKZFl5QQ?oc=5
-
-### 34. SIX Microsoft 365 Copilot
-
-- 来源标题：SIX rolls out Microsoft 365 Copilot to 4,500 users, with 93% active in 30 days
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22SIX+Microsoft+365+Copilot%22+SIX)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Microsoft
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Microsoft公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnViRDBVczJTYjVmcjNnQlhxRGRDNnZObld5QUI2bTNMUk5UTmVac1dpYzdrWVFFb2dZNHE5TlhtdVI1bThyQkhZNHNEbzY1T000d0ljVW01d0dUU0JTVERqc1I1VVJpRE9qUWVGN1FRSGk5T0NpaGNhRkpfTTlzcWpn?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmUzZDR5YzlmMndrQmlYcDhtZHNKSUNCUVNvZVVqbjJSR2xrVF9BdTNwSnBfQ1lsa3VHWWZWQ3RpbTRJQ21SVGJaWXVORXNILWlSNmV0N3RvWEczcFRTbFpfcmhUNVQ1S0xWQkJsMVQ5aUJIY0pBX196RWRTejFXamRJeGo2RmtSME9PWlJzNA?oc=5
-
-### 35. Persistent Embedded Engineering Program for Microsoft-Based AI Deployments
-
-- 来源标题：Persistent Launches Embedded Engineering Program for Microsoft-Based AI Deployments
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Persistent+Embedded+Engineering+Program+for+Microsoft-Based+AI+Deployments%22+Persistent)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Redmond Channel Partner
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Redmond Channel Partner公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMTVkMDhNX0J3ZjdaQ2dyejQtOXR5VHVZbi14U2d0VjRYaFFSUVZ0LTVCWUR1Z3NYVmUxSHM5UEF6UnZfVmFuMm9PcGxFdjdLdjdodzVwdHRqM1RlOUZNbHdSTjB2MjhraFN2dG9ESDU5N3BXT2MybGhZOGJqUnpHdktSWkNFNXpacWlLalRFZ0wwR2tGWVlBcWxIbHRyaFFQUkF1cUhueWhkUlE?oc=5 · https://news.google.com/rss/articles/CBMizAFBVV95cUxOdDczY0Y5MmNhSGRNU3padHBrbWUzWEFPWkJDWDZjb2lnYXZqUkIwY1dGTFpNemFtQ0FKU2VoRHZCVkxFbGhvWGdobUdfMHAzVS14c1FoaE1FMjY0UlNiV2lGVnlLVkg2Q0QzdWJqVU1NUzN1eGltbVpGbGlHZkVYZGdQa2g5ZkhBLV9QaFpGSW9BRFByYW1WdHN0X3FXU2VxWTh6UEZCcUwxNEhIRkViRF9fRWtqbmMwZlpTck1mcnJGbG1FSDA0eUg0RDQ?oc=5
-
-### 36. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Outset raises $80M at $800M valuation to scale its AI customer interviewers
+- 来源标题：ServiceNow expands AWS partnership for AI agent governance
 - 产品名称状态：名称未公开
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Outset+raises+%2480M+at+%24800M+valuation+to+scale+its+AI+customer+interviewers)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=ServiceNow+expands+AWS+partnership+for+AI+agent+governance)
 - 官方地址：暂未确认
 - 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMifEFVX3lxTE9MMU14Nk9RTHpYYWtzd3d0UkNYbXFpeWtvLVJMZVBSUmpSM2FhLXJ0TzNVWVAxYkFhLTZwNS1adXFWeEhENjdVYVlsdDFrTGlPNDBBZ1ZtbWJoaG1GMFVmZi1lQkJlMVFzVFZtZG8waDluTnZwalhoM0ZkNUM?oc=5
-
-### 37. MDC News 未公开名称AI产品
-
-- 来源标题：Nvidia Selects MDC to Pilot New AI Courses
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nvidia+Selects+MDC+to+Pilot+New+AI+Courses)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：64/100；审核状态：needs_review
-- 发布者：MDC News
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据MDC News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMickFVX3lxTE9lclJTNF84U0h5OFU2UG1rTnQ1Wk1jN3FKSldEcnhwLTRQTWpFVU9xeS14TzVDV2xQUVZ0bENFY2xsM2l5ZFd5bjZlNkVvM2VhS3RXTTZ0NW1INW9CUzJQU3dfU25vTDRVeDctbU5jcEN4QQ?oc=5
-
-### 38. The Fast Mode 未公开名称AI产品
-
-- 来源标题：HPE, AMD Expand Strategic Collaboration to Accelerate Rack-Scale AI Infrastructure
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=HPE%2C+AMD+Expand+Strategic+Collaboration+to+Accelerate+Rack-Scale+AI+Infrastructure)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：The Fast Mode
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据The Fast Mode公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXVmOV9TM01qRk5xRkRmUmVxWXpZV0JXc2VCOEVmTDV5R2lqdlJSOXBjZktMM0hZMXVYUHdlZEhsOS1lVjFqVXh6a2YzUkVUdkl4QTJnRjZjZG1EMm9wWHJ3NENpMS0tbjU2YXREWXJfcWdseE52RWZfRENuMVktV3F5dERqNU94TXRReUNnWDEzR0UxS0lVWjdPQVpYNk1TQndrWWcxU2NSQXZKWUVRRm1XZG1wUlhydW16SmVlYWlsUURMX2l1SEh5dW9IYi15T1E?oc=5 · https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3kzeUtmaWhDMmpPbFVwYllocV9odmY5QXJIeWRORElib3Z1X1ZvSGhGeUsyV0MxMlBEQVZuMEFKcDhsY1J6VVFyMGk4QnBSYlFMVXNjdkItRVZ4QVAxVXk2bFJVYzY4dk96V3NiaVhCaXVwMFp3WmoxSXNNU3VTNWxVNmk1YVZQejJzSzFTdlpBdVIzWlBRRW02dXF2cEUzRWZEWkZzbDlqanVtMnhlNGl3WHZnSWYtYVFrNjlsZ1JXVWxJRWdGOFZ3VEQ5eGZQYjNiOUl0a3ZtUXVSR1c5TVlXeEVkVjA?oc=5 · https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWktDeXZxS2t6X2VpRjV2cHltdGJOXzdnQVNsOGxKbnJIR2EzOEpCWWhzMHBGbjF3VkdvRDhjal9ucDFxUFhUOGxUa1NhNXZtdWUzdXJodVc2QXVRZVo0TkdMcFdXa1JFLUtaMXdFN1ZKYjcxWWVUMlVib2hxTTduVUZ1bTVlR25wamlzRlNmR1RQYW5OcS1Lakp5dlNIbDFaTjZFVVgxRVVQOXRtNmgtQXdqbVNhU1Y4RjJkYjlaOVFmRjJJVmdObkt0MnBLZXpkTFhXeTFRWEFOYWs?oc=5 · https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmhEczZuS0F4YndFM1I4Z05lQVdmSjdHVDh1X2RabEdEWDZCWlhGdDF5YVd5bGlMVmQ3YzNBb05IbUNNUkxDVjhNTHFRV19acVdzZzExOVlsNDZ5NEdpVzRpVmQtNDZmcGpHeFFZOEgwQ0p2Tk9ZV0hjZEg3UUUzbHNNOElVTl9qaThwVjhjZmhVV2thZjRsd3lxQWRhalFseXhWVldCUld0a0U2WW14REpzNVJZLWZuajhwX1Jwdw?oc=5
-
-### 39. Gartner 未公开名称AI产品
-
-- 来源标题：CIO Priorities: Scale AI Beyond the Pilot
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=CIO+Priorities%3A+Scale+AI+Beyond+the+Pilot)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Gartner
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Gartner公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMibkFVX3lxTFA0ZFhkSm12OTlidkdlWmVoRmlaYkoyMjFCMVdnTVZZbWdqNG92VGUxQ041dHprcklYY3JRSEdObk9QM0ZhckRtZHVvekRwNHFWSkpzN2d4SEtfd01obF9xSGxiaVliTDlBQ1JFRHF3?oc=5
-
-### 40. International Mining 未公开名称AI产品
-
-- 来源标题：ABB helps scale industrial AI with world’s first motor featuring built-in intelligence
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ABB+helps+scale+industrial+AI+with+world%E2%80%99s+first+motor+featuring+built-in+intelligence)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：International Mining
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据International Mining公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1Fhak42WEs5eDNqNkFKdXdZbHpJRERQTVlOTjRIMHVwZXBSYTliVndVN2lPYkZWdHFQWm9scXlwdE95LThvLXFKNzBMeURxOGYtdy1FNUV5V3RRcEpHd0NTZVU2TkRSQ1dTVVM3TEIxYlA4RDVKb1UtSWo5WXdTOFRINm9LOXhSVTkwZlBjNUdxVlhIMmtGX2h0bmRnRWt2SC1odDhJRXM3RktnakZGbmJUNzJsaXhDS1dZ?oc=5
-
-### 41. Nortal 未公开名称AI产品
-
-- 来源标题：Nortal partners with Tandem Health to scale AI clinical notes in Estonia
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nortal+partners+with+Tandem+Health+to+scale+AI+clinical+notes+in+Estonia)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：Dealroom
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Dealroom公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzdJRXRBUXpGeHJNM19ud3lOUDNPVVk1NFR2WENsaVJBQ0tlTU5CU3NTMjhidVFZTUZtSExwdW1hbngwSzJtVlphZEp3cEdLS3Q1WDhHeXN2ZjRNRVNuU0xITHZianJ2dTVhM1NVS2FJZXdLMlEwMHdfRVJDcDZkN2dHNmM1ZGVxZWZXR1lYbEpwZUVKVkc2OFNSUjQ5SlZRM0g1aHI4blFNdw?oc=5
-
-### 42. Amazon Ergo
-
-- 来源标题：Amazon Releases Ergo, an Open-Scale AI Model That Beats GPT-6 Astra and Claude Opus 5.5 in Separate Tests
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+Ergo%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：dev.ua
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据dev.ua公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrWGd1NGFYb21aMFZzSzh6eHdFMXRQdjhTdldaT2ZOX3E2WWZ0QUl3amF3d3JSZXBZMkVDRGFVWDFCUTFfMkl5d0RPRzhESnQ0ZEo0ck9lUzY?oc=5 · https://news.google.com/rss/articles/CBMiggFBVV95cUxNY2o3MkFQZDhLbDR1RFV0Z3M5czctV2FGeHBKdkRjSUZZM2txQjhtZGJqYzdFemp4bFNNM0ZBd2VMTXE5NjV1TXpfYW5aXzdUaGd0bGJqa0hLeExkLXRYQ2VKUU0wR0tkcUJ1RzA1di10cEo1TGNqMVZkdzZPVUhWejd3?oc=5 · https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3R0UzQ2c3TENFcXkzLXdHdkVCVjNzelpqQm1PVkN1VDBYR3Y3dXQ3b0NMZlFYVUU3RmY2RXRhQWUyRF9DSDB5Y3d1bTUwMlEtTHVzTDF3V1R4YVlHRGlab3Vjd1pIWlU?oc=5 · https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GNTU4aUtocWQydFUtbXVQVklmS2p1LXNBUHl3WWVhUncycEhFZzNVU0diTzNBTjNUdzJEZUZRdml5eUx6STBkbEtHR1Z5Q0M1OEk1dWhuOWNicE0?oc=5 · https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEcta1o2SF9uWklZY0JBX1pKUWw4eDJ1aE8zYngzenN3OWRpNWhOSWE3YTRVdGFaTk9vTFFfaTU1dm5Vckd1S243SFlBdGJDNGkyQnZ5alFoTzZ6NVhic3U3WXBzdUVtTVZZb0xzX1dyOW81amhqb0JaMWlpZmlDNGh6Yw?oc=5 · https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdna9IBgwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdnaw?oc=5
-
-### 43. Supermicro 1U All-Flash DBox Running VAST AI OS
-
-- 来源标题：Supermicro Launches 1U All-Flash DBox Running VAST AI OS with Nearly 3PB Storage for Large-Scale AI and Enterprise Workloads
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Supermicro+1U+All-Flash+DBox+Running+VAST+AI+OS%22+Supermicro)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：ANI News
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据ANI News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMihgJBVV95cUxQa1cwZVU3Vlk4R18zaVY2VXNBbXFhN2lmRG9JTnRBejN1YUdmcXprbHZzaU0ySGtYdUk4RTNaV3JvNXMxUVd5WDczMmd5WG1waDliUmJ1eDJZU2N4YjVlN3Y1LXdxdnFNQjBDS3RISG1jM2tmeVBTTVlMV01jcENWTU1pUlZRXzNiWW1rTnFFb1JBMzdwSlNVWjRkZTdGTEpVdGgzRkNqV0xsU3pJMUlIYVZCdE1aVVBsQk5pUmJuQ2RXMHdOVzhpdUFhQnhKbjhCdFdaY1EyRlNfVVl5dHU4dXJRbG8wSEpqRW1HS2Y2TjlUQzQzMGxhTWQ3QzFWSjJ2eEZTeXBR?oc=5
-
-### 44. ad-hoc-news.de 未公开名称AI产品
-
-- 来源标题：AMD stock: HPE partnership expands into rack-scale AI systems
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AMD+stock%3A+HPE+partnership+expands+into+rack-scale+AI+systems)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：64/100；审核状态：needs_review
-- 发布者：ad-hoc-news.de
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据ad-hoc-news.de公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYTFEdWZWRkJIeU5aUGxkcGlyQ0Jrb2psOS1WblhhSU42YUJCenotR0lzZVRhSDRFMUJyaWFTUFZZci1KbFFfeThnd3o3REJ2SDhMYmZzTE1IMHpRZGRJalloYWZLODhiWDkzN2RBNGNpY2ZJVWx3TVQ2NFgxSUxURnktSFRtc0QwWGpLXzhTU3o0c0xyYnlRTXVPN3FkOFhrS0NmN254MlZEekxKaFp6Y25HSDZDOTFuVExjbTZkdUg?oc=5
-
-### 45. Wisevoter 未公开名称Agentic AI系统
-
-- 来源标题：Sones Raises $1 Million to Scale Personal AI Agent
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Sones+Raises+%241+Million+to+Scale+Personal+AI+Agent)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
+- 阶段/事件：M2 / commercial_agreement
 - 相关度：62/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：Yahoo Finance
+- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0wweWhIcHlmdTVSSjFVWlVydV9kWERQMVBqN251cUpMWHRLNzlYWkhOV0hPRGtwS19HX1dPM3NQUGhHWS02aWpKSWxPSFUxeUFyWDlYNURDQVBMZHJUME1fd1pzSkFJbElac285U0dCeEs2bWFhT3NyWHZRYVZzUlQwSWV3MVYxMkx5b245TmtqUkU?oc=5 · https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbHNFcmxiVkxBRm42UjdnNzZtS0V0S0NXRWlYZjlNamJ1NFlxcDlUbi1Pblp2RmlzZVhrd1l3OFpxUEJpWFhLMGRYcnZ4R2pJMW9icTM5Y3M?oc=5 · https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjJ0Z0NNZW1aZ2ZFdGxIMWZCZVFpd1hERDZGS1NnZFU1TnNvSllOcjBIQldaMzVzTUhGdjU2YTEwNEdWRjJaVGRxcWhJRFY0RE15UFhmRkNBMFU1SDJPLWpRbzJyZ3B2cE1ZbDJUVjdsbUpZVlVHOXNPbnk0UzE5NlZEY0libDFOZUpLZEpWaTdqZw?oc=5
+- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHpCa1RnWURIb2JxWDRYbFBybGJJLWpsWU4tZktTRU1QWVpxMl9jcGVUY2FFT0ZGUnI1TndZT1VnOUVoVWFBN2R3NGhrbTFTbHVnX2pBRDFva1QtNUFBZnllMWR1UkZxbkFFYXhDNWpFbURyRVVLLWE5VXpibW5VeEZpaUJkOGlhT19Z?oc=5
 
-### 46. StreetInsider 未公开名称Agentic AI系统
-
-- 来源标题：OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+widens+Dots+AI+agent+rollout+to+challenge+Meta+in+digital+assistants)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：62/100；审核状态：needs_review
-- 发布者：StreetInsider
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据StreetInsider公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWW9GOEhFX3E5TklUSlpUaGxHRUZwd0l3aElSWTBUOFl6N3RGdEFKM0w0bjFuTlN5T3ZHc0RFSWJ5WlJIVUlqU0VDS3Zaal9TR0dsQ1RVQ21GUzNNMThuQ2dwMmlwYmZZa2JiMG9DMXhVSDJzVUF1SkhFWm5qSDM3UTRpUXRkWjlOcnlpSVpMcEhsWnNiRzRzdjNqT1BvSjl3cUVyZzlRTEN5b3hhWlg2ODBUNXVZMkxLWkJENnVKTnBDanJpdkh3Vg?oc=5 · https://news.google.com/rss/articles/CBMizAFBVV95cUxPU0xTRWpaQVNBVmdha1hJODZmUjdTV2JUOTBlMzZ3cURza0V1dkExMl9tZURLcEJxNnB2Rkp2WlBOWEItekxaeUNya2tPcDgtODY1WFh1UzRGVEhPb2NRVFlRV2gzeEt3clV5RjJOY0dqS3VlbjhjTVNTX3NLWWlXMERRajBISDFlTXFWQVo5cVpPVUM3a3ZxOG10UmhMTHpHQ1dadWdXNjY1WGlHT2cyUnQ1dThsY2dYODVLNjhPV1c0ZWY1QlpRVGlxS2U?oc=5
-
-### 47. Anthropic's Claude Suite of Interfaces
-
-- 来源标题：Anthropic's Claude Launches Suite of Interfaces to Build AI Agents with Amazon Bedrock
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Anthropic%27s+Claude+Suite+of+Interfaces%22+Anthropic%27s+Claude)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：62/100；审核状态：needs_review
-- 发布者：marketscreener.com
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据marketscreener.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa29MbzVTbU5jLWJENVhfM0VYS3dVQTduTmRFR2tKOGdGZTN3NHR0RHBlbTBFNnN3bFpFbGNYOTdJTXZudWx2YUtkWmlhRDlLaFpJR0VkNkxOSW1mT0t6UUpsTDdmb25vaUpSRlZ3aDRkR1NQZlBROEpCd1RSU0paQjUzRFpVczR0a2NDNVBpMXBkZ0tCdlRGNkdtVGdFdXpVZXZ3UlRseE51Z1ZON0luYWUtRW5MazZ2WHozR21LTnFDSnBBVTZraXkwY2ctM3lCQkE3MXhR?oc=5
-
-### 48. Tbreak UAE 未公开名称AI产品
-
-- 来源标题：e& Business Pro AI Bundles Microsoft Copilot for UAE SMEs
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=e%26+Business+Pro+AI+Bundles+Microsoft+Copilot+for+UAE+SMEs)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：62/100；审核状态：needs_review
-- 发布者：Tbreak UAE
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Tbreak UAE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMicEFVX3lxTE11b0tuQVZZbVpQLWlxbDhCOGlsbWE0UHZqSmNINWxvOU9JTnpVcFBpNmVnb0ZMZTczT1pkeTlyZ2ZFRkwxOVo5bnM2YncyekkxU2RPUE9HdU5PNWNkSUxwMjNYeG9QVVVXRm1hbjVfSEI?oc=5
-
-### 49. Entrepreneur 未公开名称Agentic AI系统
-
-- 来源标题：Meta's New $299 Gadget Wants to Bring Your AI Agent to Your Pocket — Here's What It Can and Can't Do
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Meta%27s+New+%24299+Gadget+Wants+to+Bring+Your+AI+Agent+to+Your+Pocket+%E2%80%94+Here%27s+What+It+Can+and+Can%27t+Do)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：62/100；审核状态：needs_review
-- 发布者：Entrepreneur
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Entrepreneur公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelRyY2lKaGxPRWFob0pWUFp6X2luYk0tZHZJVWJtTDVQUE11OTg4cXl2SS1DYmFpNGVwS2djbGJPdU9VMWtkenFnS3NJVF9MYXhQTXEtTE5xRUhZOUxqRmZZQmJNRlpaVEJYdEVFNWhRZ2Q2eGJSNzdoNm5RWWctcGhZdTdFdlpCZmxxRGliRFpHUWhvS05xVGZfSHczaUpBY2xIN0FqbEljdmdJVFdSWkdRYWpMTzVCcWhzdlhXTEJ2Z0ZDSFZUSHdieXMwVlFlMGdR?oc=5
-
-### 50. Amazon Amazon Ergo
-
-- 来源标题：Amazon Launches Amazon Ergo to Execute Complex Tasks and Run AI Agents
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+Amazon+Ergo%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：62/100；审核状态：needs_review
-- 发布者：entARABI
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据entARABI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxPemRPUXViZjl3WUFNcGM2bTRhd21DT0kxTnRBbzI1UWNhSktYY2RtVnRqa0pWNjdqc2o5RkRjUFNKNl9uUmFiSWZWX3d2WjdWODhTakRuTXFnUWZyaG9BR3R1WUNnQ1hsRnR5eEUydWVlVlpCZnhEVzh6VVhNVHhNVDJvejN3bXdsZ0I4SklTNGZjNVREbENyWTRHNXRGVFFoZTZERDJB?oc=5 · https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5
-
-### 51. Salesforce AI Agents
-
-- 来源标题：Salesforce Unveils New AI Agents to Transform Nonprofit Fundraising Efforts
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+AI+Agents%22+Salesforce)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：62/100；审核状态：needs_review
-- 发布者：Small Business Trends
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Small Business Trends公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1BHZm40a1VPQ3FhWnR5RUdHWUdNSmhzNWtNYk9NMVkwTHVBdEJrRGxoQXFwT3ZHb1RiaEkwMldqOGtvX0pLUTQ1Z3JWaWd0bE5xVUhITlZPa1Byc1E1WUVQN2ljM05yZWd5ODZSQ2RtZ0ZUZngzaUNEZm9wZmtXQUpIY25VMFVLX2Vlemk3V0NxdG1lX19FeW03em5BUFB4dkpaMWNB?oc=5
-
-### 52. OKX BRKB Perpetual Contract and Tokenized Stock Trading
-
-- 来源标题：OKX Launches BRKB Perpetual Contract and Tokenized Stock Trading
-- 产品名称状态：明确产品名
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OKX+BRKB+Perpetual+Contract+and+Tokenized+Stock+Trading%22+OKX)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：62/100；审核状态：needs_review
-- 发布者：www.tokenpost.com
-- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
-- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yb19VVHpDb2lkM1FRdV8yX2JYbGMtREJDTnpIQ05DRDFzMlF4LVdzMW56ZTRVZDFiajZnaEhFQTM2ZVhJcERZU0I0MUwxbjkxbkhGbzlWRng?oc=5
-
-### 53. Amazon.com AI Agent Database Tools and Ops Agent
-
-- 来源标题：Amazon.com Unveils AI Agent Database Tools and Ops Agent at AWS re:Invent
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon.com+AI+Agent+Database+Tools+and+Ops+Agent%22+Amazon.com)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：62/100；审核状态：needs_review
-- 发布者：Yahoo Tech
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Tech公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUC01MDI5ZWpGX0M0cnk4aWY1TzdscTUtb2FRdVVkNXRBZGlSNEZ1YzFsemZfaTBqMF81cmxKcjlLMDFsZEsxTVVZUF9FcURMeVpVdWxNNmplQmFsNUNIQ2x5T3hVeXlIdHhVcEYtT1R5cG1HSFY1aVpicUhBQ2s3VTFXV3R5NDN2T3I0?oc=5 · https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWRJTmxzSU11UW1JTENDNFM2TThMVkNuQUFLYXVDXzNCVHFTQV9EcVMwYmR2QWZZVGhvYXUwQUU1eFBvd25RdEY1aTFLdS16V012WFdLT19BcmduMkRpYlJCeDZUYThtR1dCeXpqXy05bDdxeU5KNVV5STV2WnhaNDNGUDlkWGFzay02TVdiRlAxR05KUDFkYllPT184a1ZDcXMxa0g5emNsbjkwWDNacHZ3NlJqRFZnQUtKYXdlTUhhQm5sU3JOZG5Wd2FxNWJ4WTZSWlJBcjRDQQ?oc=5 · https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0t3YnZxWGtXUUI1NEU5ME02SVdTejhRLVNGX0sxek5LQ3Zpdms4Wk05S3BBMjZmSFhxR3h6VkhodzBXbWQ2ZTVjdHBmWEFNM1FkbUpFb0VuTDYyS0Z6a204dWFEaEREN1cweVY3WGJPc080Z2wxNkNCMEpUeVg5OWk3LTF4cGM0emJ2djl2NkxHWlZwbWNoam9wSXAtUnNxanR4OXRDMXZRcEhWQmdPOHNfVlBkNnVlMHZvTWdGUG9xWnprRy1Way16SHIzOU0y?oc=5
-
-### 54. Ada Çetin Sigorta Aracılık
-
-- 来源标题：Ada Çetin Sigorta Aracılık
-- 产品名称状态：明确产品名
-- 产品分类：保险
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Ada+%C3%87etin+Sigorta+Arac%C4%B1l%C4%B1k%22+com.adacetinsigorta)
-- 官方地址：[https://www.adacetinsigorta.com/en/get-a-quote?utm_source=mcp-registry&utm_medium=mcp-dizin](https://www.adacetinsigorta.com/en/get-a-quote?utm_source=mcp-registry&utm_medium=mcp-dizin)（官方产品页或代码库）
-- 有效时间：2026-12-02（marketplace_listing，置信度 0.85）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：com.adacetinsigorta
-- 摘要：该候选涉及保险，被识别为产品发布，成熟度暂定M3。当前判断依据com.adacetinsigorta公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
-- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://www.adacetinsigorta.com/en/get-a-quote?utm_source=mcp-registry&utm_medium=mcp-dizin
-
-### 55. Esker Synergy Agent Studio
-
-- 来源标题：Esker Launches Synergy Agent Studio to Customize AI for Finance Operations
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Esker+Synergy+Agent+Studio%22+Esker)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxNWTJ2N1lkUVBaNTdxLXR3bDBlOXAxNWZnUFhPSGQ4Y1BJcjh6RnI2X2E2Mm1XZWpMSUQxbGpkbUlhWXRCQ3puRGkzeVhWdVhNSmhZSzhDZ3VkS2hHeFFhYzZOSVdvSjc1TFpkRGdhWUNQazVSQUZGV0dHV2pUcmlQaDFxV1FFRkNwYThLWGZVa2oxdkZkMGdJZFFRS21TcFBmamlYNEg1dUFmcGxD?oc=5
-
-### 56. Simply Wall St 未公开名称AI产品
+### 236. Simply Wall St 未公开名称AI产品
 
 - 来源标题：What Does IBM (IBM) Gain From This New Quantum AI Banking Deployment?
 - 产品名称状态：名称未公开
@@ -1063,7 +4303,7 @@
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
 - 证据：https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVjhRREw5R2pSclNsemVKRXkyMERwZHF4LWdJNllKclBrcWNaMTRjc0RKWUZJWWtTZjFHTW1IMDczeFEzLUEzSjZGSzdmU2tpV1EzZHpSVklrYnVPMkF4eXBNM2FKXzV5QkN4c1k0cjR0Q2hsQ0JSZ0pIRFlwNmJ5dHNid0NxMEo0OEhWTEN0N3FtNUxpXzVUNkVKYjlvczFobnNkbU5KdUNLeW0tdDNNdndhd2tXQU9XMTNOLXlzejd2M3FnRDQ2SVV1NklaRjBQb2hjb0dmNkVkLTdNMWRjN9IB5gFBVV95cUxQdXY0eThNVjNXODdOM2FUQUlTX2dpb3YydEFtMXhuek1hMmJzdmxBUlVoSUU4bDlyR2U2NFFPajBVbUphVWNUaVlDa3BqNjVrQUZ3U29icXBKVGg3blpEWlhfc0xzSHBYVDgtYnJ4ODBFMTUwZ1ZUVjVEZWtLSGZ4eWhUSzNXU0VaaVdGZzViZ3J1d3hNN0hrZ244bVlNNm5BQWU5bXFtYTFzeml5c3VCY0FLWnNsUi1ONXQydE12dkdfSzh3eFRCMkZPX1J3ZUhROUZObVBuMGN1VlY4WTJNTHVYcGNCQQ?oc=5
 
-### 57. nCino Clients 未公开名称AI产品
+### 237. nCino Clients 未公开名称AI产品
 
 - 来源标题：nCino Clients Adopt AI, Banking Advisor Use Grows
 - 产品名称状态：名称未公开
@@ -1081,7 +4321,7 @@
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
 - 证据：https://news.google.com/rss/articles/CBMihgFBVV95cUxOVFNhX2w1MzBMRklOZkdVMXNDWnRaWXZ5ZkdhRmlfZHhwSjV0aFJZb0lDZ284ekh5SmVXbDNyM0pyZEY3QXlBb3Y5TlJQSFVUZDVBNk52NXloU3dod0FLVDNPOWRtZ0lSRk40RTluQ3VpbzROcWR0cncxYS1LUG1ibWM0bm9Ldw?oc=5
 
-### 58. Mortza AI Mortgage Platform
+### 238. Mortza AI Mortgage Platform
 
 - 来源标题：Mortza Launches AI Mortgage Platform
 - 产品名称状态：明确产品名
@@ -1097,9 +4337,9 @@
 - 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
 - 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3l5eGtrOUl0a2lHOFJDemR3Ri04b19KRHVaRm4yUTZiSFdzaHgyOXRXR085UTc0TlNNQlRKOGwtaHUtSmRHSGlLSkgtVzdpd3lzdEFuTkpwS3U4bU9hOENtTkoyVl90dkpmSnk3d1RhYWlhTmZSRHpXbkFDNVZRRWRUTlJwaWZmSndnQlZxeFd3MXM?oc=5 · https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSENqX0ViVW9FVllPSlhPaTJMdVFHbktyUHR5ZExXWGduaGY4ZnFfb2M1TDZYVnd1VUNpdGpOU19TaS01UENrbzd6NDQ5MXZ4VFhoaU1uOFlCZDR0MW9OMUdjNS1vb3NKRFJVbXc2QUNtc3BRdVRRdF9vYnpST2c0QmFhSk9qR2lTYVVwUEJBaEowUHhvQ2FZeC1GSEF0SnR0RXVnSGxYa29MWkVsOTJmS1lVZGFjV1V3VHRsekxvR2pua1J2M1BXcnVjRXZUWHRwUl94akU5UElVN3Jlc3ZYNGdMTUM?oc=5
+- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3l5eGtrOUl0a2lHOFJDemR3Ri04b19KRHVaRm4yUTZiSFdzaHgyOXRXR085UTc0TlNNQlRKOGwtaHUtSmRHSGlLSkgtVzdpd3lzdEFuTkpwS3U4bU9hOENtTkoyVl90dkpmSnk3d1RhYWlhTmZSRHpXbkFDNVZRRWRUTlJwaWZmSndnQlZxeFd3MXM?oc=5
 
-### 59. CORE54 AI Software for Insurance Agencies and Brokerages
+### 239. CORE54 AI Software for Insurance Agencies and Brokerages
 
 - 来源标题：CORE54 Launches AI Software for Insurance Agencies and Brokerages
 - 产品名称状态：明确产品名
@@ -1117,7 +4357,7 @@
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
 - 证据：https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVd1YkF0ZGdEMGx6U2NDSzZOLXNLalhEeDd0bzF2V0x6SXBHTkNpS2pveEM4YkhRenluUFY4UFNCZmNJX3ZaNWtaUGNHc0VtLUFOT3ZITW91RUo1bWJuWWtJWS1rLWFDSWp3bVBZUnVEaUkzNHNYZ0FTVE1GSFpBRFpxY2h5ZERpallCb3NoRUZSSFlfa1FHckR3UUNZUzlKTEpmZUd5MkpDS2hPQ1VpQUZJVEc0eVdL?oc=5
 
-### 60. FurtherAI Policy Servicing Agents
+### 240. FurtherAI Policy Servicing Agents
 
 - 来源标题：FurtherAI Launches Policy Servicing Agents to Protect Insurers’ Expense Ratios as AI Drives Up Servicing Requests
 - 产品名称状态：明确产品名
@@ -1135,25 +4375,25 @@
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
 - 证据：https://news.google.com/rss/articles/CBMikgJBVV95cUxOVnE2d2tyOVA4M0diZGJqSXRmWXc4RE5PVktwUi1PMHpxelM3RzZkZ2dldmFBczlKOW5oX0hPeGdjSFVtMUYtSTVhRWpPWjhZdGZMM0VHSG9wOVF4UUVsT0NxWTExcFRYVG0xellYaXNHZ09BalJfc1pCaFVWR0VpNUpBZmdxc0U0Ymc4ZEhzanFyNUVtNnhDR1VGUl9Sdkd1Qm8wUGRzcUtKQjlDc3NacFhTM2pmTHJrUjc0cDlvZWlVYlZOY0lvTU9VQ1dRdXFucWoxZGtnY2JaMFN6cFJ4cHNNQUJyMUFaRW9zYXlQeGU4V09hdHo3dVFLVW1ZV083RXNkZTNWRlZaSmd3YWYtMzR3?oc=5
 
-### 61. Beinsure 未公开名称AI产品
+### 241. iSpecimen Inc. (ISPC) AI Protein Agent
 
-- 来源标题：Embrace Pet Insurance and Kettle rethink the digital customer experience for AI search
-- 产品名称状态：名称未公开
-- 产品分类：保险
+- 来源标题：iSpecimen Inc. (ISPC) Launches AI Protein Agent; Triggers $625K Payment
+- 产品名称状态：明确产品名
+- 产品分类：支付与钱包
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Embrace+Pet+Insurance+and+Kettle+rethink+the+digital+customer+experience+for+AI+search)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22iSpecimen+Inc.+%28ISPC%29+AI+Protein+Agent%22+iSpecimen+Inc.+%28ISPC%29)
 - 官方地址：暂未确认
 - 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
+- 阶段/事件：M3 / product_launch
 - 相关度：60/100；审核状态：needs_review
-- 发布者：Beinsure
-- 摘要：该候选涉及保险，被识别为商业合作，成熟度暂定M2。当前判断依据Beinsure公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
-- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 发布者：TradingView
+- 摘要：该候选涉及支付，被识别为产品发布，成熟度暂定M3。当前判断依据TradingView公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
+- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikAFBVV95cUxOamVwNHVzS3VrdHNEQm1KWEFDcWlGd294Vy11RUpWaVlMbFBMbWkzeUhjWkpqSzdRZTZ1c1RhWnN4MTQzTXNhTWtvUnpKZlo3d2ZVODQ5djg1akpFRmxqTHRzaXBUbTZtZVJldFdkVlZSMzJaU3k2U2lkMjJTdEJRcHNnclBNUHhpbE9xdk9YSE0?oc=5
+- 证据：https://news.google.com/rss/articles/CBMixwFBVV95cUxQLWdPdUhFMGZmOUcxN3gtU3NHSGVTUmlTSDlxbzYwWGo0cnlHUW4wWXNvb2RadThSS3h4T3E0MGpncVJ4YXI2TnNuSU9zNm00S3ZReE9ucmkwU0ZfTEdVNlgtcTlJM0xFWHFlT2JNdVBHcmZZZVR4aEV5SHRHbEFXX1RnWHpDVWhVLUxsQVh4NkJ4RTNIY1BmQmxNc0FkUWhBVjVYcEJnX0h1ZTU4MjFRLWJRMHdGR0pHQzgtU3pPWFVWTlJqbWVR?oc=5
 
-### 62. FF News 未公开名称AI产品
+### 242. FF News 未公开名称AI产品
 
 - 来源标题：Vanguard Completes Acquisition of Altruist to Scale AI-Driven Wealth Management
 - 产品名称状态：名称未公开
@@ -1171,2941 +4411,25 @@
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
 - 证据：https://news.google.com/rss/articles/CBMigAFBVV95cUxPX29nS3llWDE2dGRON0dqN01nb3VMUzdfRnlmWDcxRWJnWHc2RnZfd3R0ZDZTZE9xNUFIcjk4TFByX0Q3MHZwdy0tX1JBNEdsbkhMVW1jYUJUOWxoVjhzLWFHQ0hoaEUxZXBqR25sZkVaLXcyZjk0WUhMX29oemFMeQ?oc=5
 
-### 63. Connex Property Finance AI-powered bridging platform
+### 243. Sohu 未公开名称AI产品
 
-- 来源标题：Connex Property Finance launches AI-powered bridging platform
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Connex+Property+Finance+AI-powered+bridging+platform%22+Connex+Property+Finance)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：The Intermediary
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据The Intermediary公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFo1NWhELXFralRtMW00VmM1cHdzdkFhSllLYUpId2djcTlsV056Z3Ixc1NQR0d6ZGpiQWZVUDZfaDY3eXkwc1JQQklSOXppemNKdEpvcmx4M2pncndyOFpiZHB3Qy04dlYzUXR3cHozUWs1Nm14UEE0NE9QcndzSm50NjBoMnh1cTVqV2FKU1BSSk1tcURFRTU5MzZ5R09fbkE?oc=5
-
-### 64. OpenAI $25 Million AWS Credit Initiative
-
-- 来源标题：OpenAI Unveils $25 Million AWS Credit Initiative, AI Takes Centre Stage In Cybersecurity
-- 产品名称状态：明确产品名
-- 产品分类：信贷与融资
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OpenAI+%2425+Million+AWS+Credit+Initiative%22+OpenAI)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Free Press Journal
-- 摘要：该候选涉及信贷，被识别为产品发布，成熟度暂定M3。当前判断依据Free Press Journal公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzVHQVozZmFmemlsdkdVYW1lM1U4MlFta3lNTmc0RGpZdi0yMmJxb2hadkJXTUZIMVNFaHo5WUV0TDlYM1BnTXNleTBnMTNxNFc1UEE5bFRrNzdBUVBudGR5cjVuRXU4aGd1c0RRZDdGVDROdFVLamk0WjFScDU3aTR1bjhPR1N4M004bDM2QlJUb2xFejdMWEViMUZGcTdwQ3F4WUNmWFh4dDNHYl9KTjc5d0dKMlhLdzNzRGJtaTdWams3aXVFR05VVdIBywFBVV95cUxPTzVHQVozZmFmemlsdkdVYW1lM1U4MlFta3lNTmc0RGpZdi0yMmJxb2hadkJXTUZIMVNFaHo5WUV0TDlYM1BnTXNleTBnMTNxNFc1UEE5bFRrNzdBUVBudGR5cjVuRXU4aGd1c0RRZDdGVDROdFVLamk0WjFScDU3aTR1bjhPR1N4M004bDM2QlJUb2xFejdMWEViMUZGcTdwQ3F4WUNmWFh4dDNHYl9KTjc5d0dKMlhLdzNzRGJtaTdWams3aXVFR05VVQ?oc=5 · https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3VkdW5NUlRfZWM1WWpWc2tOUS1rLVFXR1VxWi10VUVaSkRISVY4d2FaUWoxTEtWQ2t4ZzlqczNPTFdIUVB1MnN6cEYydGUyVFB0cVdXMjZWeC1Qc3ByWTlScDR2SHlRdWFkVWVFRF9Xc0JDdTkteTg4dUhlejRKUDVYY1FlNVF0RHduSjV6U2tZY09JUmRnM05xTC1fOGhRaDcxWUZXQWJRdFgzNlVHYkRoZkFvUlpYQWVkaDloRm16d2g3MWfSAcsBQVVfeXFMT081R0FaM2ZhZnppbHZHVWFtZTNVODJRbWt5TU5nNERqWXYtMjJicW9oWnZCV01GSDFTRWh6OVlFdEw5WDNQZ01zZXkwZzEzcTRXNVBBOWxUazc3QVFQbnRkeXI1bkV1OGhndXNEUWQ3RlQ0TnRVS2ppNFoxUnA1N2k0dW44T0dTeDNNOGwzNkJSVG9sRXo3TFhFYjFGRnE3cENxeFlDZlhYeHQzR2JfSk43OXdHSjJYS3czc0RibWk3VmprN2l1RUdOVVU?oc=5
-
-### 65. Bitrue AI-assisted trading tool highlighted by XRP use case
-
-- 来源标题：Bitrue launches AI-assisted trading tool highlighted by XRP use case
-- 产品名称状态：明确产品名
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Bitrue+AI-assisted+trading+tool+highlighted+by+XRP+use+case%22+Bitrue)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Traders Union
-- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Traders Union公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
-- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxPbGVfeGU0YjdKenc2WVp6R2l5YjE1NktLMnFETVpMY3dsWW1xamQ3MjBXT2hGQnQwR3d2MnVDanRMbnpNUFRoVXRST0VvTkVTZEVueGRGX1lwWDhMb09ncHNEVFVXczNyUTZfbmhSQ0JwNG1ZaFEzWGVSc2EzVDQtdTZMdENoU3BOUm1sRFVaTHJRSU0?oc=5
-
-### 66. Wisevoter 未公开名称AI产品
-
-- 来源标题：Narrative Raises $30M to Scale AI Compliance
-- 产品名称状态：名称未公开
-- 产品分类：风险合规与反欺诈
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（compliance），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Narrative+Raises+%2430M+to+Scale+AI+Compliance)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及风险与合规，被识别为规模化应用，成熟度暂定M5。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
-- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHd0akVKRnFHWm9aeDlwNVA1UzVGUWtpTlJVY2ZKelhwMW1yT2lYa0I1RWc5UW5UMzBNS0t6UXV2Nzd2cEc3NVgtcW9TOVNESEhmd2lTR1JEQzkyeGJTTGthaVRkZ3RfWFM5NERRMkRlS1liRVpaczVIMkFyb25CMldDcDJYNjhQby1YVDlRZE1rVkRKVlpKUHVac21IYjBnakhuSA?oc=5
-
-### 67. Saluda Grade Buys Homebridge, AI Platform
-
-- 来源标题：Saluda Grade Buys Homebridge, Launches AI Platform With JPMorgan
-- 产品名称状态：描述性名称
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Saluda+Grade+Buys+Homebridge%2C+AI+Platform%22+Saluda+Grade+Buys+Homebridge%2C)
-- 官方地址：[https://www.jpmorgan.com/](https://www.jpmorgan.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Dosya Haber
-- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Dosya Haber公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3lsLUZET2c5T0VPUDg3ZU40YUhUNno0SUFKUnZ1X1l3THpnU25VNXJ3ZndPMDhzcHZOMWJXdHZQS19jUlBpV013UjRpZ19rRGVEMWFtenBPT0Y2ZWM4SXdSMmhoS3lEdm9ObDRNaXZoaFo4bzlGODJSTlNtR3JKbGJ3VFlTNHpVVEROdXU2RnhXenlOaVpIT2N6NDBRZ3hLV1RrVC1TNkFMdw?oc=5
-
-### 68. SFG Media 未公开名称AI产品
-
-- 来源标题：Santander to Cut More Than 1,000 Jobs in Spain Due to AI Adoption and Automation
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Santander+to+Cut+More+Than+1%2C000+Jobs+in+Spain+Due+to+AI+Adoption+and+Automation)
-- 官方地址：[https://www.santander.com/](https://www.santander.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：60/100；审核状态：needs_review
-- 发布者：SFG Media
-- 摘要：该候选涉及金融机构，被识别为客户部署，成熟度暂定M3。当前判断依据SFG Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMifEFVX3lxTFBXNW14bFA3ZG1QVVFlczlYYi1wTkZnUEhIcm8yNnhxbFNOUHdWaHUtaE5Zai1HTVdKcVlHc3NOZV9DdFAyYmVnbzZXdXk3RkY5eE1XOUpmVm15NHV2QmZYVUpkRVJHeEJVWXBCRk5EOHdFNFREWVF5UTQ1M2o?oc=5
-
-### 69. CBS News 未公开名称AI产品
-
-- 来源标题：Visa deploying AI bots to fight holiday scams
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Visa+deploying+AI+bots+to+fight+holiday+scams)
-- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：60/100；审核状态：needs_review
-- 发布者：CBS News
-- 摘要：该候选涉及金融机构，被识别为客户部署，成熟度暂定M3。当前判断依据CBS News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxOVk43X0NIZWtVY01tTnBRSXdaVjltSEE4R1lGUFF5N2YwQXZiZEdkMFMtYVRHamFhLXdxajNCU3NBNTVldTdBdzFENEZ3enBTVm9kTUk1UGFxVmJ1LWZRUkJzV3dWWE0yeGlhYzl4VktfMUVjcTg2WHREX1hmcjYtWG5MU3I0a05ET0dtWQ?oc=5
-
-### 70. The Paypers 未公开名称Agentic AI系统
-
-- 来源标题：Debia and Mastercard sign MoU to pilot agentic commerce
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Debia+and+Mastercard+sign+MoU+to+pilot+agentic+commerce)
-- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：60/100；审核状态：needs_review
-- 发布者：The Paypers
-- 摘要：该候选涉及金融机构，被识别为试点，成熟度暂定M2。当前判断依据The Paypers公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：面向商户或零售经营场景，为商品、营销、客户交互或交易流程提供AI工具；具体开放能力需查看产品原文。
-- 预期作用与价值：预期降低商户使用AI和连接经营系统的门槛；现有证据不足以证明销售转化或运营效率提升。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMimAFBVV95cUxNOXNOMG1rUGx4TFhGdE1BQmVZcHY4TGZZNkJGMWlpa19uaEduNnZUc29RejBWc3lublJIM2VZdWlreEFVRjdhQUQtME1EQzFzdGpjQlhJV1N5Wmtoa0s0ak16dFliWFZyamxhU2hNbkV0WDJVRE15dzJCa3hXdmluQ01Zd2I3RUFQMzFZc1Awbm91SlBDdTZ4Vg?oc=5
-
-### 71. MLQ.ai 未公开名称AI产品
-
-- 来源标题：Microsoft now sells Copilot to businesses without a Microsoft 365 subscription
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft+now+sells+Copilot+to+businesses+without+a+Microsoft+365+subscription)
-- 官方地址：[https://www.ubs.com/](https://www.ubs.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：60/100；审核状态：needs_review
-- 发布者：MLQ.ai
-- 摘要：该候选涉及金融机构，被识别为试点，成熟度暂定M2。当前判断依据MLQ.ai公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGt6bHphRUpTV3ZSUVVEcUljMG01X3NCV0l2cDlSazlfVVE3QWQzeHhBQUM5eUFmUDMtU0pGWVFxUzhKS1ZxQm1jdk1KN0JEUVlRdTk1TmcwV05weER4R1BWSFZVTDQyMVg4bnZmTDhQSlZhdUFfSm5MQ3VVSmFLYnhkcDlUa2g3dy02dklQZ2lkSGZvMjh4WEZJaExoMWpB?oc=5 · https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzF1YjN1STdvbk0ycmtMY0Rfbl8tLTVVaU1Cck5xM3ZfSzAtLWNuaDkycUxmMDVXT19NSlBDdjhtVFZldjNDMzZzNlF6X2ViRm9VMDJiZThTYlNwX2s2dVpkZ2hPMjFEak1QMTE0WUpiR1BHSHNra0ZjOGdQaG90bVRWMWpSTXBWdnNsVXZGQ3RJb1pLTjN1dUgxSEJTT1Y3TzZUUEFrYlgzZkQySjgyNk5hcVQyQ3M?oc=5 · https://news.google.com/rss/articles/CBMifEFVX3lxTE41V3kwRlBXOU1jZHRDa0VqSlNrcDBtS0gtM19TM1d2MlIwcU8zZTlzVEZ5Uk1nZEhiMldnTENBanpmaTlzdGtmM0FGLTdVR1FyRXVHVThreWpGb1AtWjBnN1owa0hsbmVqOG83NVByMGRKTkQ0TkRudDdiemQ?oc=5
-
-### 72. Amazon $13B bond sale
-
-- 来源标题：Amazon launches $13B bond sale to fund AI investments
-- 产品名称状态：描述性名称
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+%2413B+bond+sale%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMihwFBVV95cUxNVV9EcDFXOW45MFZSWE9hd1didXdzQ1lES2l0Ym05TmFNQ3dyM1pVT2VvUVFUVXllZHo2SFpBQWl4R0pmOWdISWF5NkZQN25aSlJvMlVsc2tsMTNZTVhqQU5IVXZRbjdkS3g1cU95WkgtU2ZCaWcwOEZKRGI3aDVISHNPbU5DZnc?oc=5 · https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2FpdEtBRUUxQ2FZcFFRcGM1WTRnbFhvdGNyTUtUaVdmaktBa0N4aEJtMUlBeHB1aUpTWFIzTTNwc09QNXFDLTVEWG1FWEFqYnl5LXB5cFlHX2N6am5FLU1maHBha0IxbWpNY0FuZXNRTnRzdV8tbnRfd2dGSXdtb1JOeW5kMDMyU25jRVRVZFdGYV9MTkRreUVPaTlBaU0?oc=5
-
-### 73. Yahoo Finance 未公开名称AI产品
-
-- 来源标题：AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?
-- 产品名称状态：名称未公开
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AI+Partnership+Altering+The+Investment+Case+For+Palantir+Stock+%28PLTR%29%3F)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Yahoo Finance
-- 摘要：该候选涉及财富管理与资本市场，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGhKQUFvVzlmeE9TWXkwaE14eW1MTjFFekVnLWNJcWpUT2UwelFFUW1LX0NkbVJ4cV9QMWNzVEpBSXZ1Sk02dVE3ZXBWX3pBREZNcHlzeWpQeFN0QTJlc3cwTDVGMkxTdTN1UWtJeThEb01QVnk4WENOQ2ZmcVFXTWhxM25MTUF5bGVSb09WR3NFcE9TVkdMM0pPTUN3NFRYTE5HRFl6bw?oc=5
-
-### 74. MLQ.ai 未公开名称AI产品
-
-- 来源标题：Google will assemble rack-scale AI systems in Visakhapatnam, India
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Google+will+assemble+rack-scale+AI+systems+in+Visakhapatnam%2C+India)
-- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：60/100；审核状态：needs_review
-- 发布者：MLQ.ai
-- 摘要：该候选涉及金融机构，被识别为规模化应用，成熟度暂定M5。当前判断依据MLQ.ai公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxPLUh1eWEtX2plVlNVaWR4bzM1bTRlR012bmYwVkhRNlNkc2YzeWRxeFc1MkhxbGhWQ3FhSkNjaEVPRTYzQ2M2NUpRNnE0VC14S2RzZlJVMDRRQWdSbmRhQUZJMkRDSzJJdS1mYjEtU1d1SWd4WTBBTWpWQ2tNNnNrWkRkUHNFNmllLTlVU3NqUQ?oc=5
-
-### 75. Binance All Finance on Binance
-
-- 来源标题：Binance unveils 'All Finance on Binance' at Blockchain Week 2026, setting out its vision for global, AI-powered financial platform
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Binance+All+Finance+on+Binance%22+Binance)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：ITWeb
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据ITWeb公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMihgJBVV95cUxNRHVUZUx1UG9yMFFqa2EwWU1GYjdlUGFXcWpCajBqVElrb0JfOFE1U1EtSDNsMG4tUDF6RTRac240Y3ZrU0tBUFZ2QXNKRFJ6MzNIYXMyZ2JydlRFMmJUQnZISnFPUV91Mmo0dEpTOUtPamphZnJDWmpCdDFvc0UzNmdQLVI3NmxNV2Z0MDR4bnl5UlZEeXIwQmRnbVZRVDFCWGlaVWZ4akxIczFtMmNVMHhYV0RrNmtpUUJVQ2UtOG11MDE2QW5sLWtKYjh3d1FReFlMRHJid2M4QnZJelNUMWxYbkwxQ2FnU1djbEs2Q2NSOG9fdVc3UW5GRFpXdDAta3pRT0ln?oc=5 · https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2xSbFBEdDh0cFE5U1VtTmFCRWFqc3Q0QnRQMTlBMkxGNVBVb1lzM2NJSHJlS1l1YW5rUEVybllfS3lVRTRlSnBZVVV3M2hhczFaU0VUeUJtcTZwVVJ4c0dUcms0MVZnVXVSOEF6Qy12cTRjZjRnSkV0YVJhOWMyTk13?oc=5
-
-### 76. iBusiness Funding ChatGPT Plugin
-
-- 来源标题：iBusiness Funding Launches ChatGPT Plugin to Streamline Small Business Loan Discovery
-- 产品名称状态：明确产品名
-- 产品分类：信贷与融资、风险合规与反欺诈
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22iBusiness+Funding+ChatGPT+Plugin%22+iBusiness+Funding)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：58/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及信贷、风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJvQ1dOSW9JUktOTjlISmE5VGdoUURseW9fVEVYT08yV0ZZNGZxS3ZxcFhNN1Q0cmVldXFPTXlqZm9RRlB3aDBTUjJFTkoyS2JmZ2pGbEpnZ3pENUZqRVcwWjFQakU1SlhGdWlXa09tOVVrOEZkUUlqNUtHOG8tVl9sdjdNd2xfeWR5cjZzcjAwY1gxZUo4VnRoUEE5X092S1A4U25mNHZqcmk3OWlnQXpCQQ?oc=5
-
-### 77. Vrbo in Klarna app
-
-- 来源标题：Vrbo launches in Klarna app with flexible payment options
-- 产品名称状态：明确产品名
-- 产品分类：支付与钱包
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Vrbo+in+Klarna+app%22+Vrbo)
-- 官方地址：[https://www.klarna.com/](https://www.klarna.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：58/100；审核状态：needs_review
-- 发布者：Short Term Rentalz
-- 摘要：该候选涉及金融机构、支付，被识别为产品发布，成熟度暂定M3。当前判断依据Short Term Rentalz公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构、支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTFBBRkxEZUZDSmNOTE5tT0ZNeWdsclU0TXZBSFMxUk9HNm5EMkdsTENBbFJ1Vk5BZGk5OGFWVXN1eUxIdkxQaVVjQ0VUd1pibV83ZEh2QXFseHJKV0sxSnNWVXRCSnM1dW9QNHVXZWpZcGxVYmJhd1ZacUEzbw?oc=5
-
-### 78. El Constitucional 未公开名称Agentic AI系统
-
-- 来源标题：What is Dots? the new OpenAI AI agent that lands in Spain after its successful launch in the United States
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=What+is+Dots%3F+the+new+OpenAI+AI+agent+that+lands+in+Spain+after+its+successful+launch+in+the+United+States)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：48/100；审核状态：needs_review
-- 发布者：El Constitucional
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据El Constitucional公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZGlQMGpnMTdxZFJDNFpXOEU1eWdtTngxWVdOR2NrM0FFWHBGSGFnSHVlWWVrTmFCOHNpSXluOFV5UmhJdG90dFBRNlZZb1hFVHFteWgzMmJrZ0RpQXJBcmJoX251UTRLNmZyVl8xTWlfdm1yUnV4Q2xER3dPVklrWHdlZnFaVDVId0M3Q2QzcVFHZ0EzbUlKN3JIVXA3Yk8yQWpJcVRubE1JUTFsVlpFMmZmMWpSaWRpU0ZwQkNsRU4zRXVQYm9vaFZiUGRRMEFwN3gwSTY3eFpCZTFmRnF3NDNZVElXcTd1dC1EU2lwd3RVMktwVWVfd1pwdw?oc=5
-
-### 79. 富途牛牛 未公开名称AI产品
-
-- 来源标题：Fidelity Turns Bullish on U.S. Tech Giants Again! Strong Profitability and Balance Sheets Provide Support; Hyperscale Cloud Providers Emerge as New Favorites
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Fidelity+Turns+Bullish+on+U.S.+Tech+Giants+Again%21+Strong+Profitability+and+Balance+Sheets+Provide+Support%3B+Hyperscale+Cloud+Providers+Emerge+as+New+Favorites)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：44/100；审核状态：needs_review
-- 发布者：富途牛牛
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据富途牛牛公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirwFBVV95cUxQaG9DWVNiNExGNF90Q1RfNE1fME1FZHVTZnBLOVBKOVk4WnZaX1FxQkhyQ1hyZHdRa0ZvXzFBMnNMVDBvRkhNX3pISVdzdzBOU3lnY1VDc1VaM2NMdnk0MjhGZkdkRlpUNFROaVpZMFVJX2g5SGFCYk9BTW5RYTNxUWx5d3g2MFRJbkpDLThLZ1RjbWVTSWtQdDFXSGFUbFBjUHBDbVV2YWtISDNXUGVB?oc=5 · https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC05T0JtOHV6NjRYVVV3TUxDclBGN0NnQjRvcnNaYzZfaDFmVVl5TVAxR1VSN0NJVEVmbVQxS3R1RVF2OWo0aEJ3UmtHMWZwYS1JdUNWR1NrQUZSdFY5ZXBtb0p1R19NekZwbVd2bFdVajNEY29WSnF1bEkxNVpsUlBuMmNfcjQtQWlOYjRuQXlHdGlBbjBWSUFDNFhnMnlvYUFRbU5OVF9VYUpVXzVMbTV3dFlGZDIwcnc?oc=5
-
-### 80. Finance Magnates 未公开名称AI产品
-
-- 来源标题：Kraken Scales Up Promos to Convert Exchange Users Into Paid Prop Traders
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Kraken+Scales+Up+Promos+to+Convert+Exchange+Users+Into+Paid+Prop+Traders)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：44/100；审核状态：needs_review
-- 发布者：Finance Magnates
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Finance Magnates公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ01lMTZQUjlMYzQ2MWFidVlHS0JOaTlLYS1nOGc3dGZweXY0THdwYlJpY0g1NXdIMmk5dGxCVHpwT2dJYXhSLUFEUG9VaE92X3Y1OWs0VXVBLVJpZkhCVWdjVHdqRno1TmJqYlpfOERYSHhWRC0teVRLQW5lSnlFc0U1dHBFOS1LeGRVUjhRR0t3UTRyUjVvSG95R0E5VjVQZ1ZTZkExNm5MU2U5UmxpRg?oc=5
-
-### 81. MarketScreener España 未公开名称AI产品
-
-- 来源标题：Amazon lanza un programa de investigación basado en inteligencia artificial con un compromiso de hasta 100 millones USD
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+lanza+un+programa+de+investigaci%C3%B3n+basado+en+inteligencia+artificial+con+un+compromiso+de+hasta+100+millones+USD)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：MarketScreener España
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据MarketScreener España公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckxBWTZXRmpsdV9vaTVuWjFhNmY1cWdXY2xDSk9ySzZuQnBIQktLSUlrRmZQSU5QSEp4XzZhd2lZNjlkZ3JNeGR4RmxTeWN4WHE0eGxuN1JYb3N3TUtMb1BEdHNvSklnMGlZSXFEM05XcVcwMnNFZEFDaXRaZElpUlMxRGFSbTVUd0FQN3hVZjJxeFhILTF2LUtWLU81alFrWHFkc0l5Q2I5WDc1alZnd2RDRUZfbS1vVkd3R29HTFRRSFhTbGZnaFNzMUhlRFJhMHJqamdweU1MdS1vT1N4a3NCQTdCbDRTQmdlNQ?oc=5
-
-### 82. www.tokenpost.com 未公开名称AI产品
-
-- 来源标题：Fidelity International Shifts AI Focus Toward U.S. Hyperscalers
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Fidelity+International+Shifts+AI+Focus+Toward+U.S.+Hyperscalers)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：www.tokenpost.com
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oMTduazhaNFgzVTdzcl80SzcyZDhRUmhlejBVWFNQdzF4WmJsTzRvc0ZjQ1pveTlFUUR3clk2OGNldlNOUTFtV0VhYkxzZFRzTW4xaUxqVk0?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxNandWYllDZjFZazVYQ25CODhpMkstN1Jzak5uY2taTmZPc1ljandvWWdWZkhQTzl3QU4yRHBZdXR2MUVtOWMtd25XaHV3UzNsOUxEMWRWVnB2bkZQSnpaMWRGUzRNeFNhbW55MDhvYjF2N1h2V2FaTGlzRkliT05rQlpxQTkteTFqUVZWa0pIcw?oc=5 · https://news.google.com/rss/articles/CBMidkFVX3lxTE1VelczOEgtSUtCUV9iX0MybEdwMUhFcUx5NHZKYjNMc3MyeVd0Y1BLV18tU0twQjhGQWxtUG5Kd2dFSFFWb1hGbVlGT1pNaGdCZmdTSXpwQjc2SUVkb0hJd2JCaGRFSWN3VVVqTzZ3ZDA0RzhqMEE?oc=5
-
-### 83. scanx.trade 未公开名称AI产品
-
-- 来源标题：SoFi stock rises on insider buying and AI platform launch
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=SoFi+stock+rises+on+insider+buying+and+AI+platform+launch)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：scanx.trade
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据scanx.trade公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVJqdWQyVXZBTkJoV2otWkFZcGRsRTNBcEp6d3FvQXZyQmxkMlA0V0NHWnF3Nm84eDV1TnFNbTctY25NSjl3ckd6NUVwZUhYTGFkQTk5alA1S0VXaktTbmV5d2FTOUhpSnFDSlpsRkFYX3N5LTlTdmc4eFkxRTNNMU5jb01STi1hZmRsMjZtLUZkdXctS2s1alpkcUp1RDJKZUhYdFlQdGdCSGh3a2c?oc=5
-
-### 84. TMCnet 未公开名称AI产品
-
-- 来源标题：PointFive Signs Business Plan Agreement with AWS to Bring AI and Cloud Cost Management Solutions to Global Enterprises
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=PointFive+Signs+Business+Plan+Agreement+with+AWS+to+Bring+AI+and+Cloud+Cost+Management+Solutions+to+Global+Enterprises)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：TMCnet
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据TMCnet公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFoyMzNMbFhsREF4RTZ0S0ZzaU45ZkxuOHUzZmlneWRQMk5UcTNsVmlhWGRhNUdmNWRTb0prM0NHWDFtejhPOXB2aVNnc3I2Y3ZTNlkyQXhPZ255ZTMtMlRCczN1WnJJdXk1TFhRUTBBWGhqS2xqWXlabTRndktHdVo5a1c4S1hlM3NpbkpwWFpncmJJbXZHclFmNERxcmR1VThNRXFkdmVFQVBrTmhtYQ?oc=5
-
-### 85. South Korea pubcaster EBS programming block for gen-AI animation
-
-- 来源标题：South Korea pubcaster EBS launches a programming block for gen-AI animation
-- 产品名称状态：描述性名称
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22South+Korea+pubcaster+EBS+programming+block+for+gen-AI+animation%22+South+Korea+pubcaster+EBS)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Kidscreen
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Kidscreen公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm1hcWJrTnVlSW1sYmlqNlNTdEtzOVpaS0s4R3BwVFVpaE1mN3ZBVXdBaS1Ib0tPY3lZVjl1aENlVWNKek12UlhHX1NmMzk2d25oeXhGZy1ZVDZyVkZieW42dUlMSUo1U1lGM3lpdG5pWm9ERVowSkREOEpXRjJscUpWbmhTdGRqQlJza0Q5dzI2V2NhbGNXNk11YzlxTFJjWHo1RHo5SDJoMy1UaWc?oc=5
-
-### 86. TradingView 未公开名称AI产品
-
-- 来源标题：NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=NOK+Stock+Kicks+Off+December+With+A+Pop+%E2%80%94+Nokia%2C+Nvidia+Push+AI-RAN+Forward+With+Real-World+Physical+AI+Trials)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：TradingView
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据TradingView公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRmNZY1h2TTVIR09jSXYxTU9wT2N0UEFmQjZNdmZkcXE3QnJLbnlzWjZHUkJ4N3p4eU9ZYzRuRG1Xa0FWRzU3TFRQb2ZDSEphdkVaZmI4ZndrZm9IZDZ1VzdGOU5BOFJpYTRfV0FOSE81b0R5TnJScVB0UkpMWjRtLV8zT2ZvWWZQelVPS2VkODZuTXEwVmNZS2NucTAzYkpzRlRmQW55MU5aQkhWcVdLRkdVOVJIVGFoT29Kck1XTEhta1hiY1pBQTR2WUV6MVVYenhaTWxZS1BIN3g0M3Q0bThXRl9Ga0lIdWhLX1ZrMG12NmFrQk41NlU2S00?oc=5
-
-### 87. WISE Second Cohort of Global AI and Higher Education Consortium
-
-- 来源标题：WISE Launches Second Cohort of Global AI and Higher Education Consortium
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22WISE+Second+Cohort+of+Global+AI+and+Higher+Education+Consortium%22+WISE)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Fana News -
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Fana News -公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXRRcmlIckk1TV9MVUdvRUR0U0RxVHJVNHVqZjF3OTR4eURCU2lWcXNROTVkYzJLSm1IbG9qalZ4YW5CNy0wVXBiRVowSDdlMEZLdjdnd0h6VFRET2RWRm5jOFNnWXRTclRYRzZVb2sybVNtcUpkQ3k0N3pLZ1podXRxVWVtR08zSlA4YUozcmowWnkzWkQ4c2xGT0tFd0pDV19aV3RHRHZtLUFRWVZR?oc=5
-
-### 88. SEW.AI 未公开名称AI产品
-
-- 来源标题：SEW.AI Partners With NVIDIA on Vertical AI
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=SEW.AI+Partners+With+NVIDIA+on+Vertical+AI)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3JLVzc5VnRXUDktQTRXXzBDOWFFdFdEZzc2Q29jdVhFVTV6a3NOc1MyRXhWdElmbkZKNGFpZDhHbHFwM0xWbFc3MDVtZk10azBreXNsNEsxZnk1VXBMazlhZ3ZtbmJ3RW5Wek5kdnZJVVJ5UUZIZ2ZDMnF4TFQ3V09SNS1MZXlSdlFHOTB3?oc=5
-
-### 89. Amazon to 未公开名称AI产品
-
-- 来源标题：Amazon to deploy AI chip that speeds up response times
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+to+deploy+AI+chip+that+speeds+up+response+times)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Luxembourg Times
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Luxembourg Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMisgFBVV95cUxOOElhRlA0YndGdHM4OGdObGk5VTJRdkZnMmhMTDFUVzlhRk9NQWRjR1pocllrMjhEVXhJempmTDJ2SHV4eVhRbzNUQ3FYbVBnYzdoWmZDbGs2STh1T0MzbzYyQVJsT1NpbklKUjc0NnEwb0hkanZmeUJlUl9pOWJfeW41WFV3T1JfeHB1S182NGtvb19zZ0dJeWxVcXRZNDRQQnlpUXRJUXR1VW0xcjZGQmxR?oc=5
-
-### 90. Google Favorites for preferred websites in Search
-
-- 来源标题：Google launches Favorites for preferred websites in Search, Discover, and AI Mode
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施、其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+Favorites+for+preferred+websites+in+Search%22+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Mezha
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Mezha公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMieEFVX3lxTE9GV2s4UWI0Wk1xMnN4UjlxOUJpYnlCSkhVeUNUNmRNWTM5NWllS0lCaF9rTEdZa3c1TlhYcW9MamxSanZUR1BWNng0bkFIeEJjVmw2cjJuaWxQemw2ZmFQc3VmTDlGQS1mN1RFcElFUmxieFBWenNRbNIBfkFVX3lxTFBvaEVNdXJGZF81N1JiQUxsTHk0ZWtteFFOODZidnBucWF1eHBORjNBQ3d4WTVaNnczbjJubmJRR0VvSnhFQ2szb2dPaklQOWZWR0ZMRTU5TWNaMndFVVlLQUktMnVVNzhlejFlRGlCWXhzRFAxelBiUjJDdDZ0dw?oc=5 · https://news.google.com/rss/articles/CBMie0FVX3lxTE5JTlJqVXZSUWdUcFg1dGlVczJPaUdKZUxxNmpRVmotRTQ5NURDUFhzOE14T2ZBSlRQVXctNDJlcDNlMzRHYlpyVWgtOFRPdks5WVBaUlpRN2Z1c0Y5TTBMb3JsTG5tZUVYQWpETjhFaXYwMVhpZWhCeTJnMA?oc=5 · https://news.google.com/rss/articles/CBMivgFBVV95cUxQZTV5UF94RURhMFdoaWgxMFhhd0VGbmxtbWt0Ynl1ZmIwZjNYdDRuTWRPVGhoWjB6bVFHU2RrbnhFUDJ3aXEwRFllQTNPMk9UQTVqQXRQd0tRWF8xSEo1Rm5BQzY5ZmNMcDZIdzh5RGc4M3VaOFdZd0xmNHBBTDdsQkFDUG42Nmk0Q2c1UDBTVVdEVHhRWkI2NEZLUGlWc0kwOTlXQl9ETDhaY0pELWF0Tjd6dkJuZ2FtNVVFNFZR?oc=5 · https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUm1MNm1aaDdNVUp2RVI1RGNDakRmYk13X2xkaFZDVmZaWW9tMnVZR2lJcEJ0ZkUtSWVHSUhoSUliWFZiUlcxTWNtdERGSU5iS3EtY3NfRjNRZjBHeHdMbzRPRWt2bXduRWJnT2tXd2o5ck9rZEFPYzdwVFpZMC10N0NzNHB1UWxvQkxv?oc=5
-
-### 91. Business First Online 未公开名称AI产品
-
-- 来源标题：Artificial Intelligence Is Changing the Way Customers Discover Brands
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Artificial+Intelligence+Is+Changing+the+Way+Customers+Discover+Brands)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Business First Online
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Business First Online公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMitgFBVV95cUxNTTNUS0E4RWh0NVRaV3lERHA3TFgxQnN3dWZfa2dpNmw2R184TGtuUFNYUWpVaDc1R01WQS1kVUVaU0xDRkJBUjBIOGY3T2RTSDd6dWVEOHJkQVB5YTFPMXZBTzlnUnpmRmlNOHFlQ29XeU0zUF9ESXRRS1dyQ3RpaWVrNmFWMjVHQ2xMR05JY2ZPcDZsZzlTRjFPdkJ3eXhJNVFZd3ZaNDdzTHd6bFBIZFByTzNIZw?oc=5
-
-### 92. Google data tools amid AI shift
-
-- 来源标题：Google launches new data tools amid AI shift
-- 产品名称状态：描述性名称
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+data+tools+amid+AI+shift%22+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Social Media Today
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Social Media Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzlYTkZfa2pMNzRxTzZrSXRYblY1eEozTUdLTnpWSVJ3VERiOXNmWUVaZ25wM3hvdUV5Rkxib2c5QWVUZ1RQRzR5ZmFzZTVOU2tOVUJOMklRQ2NYSzJ6bU5zY3lVV294U1M4RHpUTjBwdDlHMUdjVXpwT1dDaVg3NmxCV2VfRnJWYmNzT3VRRHNyOFIz?oc=5
-
-### 93. Zimbabwe 未公开名称AI产品
-
-- 来源标题：Zimbabwe Deploys AI to Discover Minerals and Track Mining Exports
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Zimbabwe+Deploys+AI+to+Discover+Minerals+and+Track+Mining+Exports)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：CoinTrust
-- 摘要：该候选涉及金融科技，被识别为客户部署，成熟度暂定M3。当前判断依据CoinTrust公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2F1Q0pTY0N0aTlKWHVLX1owcGNTWG9WRDJUUXpYa2h3T3Y5cEtGaXFmQ3p0dEJmWjcxN0x3OGJaSlk4RE90OS1Ob0tVU0hwYzVFeml0T3dtaGtnMjgxZ3dkbnRCdElZOTV5dFJLa1EwTlRQNG1pVl9qVE9TRnlHdGpsNE00WXMwWWVKdjFFb2VyTVRlUUgxeE9uNW9mZzhlVUY3TnNB0gGrAUFVX3lxTE5aSDNlUGtYZ1pxckZiV0MyLUNvZ2FTeFk0RG1lclV2bi0xck0zUDNDSnJCdmtEaXJtek0yWFI0TzBzdkk5WTlRQ0RBOWhOSjUwRzFBZ0xmb0d5cjVhV2FyTnp3Wm90SFMyS0M2RlVFTWlQU290YUxLZHpjLWVON3hTZzFkdTJ6YTJPcmJwUG1NdkcyUUlmRkZ2VnpnVURJWXZfZDZObTFhWEw5SQ?oc=5
-
-### 94. Salesforce 未公开名称AI产品
-
-- 来源标题：Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Salesforce+and+OpenAI+Introduce+ChatGPTforce%2C+Bringing+the+Power+of+the+%231+AI+CRM+into+ChatGPT)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Salesforce
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Salesforce公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJ3MjZ4Nm5TTjZPemtQSzFVLTNXQWpRM1BRMUFiRHZmNExDNUVtWkJ2WjZlNmZ6NEVZY1R5aUdEcjNSSThhZnNxa19qblFYS2pMVlk1UDRTTklIam9VenlfWC1qdFhkZ0tGNGR1ZXdrV3hob25UM0tRY3hwbHNtdG1lbktlVTllLVJrYw?oc=5 · https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlJWT0RJWUZudm1kVnFVRjZuRmVRR3FmdkdGNWF3blpTcl9DaVRNLUJDSzZhX1VtdmNLY29WREZGVEdBNHktTkt5dWJ1Xzd3SjBBNlVSbGo3dE9VUGxmUHVmcE9MeVQ5cjlxVktKNmlncXZDbDN2RFFJekRHM2p3M1VnR1RRYzZDc011bFJtdmo2NU5f?oc=5 · https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVVLM1Vnakx4MHV6ZndfNGZWdkdvSWRMRzltVEx4TmJmRndyd0VlejByUHlYdUlGS0RvcENtNkpOQmRhSkdFN1duazFTUndJSmVkVUJsRXFYN1ZvMmNGWDRwWlNyY2xXQ1h4NjREbTNDbFpoaFV5cThZVWhWZ3VlcHlyUWREWUlic3pEcVVHc3JmakNHdEl3ZVA1bWQ0TFRCc2hjQmgxNlJRLTJYM3dkMW1n?oc=5 · https://news.google.com/rss/articles/CBMie0FVX3lxTE83TXFqYTFRSEpVdEp4eEpkREEydVNkSm5xeERwN25ORUhiQ2dlU0prdlJYZFA3d3lTWjNkVkpiRG90c1ZQcm5neDVuUjBjZndYcHBRdmFlSWVaVjFIUDM3UVBlZUdTWmtBNEZIVEJLZUFKOWpNdGJ1X3RDZw?oc=5 · https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmxOS0p2QUV5SUNoVkFyNXRYX01iZnBWczg2QWRVR0w3d051WGZ4bm9VTXZGZ3NGbU8zNGpnbTFUY2hObGV4ZkF5MHBuYktRNHVObTlfX2ctWndCMWx4eWtWSDdJZUEwTks5OTBMNVNtZkxua0NsTm5TS2paMEpuUDVabFZPMFVtM2lIME9oXzE?oc=5 · https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzMjBtQ1h6Vk9UOXJXemFPa0V0LThCdzctVUhKVmlTRFB5dU02OFlrTnFsdmxSOHBwSmpvaVc0NVpOVWVUeDVNcThZRGNCUDU4bkt4QVZJalc?oc=5 · https://news.google.com/rss/articles/CBMiWEFVX3lxTE12NlRpX21Mak1MMHEwSk42am85QjZaOVNiaGRrdFJaMzlDRVNJUWxtdF9EUjBPWWNMbmNqZzc3SW0tc0s3bEFhOTNoazlDS2xOZkVXZ0tEY3Q?oc=5
-
-### 95. Fortune 未公开名称Agentic AI系统
-
-- 来源标题：OpenAI ramps up fight with Meta Muse by making its Dots agentic assistant available to more users
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+ramps+up+fight+with+Meta+Muse+by+making+its+Dots+agentic+assistant+available+to+more+users)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Fortune
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Fortune公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjAxTUtEbXpTWmdKOTFZQ3p1QzRKc3Y4UGYtc2JKM2FmM3FnUG8xeUdrekJYX05DTEo4aE5Nb3NLREpmLTVPOEdmOTJHVlpTaGZXTTNfc3pPazRDRkh2WHREcExoUl9KRWU4aEFiaUVVd0c2T2hFZ2g1eVIxSU5Rc2I4WUUtcWl3YkhCRGNWdjVQdThWSl96V2pDcG5yNGcta25KUHdyaHdrUlJzWC1KRXNRVFdmMVJmS3ZoZ0ZIb2l2RUR2VzJR?oc=5
-
-### 96. Business Insider 未公开名称Agentic AI系统
-
-- 来源标题：ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ChatGPT+hits+100+million+paid+users+and+expands+its+Dots+agent+as+it+battles+for+AI+market+share)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Business Insider
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Business Insider公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1hERXZfY0FJTFNaU2U4cTZDTWNqbzIzMHdwYmt6ZlVsc0RaZEI4QnB5Uk85V1p1c2tuUzdvWG82SWRfOGp0bk9LSjVYWnBzUWpTbzdwbk81VTFibUVfazhQXzFhMW5YM05oSnd0aG1FN09xZFlQV0Z4VHNsa2l6Yw?oc=5
-
-### 97. Dataconomy 未公开名称AI产品
-
-- 来源标题：OpenAI And AWS Reaffirm Multibillion-dollar AI Partnership At Re:Invent
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+And+AWS+Reaffirm+Multibillion-dollar+AI+Partnership+At+Re%3AInvent)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Dataconomy
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Dataconomy公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlWQ2JtTXplZ2dPYXczUWplYXB1Q2RqMk1tZC1sQ0JrbjZQS0lPNVgzSmhEQ1hGaUVOU0hMN1p4SDEwWjZsOWJsdlREa1BjQ3FYMHFVcGNTVGlNdzdvNWhwZkFWbFJ5ZlJzZ2Q5TWZ4U09oVDl5SXJCVmYtd19UbWpXZ2FsOUFCMkRDVkJxemVsM0hPZWhZcQ?oc=5
-
-### 98. OpenAI Reportedly in Talks to 未公开名称AI产品
-
-- 来源标题：OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy’s Texas Data Centre
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+Reportedly+in+Talks+to+Deploy+300+MW+of+Custom+AI+Chips+at+SB+Energy%E2%80%99s+Texas+Data+Centre)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Yahoo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinwFBVV95cUxNZVlaR2d5SEFoakFwT2IyOTVlTzB1SlFQSm9ZcWl3UnJ0VEM2NkRseXpMS0dUV19oTkJ5VTRkd0tQemdJa1BvUXlpaWs4NDZFdmFLUDNoalVMLWg1OHJEUXFUWm5iYlY4R296OTd1M0lCTnpxYm5pbmhkSldyMWliOE9sNTMzRE10TzFHN1VDTi11X09leVZhY2NGR2FDVHM?oc=5
-
-### 99. Amazon free coding AI tool Ergo that takes on Anthropic
-
-- 来源标题：Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+free+coding+AI+tool+Ergo+that+takes+on+Anthropic%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：CoinDesk
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据CoinDesk公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5 · https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1ZSSlI3Ylo4dHdzeUtWUDdHRC1kNUpJTnhSZ1J5Wk1jaHJVWUw3TUZTelAzSWFYYkNEN3NhaThaUGtpenNOdnF5UFlGZEplWVBvYlBPZHZpd19iWHpueDVJRjhBVktTLWp4UzVFZGdJaG5WdFpNdWtodlFYalkwWVZXdm1Vdw?oc=5
-
-### 100. SiliconANGLE 未公开名称AI产品
-
-- 来源标题：AWS and Anthropic bring frontier AI to customers’ on-premises environments
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS+and+Anthropic+bring+frontier+AI+to+customers%E2%80%99+on-premises+environments)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：SiliconANGLE
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据SiliconANGLE公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmVKT19QVVBiNkgxWjVqU3Q5QmRuN3BTZGdYWDFUVzAzdVBFTUtiOEJJVXhZTVNPa3Q4MWtfd1JZcTgxUkhRaGQtTjh3WF9iUEpoRWUtRld6dzY0cE83eUtvaFhESzVBMUJNUDZTcTlzQVVGYk44VllwdFg4azdRaXhPb0pCd2JlLVdxdFZoekpOTlgyZ0tfSS1FMDc5ZkxwTThCQURvLU55b0NJc01B?oc=5
-
-### 101. About Amazon 未公开名称AI产品
-
-- 来源标题：AWS and Anthropic extend partnership to help even more organizations expand their use of AI
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS+and+Anthropic+extend+partnership+to+help+even+more+organizations+expand+their+use+of+AI)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：About Amazon
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据About Amazon公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5 · https://news.google.com/rss/articles/CBMidEFVX3lxTFBEMFdrbG1ad2hwdlVIc250Y0hlVXo2YmtKZlVxOFY3Z3BxY1NCMEgyUHBJV1liWFIxY2RhU3RuREIyb091dC12WTllTWQtLUNyaDczQi1NREdOcnBwYmt0UVJUZTBFYkJDRFVhOHBwR2ZBVFQ5?oc=5
-
-### 102. Egypt Independent 未公开名称AI产品
-
-- 来源标题：Anthropic is pausing the release of advanced AI models to improve safety
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Anthropic+is+pausing+the+release+of+advanced+AI+models+to+improve+safety)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Egypt Independent
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Egypt Independent公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVAyM1NOWnNBZDNqOXZkVldfSTFZSkxwenh2VkdyWEE0ZWpXY08zQXFrY1FCWTZvaDFNckFDdzRWLXU0M0pOMmc0c0E3T0xXU1lTb1Z1V25ZZ0N3dHp4cGR1ay1aVFlNVGI2WnN2M2pwNFR3MWtiQ2ZEbnhpN0tlaHJMSTgtMnlPZEkyRHRRemhkTFhnUmZ4SV9sdlpTR3pWYUdKWWhKcEdZdw?oc=5
-
-### 103. Small Business Trends 未公开名称AI产品
-
-- 来源标题：Anthropic commits $100 million to train 10,000 AI deployment engineers
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Anthropic+commits+%24100+million+to+train+10%2C000+AI+deployment+engineers)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Small Business Trends
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Small Business Trends公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkRLTXBpWmdGV1dGS2lmVUxUMFR2d2xMYkptRVlFRTJnc3RmME5Fb1NzbUNUOElpTVVURjlYSHpDTm8xMUdrQ1A4QXhEMElJdzQ0MGlQdXNfYW9iMWFUS1V2WlZnRHI1LXMtamRnbWpkY3UyX1l3em9zd0ZGU010WURCU2tVNnhNVTlHS0ZMNk1VUlo3b3dibmdBSzc?oc=5
-
-### 104. EdSource 未公开名称AI产品
-
-- 来源标题：UPDATE: Parents sue Google over ‘coerced’ AI product integration in schools
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=UPDATE%3A+Parents+sue+Google+over+%E2%80%98coerced%E2%80%99+AI+product+integration+in+schools)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：EdSource
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据EdSource公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxOUW1fd09CbVZWSTJtMzhEdndwZnYzenFtS3dvNU8wZjFNQUpZWTBMbHI3MFZybFJkM0xJYUd3V2xqQ3Rad0RZblZVWkZ3cS1lRlhna3FrVUdGWl9MOTZTa2JCSFdiODZnR0ZGazVXMENZd3BZQnRPQ2EwbGNPTDNzZGNPcy1HdUFnc2NLVWdOWnRIWWpsLXZzbjRn?oc=5
-
-### 105. Google Gemini 4 Live
-
-- 来源标题：Google Launches Gemini 4 Live with 2,000+ AI Voices
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+Gemini+4+Live%22+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：The Tech Buzz
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据The Tech Buzz公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbHoxU2dOOHdaeVhsT3I0Y0xSbjBsVzNJc0tRYnQyTkpqempnazg4M1VIODhlb2lhVnROLUgtMXNYRnFoLUJEaFJTT1RkWS1qNnY4TkdTNFZIaC1LbVd3S3poRzh5bG03bExkYWFNV3dwODA4Nnd6TTE5bjJzYUhXR2JQU0JVTjVmZ28w?oc=5 · https://news.google.com/rss/articles/CBMiakFVX3lxTE9tam55WjM1WGZmSGhVZGoyOEVjYVZQMWctVmE2SGNlUWFKM2t1b0FwdHl0Q3h6c0FvTVRSNWlwOU5NNHNHTXBMSWFvOVh3eDNMYVBaYndZZUZIOGUxcnRUcnY2bmRXeHE3QkE?oc=5 · https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5 · https://news.google.com/rss/articles/CBMikAFBVV95cUxNTG1ndkRGWmNxeF9aTVVibFZMU1dQTWZKZTBHUk01Y3lPOFRsc2FfYkhEZmt0bExma0kyYWR5MzNGeW85YmgzT0pNUDFheFRRWDBXUnEtOXJGTkN5dmQ1QUNnLU5hLUF0YmR0SHZMdVVSLUI5NjZBd29wYU9RQl9kVEtJMjVVY3E5UXF5MUE2UXQ?oc=5 · https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmRpQmtVWF9QSmtYb2FBTlBIX2JtTWU0TjB1RElPUFBDU08xTHpmdnNxYTdlN051aUFRcVN2MHc2SVZjYkpqZDNqMF9WWVJZdk5aM2Y5Z2xaRERkUzdzR0E2dGpXdlZ5VlJURm9NcVZSZ2lMcVRTSUtxS3dZTThSMEJ4ajdZdmg2OWtNdWxzMFFaYng4N1lPUHVfRGUxd3NhUHp2ZEc2UlU?oc=5 · https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0ItYmZrWkF0Uy1fa3hrOExvTnlKeVRFRG8zU05wUFh2ZjBlb2c5VVdLcGdSbXg1M2dGMk03U2dSTjE3OHRWUUZsUlJBXzdqWndCRXl2QnFtbzM4MGY4cEdXTHZCbFJzMTNxdkdDOExwN3cycHpsSzk4UFdkbDdrQi1CaXZjWDZud2RNTEJrWEJSQUlpMzVjX3VmWVZlRlZxQVJfV1EzUU8?oc=5 · https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFFsYmxTUDhldWkxaTFta2pTejhsTTJKX0pRbnA5UGU2Xzd3X3BVZ1MtM21UYzZMSVNtS2NhRVBiN2Q1LWtHdEdYRlZFejY1MHFwaFFkUzhqOTBDWF8zT0tqY1lnVjZZQV85WTYwdFFIaW1seEFCTTZ3ck1PWXI1NzZMdUtFQk5aRTgtbUlmZkpLd0k?oc=5 · https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHd0cE1sWlIxRTA3aDZkWTRmRU4wRVBncDlRYVpWcXh3a2JBNmdLc2ktaE1Kc0lWNExqRWZXWl8wZkRnMVVNNklkdzJYRkpDMnFyQUFOeHdocGllMVdqRlAyNU9HUkphU3VwQUpoekVnNmRiUkQ4MDZnTXUwM1ZYUE9McXBtQm93QVNoSE1GbHhNOXBpVjNkMVFMbkVyQl80ZFJWbnBSclI?oc=5 · https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVEtY3k0WE9UX0pud2JYVmxsRUxLQ25FeFVKOFlUZXhMMUZjYVJsVWNGNTRJbndna3VNMFI0bjg3b1B0cHdHcW9JZ2RVVVR3NjZLOTZmSS14MXRneFdfUE1fN0s4MTlxZk1aM1V6OGRuTjQtSV91QWhjMVRsampLNzYySWkydnl1clpoeTZJVlhXb2tPMHc?oc=5
-
-### 106. Bloomberg Law News 未公开名称AI产品
-
-- 来源标题：Microsoft, Legal Services Corp. Start Legal Aid AI Pilot Program
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft%2C+Legal+Services+Corp.+Start+Legal+Aid+AI+Pilot+Program)
-- 官方地址：[https://www.bloomberg.com/](https://www.bloomberg.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Bloomberg Law News
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Bloomberg Law News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW9qRG9FOFFTSHlMLTBuT1dReV85R1ZKcnB4X3phSVZfSWhfekFPVFRXY19qRHBBaFFRanIzXzJNaVBjNkJMSkpYRmlXZlVEWkNXaW9tTW9sV3BnckFMQVhtQ3pKb0R3dDJVYXJVVllJYmE0Vnd4dGR0Uml4WEFmSWU3dUY2MFR5SVlEamZNQ0EzOUxuSUdBM1lxYVV6eFM4cy15NGxvdFNtTWREaHc?oc=5 · https://news.google.com/rss/articles/CBMizwFBVV95cUxOR1cwcXZTcmppaXN3dTlLTnRSRVdhWGo0dXFpbmhkc3JETnVkU3hKWjQ1Q3NvdExpeTBGRE9hZGlaSVVkREY1eVk4MEF1WndRM0l3ZEZ6ZUpGcFJYc0tqR19qMUJQMVdjeGFZb1BlTHRUd0pERW5GcGJ0My1wMkx3b21HMkFxUUJub0szR2dDLXZVYzFZWkhvcC05M3ZfYzNnY2MxTjk0RlJKNWtLS1lnZnRoMGxtZG9ldjFxSGlERXNraTBUQS1LR0NkeDUtWW8?oc=5
-
-### 107. Unite.AI 未公开名称AI产品
-
-- 来源标题：Microsoft Expands Azure Local for Disconnected AI and Industrial Data
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft+Expands+Azure+Local+for+Disconnected+AI+and+Industrial+Data)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Unite.AI
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxNZGdaMGNUa252VGQxWWktTG5GMU5pZjRQQTlNWHNMX0l3Qmo3UERJUXd5ekRvdjlPdUFwZkFpb014NXNCSXlDMXdtUmx4NV84Z1oxSVdfSU5tcWZ2a21iWG5aaVVOZnVHYU0ydzR4aTRTamxBa2RuTnF3YzJ6ZF9SWno5cC1CWjhNSW04Vk5RdmlUSlZsdkE?oc=5
-
-### 108. MediaPost 未公开名称AI产品
-
-- 来源标题：Microsoft Tracks AI Adoption, U.S. Stalls 09/22/2026
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft+Tracks+AI+Adoption%2C+U.S.+Stalls+09%2F22%2F2026)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：MediaPost
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据MediaPost公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMingFBVV95cUxQdklVaWtDRmIwVXQzci1xYWNDZDBVV0tQNHNvQUQwc29ZV1FYakJwRkpnYXJvb09qemNXWXZmOTREbDNta0VjX1pOV0laeUdNVk1jOHozTEZxTHdiejZhZHZ1LUlNTGxSZlJKMkMtT2ZYNHZ6SURRdUEwVUtqTFpndDdkNzBVWFJDZXV2TTJKcTF5OHFqekM2bHBrOFdXdw?oc=5
-
-### 109. Yahoo Finance 未公开名称Agentic AI系统
-
-- 来源标题：Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Snowflake+Expands+Microsoft+Collaboration+with+Multi-Billion+Dollar+Commitment+to+Accelerate+the+Agentic+Enterprise)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Yahoo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmxtZkZ3Y2ZqU0paQWxMSWdSbVh1NFVxY1FLdDFMU1MtMjNLYXB2c012eU5GQllmZEZlUHZvN2lBWGs5c3R6VUhPVG5hNC13X0ota2V2dkZlZThid2N0Qm9lcVlEWmQxV3ZDci1NbkVlekloUUxWUWF4UWV5WTlMYnc0Y0M5Q29ETEpJbnV4eU1adTNCRThhSXdvUWp6VERydUtGdm1qU29lcVJZMHhvTQ?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDhjWVA3OGZYOVNYOWtOb3k3MnoyT0xTYjVfZUVybDhyN2czcWFIUGRFWGNxQ1BabDNnMlJySEJ5N2IwaVZEZUNuMnVLTVViaXcwc0EzTjM5Vnp6RnBCZmI4TllsR0FfUm80T3dseThYZXVtY1VYQXlVMkZ1LXB6OWJHYU0tYnpfQlZEeDhFcmRmVmVLQWZGc2pwV1NUTXdyVnp3TVNhSmNFdmNSMFU0akM4eVFzallDbE9jdFczdlBoZw?oc=5 · https://news.google.com/rss/articles/CBMiugFBVV95cUxOcnF5aEJaM0dhR1pNV2dJMHlhY0paNWRrbzhRLXdNanVGczdSTnhMSjdPckhQVENLellFZktxRC13MkdZVXF0OEtCM3BDTDlnaVFEN0ZUb0NzajBiVEI5X25KRDEyUThKR0pKNVQyTTJPd1dSbjdJY2p2UVFHRlRvdVlUdW92Z3FlU0szWjdJSVYyUVFEdHRPaEhPclh4T1oxa1FhME8waTMyczlaQ3J0d3RvdHV5WXVBU3c?oc=5
-
-### 110. Microsoft Azure 未公开名称AI产品
-
-- 来源标题：Deploy AI on your terms with capabilities announced at Ignite
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Deploy+AI+on+your+terms+with+capabilities+announced+at+Ignite)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Microsoft Azure
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Microsoft Azure公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMizAFBVV95cUxOUG1XbUR0ZEprT1JPOEQ1ZFNjN1pLLVBGWlZRVTJCS3NUcXNiY3pHY21LSkZVemMtQ3ZEV1ZRVFpHLWZLLWFvOWZBQ2NuX2hPMHp6OE9KUjdTZy1na2lkTmk5RnV0UlVYOTJ0TS1tRzZaM1NyREdfT1pmX1VacDczcTh6SVFWUlVIV0xqSzIyNktIXzlvSkNUU2RMWFVfbGJ2LXlSVkNqdWtUdXNINC1KUVhXakxXQUxDX000UVNnUU1keGd5X0E5Zmh0ZlU?oc=5
-
-### 111. Brief IA 未公开名称AI产品
-
-- 来源标题：Copilot: Microsoft to Enforce Welcome Email in January 2027
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Copilot%3A+Microsoft+to+Enforce+Welcome+Email+in+January+2027)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Brief IA
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Brief IA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMilwFBVV95cUxQRzRYRDFRTmttVnk4RGR1MzFrWXNlYXd2ZGFwWnVnNWh4QS13cmdnVURJY2R6NnpVOWZxYzBKekZfallNWVdPOXRvTnVDdDk1SWd3c3d6SmRGdFJHRUtZaTNpVFNQWmJnTVZrY1J6SEtYc2R5WFRVeUYtb1F3VU5nR2kwZDNvcXRqajNYZkg0YnR4THBDb2RJ?oc=5
-
-### 112. BetaNews 未公开名称AI产品
-
-- 来源标题：Microsoft Copilot chief calls line-by-line coding over, names Claude Code
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft+Copilot+chief+calls+line-by-line+coding+over%2C+names+Claude+Code)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：BetaNews
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据BetaNews公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTFBsWDY0YlIxZlpFRjltbG5LUDY4RjRNTmRGdWpGdkp3S1ZYeG5ld3BHWEZGYWh6UTRqQzJLekZDNGhGYmt4WWtrZldMRC1PYkZIeFROdzJkUWFMVHJUaGVtamgwYzR2dDhkUnBVR1ZpMFpJY3VtODZzcUtlRQ?oc=5
-
-### 113. BigGo Finance 未公开名称AI产品
-
-- 来源标题：Microsoft, UC Berkeley Release Free Plugin That Cuts AI Coding Costs by Up to 30.9%
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft%2C+UC+Berkeley+Release+Free+Plugin+That+Cuts+AI+Coding+Costs+by+Up+to+30.9%25)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE1URElaT0hScXJkQW5RVFpUVkFkODNtU2ltbDUwdTdUZkZJRll6SXlqalhiZWhyU2t1MUF0bEg2dzN2c2ZUWi1UNkY2bXQ0eVpJVFhBdkQwMHpKQUJ6NGFWc2ppNU8yUWE5djJJX2M3ZERnaWhRQmc?oc=5
-
-### 114. Microsoft AI-Assisted Intrusion
-
-- 来源标题：Microsoft Unveils AI-Assisted Intrusion
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Microsoft+AI-Assisted+Intrusion%22+Microsoft)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Brief IA
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Brief IA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaDlSeUVHeW9rTjd4aTd5OW1VN2x2NGdhQV93d1RhRGU3N1R0TWlYYk13SHNBU2JfcXZMMUpSNzllUXFWVUZWemxVS0lsaFU0Wk5US05wNHdydTVLY29SQnc5c3JFUnZJWEhKWGEwVEd0RWNmSUNZQnJYWGs2VjhOVTUzRTRzdFRt?oc=5
-
-### 115. Brief IA 未公开名称AI产品
-
-- 来源标题：Microsoft: The November 12 Outage Also Affected Copilot
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Microsoft%3A+The+November+12+Outage+Also+Affected+Copilot)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Brief IA
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Brief IA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMilAFBVV95cUxNRkFsN3MtRDFvb1J4SVVud3VIYnJqMjRfbTNGWmVrR1Z5ZEJtMlpRZzgyQVphRDBpZi1OeklOemptbWpiSkpsdGNuMlZ2SF9SY0V0QU9WSFBEUl9KM2xUWXdUYzRtQ0hlS0tVUW95dHFxa1Ztaktlbkl5bGpHbGdacGNEaGVoX3FqUmZRNGtfZkh0d1FW?oc=5
-
-### 116. Meta's Muse Charm AI wearable for $299. Can it succeed where others failed?
-
-- 来源标题：Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta%27s+Muse+Charm+AI+wearable+for+%24299.+Can+it+succeed+where+others+failed%3F%22+Meta%27s+Muse+Charm+AI+wearable)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Mashable
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Mashable公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5 · https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEZtdTNVMkp0T0ExLVZLY3lNLXZCVDFJRWk0NTZkVVpZX0ZlbzdaT1hab01XNDdBd2Q1MUJHaVNuU1QwTWo0OTZlM05WZEFoRTlYYU94eGJqSVNuWXVPMzFtRjFmNlM2U1ItTlJHRWRkODIxXzZLVnN2MmZjYk1qQTAzSnpaa011a0JEQWRFaTR6YnZCdlp6bHhxMGNxLXhuWi1fQVQ2b1ZLQQ?oc=5 · https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWZZQVNwTjhXcjBpVVliaUV4Q2RVMUFDcVp4Y0VfRUVQZjJXMW5WSHQzMTFKN18xUF84R3V0d0lXYUZjYVNnOTlYQ3FvWFlPVWFnRnVKSUhzT29EUDNHeHM4Mjd3ZUNfTlpSYXV1NXduQkFkb1cyMWNycUhxaVBKNFZjTXJpOGxYM2xXTXloc2RNa25qSmc?oc=5 · https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hqNVhqNVY1NzFpdVgtYkZXVlZKZWtmb2pHUWVlc2FqQlBZeEFHc1JSMHZnaWhGdUhVU2MybzA4UTJucWFIUlFqcUxYQnB5S08zdFMwcHpRZjR1QUQzZWlRYk9BMDBmM3Z0VVFqeXFNOXlyRlQwaHhnSlo1aVBaZS0xWG9KSWdqTnpXVUtNM1VRLVJJdnUzSkd4Mi0?oc=5 · https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlYwUVVHTTJsM3VFSGR4LXB5ZTJSX0xmclp5aHlfNjdiOENKeURvVkFhMUZ2TzFncXI5bnpMMk9PZlowYS1hTFllQnJTRlBVTUNycWZHU3JjY3paU3NjUTVWekFXaUhIazhCemhPTExrZFVGdE5YazhQZUxiVlg0bTBuQmdYRTF2YWNF?oc=5
-
-### 117. TechRepublic 未公开名称AI产品
-
-- 来源标题：Mercedes-Benz Plans Meta AI Glasses Integration for 2027
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Mercedes-Benz+Plans+Meta+AI+Glasses+Integration+for+2027)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：TechRepublic
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据TechRepublic公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMifEFVX3lxTFBuSzlBcXBkVldMUGZ6QkNZUHYxVm1qcGJWZkFNTm43c1FZUm83WGVUR2tjZUNIeE9UVzZsbGRsRkdYdk1ZWmZmdDZzeno0ZE92WWtOcE9qaFQzTWZmT0Y5Z21laTUtUXJUdTFTb3RZemtHTThmLUhpN0lVdTE?oc=5 · https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzZheVNfX29EZmp3MnpseDVvQW85ak1JOUw1N2NMSElaUEFsSV9salZQUDNQU3FFTDc1QTJHNjl2enBSZ0M4TlhPN2lOTjZGblg0QkwxSWQtaVZKMGd4dTQ2LU1QREFKS0FOdEt2OFFXQVB1TlhSMzFtYXhrTFlfS0JfUmpsQ0Z4Z0pVbjlOUQ?oc=5 · https://news.google.com/rss/articles/CBMidkFVX3lxTE1QTkgtNEFsWEp0MVRzZ1V3cWFRZDZWM2VhUGZHdmNqaURibVVfeW0waEZNcHY3ZEJ6aF83MVVSQ0dtdlF0aElEY1NTWDlrWjRZMmFmdklSOUp5RU1XZmk2X09pVTVLb2JGTUp4cF90TmN6aFpWMVE?oc=5 · https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkdCbTRMVjZJSnRYUzhmUU9mTFZwdGFpTzdCbGtrRzFsWHdRd3FNRk56ckVXcFJpb0Z0cThJVkJtNm5Cb2xQYi1DVEptRGxqMXQwSTVGbjZ1MFc4VjA0dW9GVUlmZ190VlFPOHRDM0xybDBnQktHRGhUeG5UVWZIWE5CVHNVVmVzYll3?oc=5 · https://news.google.com/rss/articles/CBMixAFBVV95cUxObmFZOFVlQ0R1djlnSTEzdmpLRTNqTzRDZmd0Vk9PQURuQkpIa2QzMkRvQUNZTWp3a1h1SXVfclJzYVVyNnl6ZmlJc1ZHdHVRazBwRjA0enFWbDQzT1ZFR3d4QkF5VndYLTdTdTFjcHhZdVBDOERBYnRva3VPY1NZbi1RODA0VHVFSVlaZkUwWVJZaFJISm9reklObVBnYWZ0NW94QzNOU29YZzFyLWpEVjF2STgwUGlkX2x2Y09xQUIySjBM?oc=5
-
-### 118. TechRadar 未公开名称AI产品
-
-- 来源标题：I just met Meta’s Muse Charm — this pocket-sized home for your AI avatar is fun, useful, and not at all weird
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=I+just+met+Meta%E2%80%99s+Muse+Charm+%E2%80%94+this+pocket-sized+home+for+your+AI+avatar+is+fun%2C+useful%2C+and+not+at+all+weird)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：TechRadar
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据TechRadar公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMnozZExva01BUmZ4T3E5TTh1OF9iYVN4c0lJcnhIZi1Qdl9yWkN3TEFnYWYxRzh5ODZlRWY1RzdDYmZpVURKSmFHYk9TeTFUaGhabXEwcGQzbTE4UVhjN0RyS3RiRElDM3Z0M1NMaEpYLWFZZEx1bDB5eGREeVdSaHRqVDFyVjB4NEdWa2xSY0l1SUZDLUV2Ml9Yd3pDMFlGS1NpV1IyZnNvSDRVUzBJUDFXemlnWEl4ZmZ5NlhGRUVWdm92R1REdF9sMjR0bnBueXZuNUIxTE9MenJ0NFJRaXNRd3gtaWRZcmc?oc=5
-
-### 119. Mercedes 未公开名称AI产品
-
-- 来源标题：Mercedes partners with Meta to integrate AI glasses in its cars - ArenaEV
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Mercedes+partners+with+Meta+to+integrate+AI+glasses+in+its+cars+-+ArenaEV)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：ArenaEV
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据ArenaEV公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiowFBVV95cUxOZnQtUkRMMndrZC1Ec2tYdVU1WHFOd2l3ZGUzYW5UM2tVcDJ0Qmk4STdiZ3VCYjB4OV9zT1UyRWFGMnNxejBnRGtTZ1R0cGFMNnRzMjRleXAtV1FGS0UxcWdiOHlyT3pTTUt6NUdIUVdTR0x6OVgxdU9BSi1KdnFSR2lrRXVJRDNMa2dIMXdOWkpKUVJ6SU0zMmJ0SjdwdGx3ajFV0gGfAUFVX3lxTE5WWUhLWFJONk1sWUpVaGpwYXZEZnZ5QnFtcFByZ1dpdTdMTkZsaFN0Tm94V1V2eTNZVFNNY0ZmTTZmeFRnWm5GbzE3N2g4dmU4dFFPelZ4bjNlUEdwZklRbzZBTkQ0ZzhJNTFBa3FkV3R5WFhjbGJpczFPQTJQNnNxR1hWelA0aGJuenZEbFJiT0c1SHNNYzJ0Y21KNU1DOA?oc=5
-
-### 120. Meta First Portable AI Device Muse Charm
-
-- 来源标题：Meta Releases First Portable AI Device Muse Charm
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+First+Portable+AI+Device+Muse+Charm%22+Meta)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：조선일보
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据조선일보公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXpaOF9PdlJ1bjRXUWR3U0t2cjJFRUZCS2xrUlMxeno4dkUtR19mSUV6b253LVc4OE85SDFUWHIyNERzMmtBSnNGQzAtbm9MVWp3UlRVb2Qzc1VMbG01YjQzaGh4Q2dFdXFveG10NTdmenNqN0V1VVVaMUMwRk1PVDcwUThlYkFW?oc=5 · https://news.google.com/rss/articles/CBMinAFBVV95cUxNLTQweXNHRUh0RUJKT0RkUDZlMU40LU5BMWRITkk4RWNFa3ZsUVh1RmFaWjZKVnB5RUxGN3MtQi1tTTJlZG5TLXRnZHlXRnpXZ0FlUVVsNGlNUkxWc253MTUxem81QWNfVHh0RExyRUVrWi1aV1lleTVYRFVUaE9TelVtZXBrTXNURVN4bThmX1hhUzVZMFhWRTJqeUk?oc=5
-
-### 121. Bioengineer.org 未公开名称AI产品
-
-- 来源标题：Trial meta-analysis links AI medical training to skill gains, uncertain knowledge effects
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Trial+meta-analysis+links+AI+medical+training+to+skill+gains%2C+uncertain+knowledge+effects)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / pilot
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Bioengineer.org
-- 摘要：该候选涉及待确认金融场景，被识别为试点，成熟度暂定M2。当前判断依据Bioengineer.org公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVpzbFlhcHRWeXl0N0tGY01HU295Q1dHOGJHbHJkeUw1WmcxMjE2RDZmamR0Y0JVT29BeHUyZGJDRk52M3VjODVINVBqc0x0ZjFVVW8xQUlfTkpLeWFVSy16Q3ZiLWZpX1lCYXpVR0tCcTgtd1ZhUmNQSXZVNi1ZN3JpM2xfVHNndlpuYWU4Y3BzbzdLR05uQ1pSWndiek11b3VKQlVyOWVlWFYzRUNfc1dDZw?oc=5
-
-### 122. Meta Portable AI Device
-
-- 来源标题：Meta Launches Portable AI Device as Tech Giants Race Beyond Smartphones
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+Portable+AI+Device%22+Meta)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：매일경제
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据매일경제公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iUEtXemFoeFF1VEpmdjlyYTJxNmp4ZXowdWQzWWhIbGlkdUYyNkcyS09SQUhkOU1yWFlwZjI3bUhSbEVoaU1LaWtvNA?oc=5
-
-### 123. Investor's Business Daily 未公开名称AI产品
-
-- 来源标题：SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=SpaceX%2C+Nvidia+Partnership+Deepens+With+Orbit-Ready+AI+Platform.+But+What+Will+It+Cost%3F)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Investor's Business Daily
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Investor's Business Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVJGVmJabklsby0td3VFcnRtbUZ2dnRJZWF3Z1RSTlBJOHpsa2czd2RUellVWGVyLUZqVHVLbjNma2hOX1VmSjlYTVpsSUFWRGpHa3dTM2tIcXJhUlJOTzNaOUtEaXRxbnpGZzY0c1o4Zmd1TzVqZHpyRjFMUnd0bUdNRmd5YjFMenZIVHU2eUhkWV9wOHozelc1VFU1Z3hYTmc1ajlHdmFtRElCVDV0cjlVaWFUZ2U2dDZzc2JpcnBIRFVw?oc=5
-
-### 124. Brave New Coin 未公开名称AI产品
-
-- 来源标题：Nvidia and SpaceX Unveil Kyber Galaxy Computing System for AI Satellites in Low Earth Orbit
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nvidia+and+SpaceX+Unveil+Kyber+Galaxy+Computing+System+for+AI+Satellites+in+Low+Earth+Orbit)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Brave New Coin
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Brave New Coin公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYllwR3oyRWFPNTl0N3VGaGRTT2pkUGZZLTBNTjZMOC10SHRSRndqQ093Y1ZrOXc3SDBMcXo5ZVlEWjNrRGMwaGtWWWJLNFhnaDN6V2h5eGNhaG5wV2pwdWoxMXF3b09HV0xrV3dkRFh0VnY1VVpaci1ocjJGYlpFRXA0Ym1IaEp0QVFWcVJWRV9QYWJ0OWtYV3Z3STN3MkVpaUVZdFlUYWhjZmtMZldCbEU3VnFoUVR1RUxEY2RGTFN0aFU?oc=5
-
-### 125. Aerospace Global News 未公开名称AI产品
-
-- 来源标题：Nvidia and SpaceX to launch orbital AI data centres in 2027
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nvidia+and+SpaceX+to+launch+orbital+AI+data+centres+in+2027)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Aerospace Global News
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Aerospace Global News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijgFBVV95cUxOYndJTDJFTXlXMDJCdGNnQ2NPQmdYUUxGTnYzSmhCakpFeU1NNGw5ZWIyZGhqU1F0MWo3WHBvS2QwYTZSMDNVRjlZYUNPOFYzR3VfZ2VNZTRWZnBrdGlrMjNIQy00aThONmdSS3M5QVRGbzQ4ZnZsUVZNamdVUjJueG9ZVTQ4N3BlTS1UZVJ3?oc=5
-
-### 126. Amazon AI model Ergo in pivot
-
-- 来源标题：Amazon launches new AI model Ergo in pivot to business-first approach
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+AI+model+Ergo+in+pivot%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Euronews.com
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Euronews.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1FsMm1UaGJMNjRFaDRoellCSXUwWGFzT0Mya2Y0NXRHWmcxNm1nZmJhMExpQUZHYnljZnI2bEN6QlZ3NlFCTzMzZXkwbmE5R2pUejQyTUhMMW9mLVdiV2lHaF9Dc0RnaXNtQThWUzFXY0JoRG43Z0hXZi1XNnpMaUFfMmdpMWxlM0RqejhiQ200YkpabWJON2szem1OTWNjRTEzWEFGMTg?oc=5 · https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRldTR0xFVWRIMlRvZDlCX2ZTMXE4T1lqZTNzTlc0b3FzRnFkMlZDSG9zd3ZMS0FNS25xSlNueTByY0tfVFVhMHRobHEzMHNrWmhOUUtTVmVCZ3pnTi1iQjNIX3FvTFNsLWRfd0dmcW5fSEZLejlVV2lRM2NYRUVmQlB5ZzNFUy1yWHBBRmMxdEk5UVdCVmZJS1pZUVhlRWljMGd0dEw5cDBHTldsY09hUWJLLWplUlYxOUlnUGg2emw0UkNBWkdiR3VJcUNIaWJ1Y1B4NDh3bzd2d1BSX19yVUNVWUhzMHRJRC1kRFZ30gG3AUFVX3lxTFBrcl9SWDdGT1phbGxZR09uSzJfdG9WUURIR24zcXE2QURDRHkwcTRLZHVNdGk3WFg2NHAwV2NfbHBEc3drOFFNRzlMY3FzTzlhak9uVlNEeWUyVEFFYnBtYm1OU2tWVTE4V2FlakhaRG9RakFuLVdUUzE0Nl9nXzZvbTQ1NzVKcng3WkptVjJPc1llcTgyekV3dEdhazBrNkNnVUY4VUtvU2JZcnJHQlp6Rmc3WTdWNA?oc=5
-
-### 127. AWS Amazon Ergo
-
-- 来源标题：AWS Launches Amazon Ergo As Partners See Open-Weight AI Opportunity
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22AWS+Amazon+Ergo%22+AWS)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：CRN
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据CRN公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiogFBVV95cUxOaW9Ib0dqQ0pOdlVxY0dTUDZhRUJLLTVNMlBScjgzODJ6cUY1UWtPN3l4ZjFzamhMZDZhRjNKT0U4WFJSdzBlQjJFaERRdXdTVUEwWDE1SVR2YmhWQUpGX2M2VVJsZTdIeXVOSDdkVGRWNGxDZDV5dzBtQUpTdWVmT1Q3eGtuMUwxODRUNjR4cENlelpxSEF4Q3h5emtTQ1VwdUE?oc=5
-
-### 128. HPCwire 未公开名称AI产品
-
-- 来源标题：Amazon Ergo Open Weight Foundation Model Now Available on Amazon Bedrock
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+Ergo+Open+Weight+Foundation+Model+Now+Available+on+Amazon+Bedrock)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：HPCwire
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据HPCwire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：可能存在实质创新。公开文字明确提到面向金融任务的专用或基础模型，属于可能的模型层创新；训练数据、基准和技术差异仍需核验。
-- 证据：https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2lZbWtJN1J4eFg4RUFlUThPVy02RzZVWURyZ3ZIQlVuTndmSjRCbENHX04tTDV1WEFZVFhUa3NfUzBxVjdxR21PNkpNR0w0NWlDRWhhbDNMXzVEeDl5Mmc5Z01UdlRKeTVvVTkza1VvQ0k3OEFYRGFuYjRkVFRHSlQ5Ti1nbEVwOFNwN2lCa1loWWl5M2R2VHNMUWlfWDVCeEk4cFZ5RTRadDlRZWpzeEs4b2hQQQ?oc=5 · https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzZqNEktT2ZNNEFIZDJvTDg2R1JvMmpoVXRnN1pUZ2RUSzhydUZrZVpYbWFiWGpJa0xOZEhnYTJmc0pKN0lQaFhCaVNsb2N5NHNobWRlOWhIUDU1NWl3MWtvclZBbldXNHVtUmM4TW9SWWwzZExGc3FtbDFDdDA3RFV2Qm5fSVI3LUcxSldjMnU3ZlM4Q3B5U0Z1bTRFZmJ2dFB3RQ?oc=5
-
-### 129. About Amazon 未公开名称AI产品
-
-- 来源标题：2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=2026+AWS+re%3AInvent+News+Briefing%3A+AI+innovations%2C+AWS+news+and+launches)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：About Amazon
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据About Amazon公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5 · https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWXNYVmFGb0hfeXhLdDVxaUlFcTdIQzQweGlvUFNveDlOWHptSHFyZ1NBQUlwSmpZa0JMTEIxQURpSXRPdkNmOGdJRUxOTGN3M1ZjQmhfU0hZUEF1V1ZQY3lka2E4eFctSk8zNksyRFJ5a3JzaS12cXhYTUg5NldRRl84UXZ5bjVJX2NQTzBxWm96V1ctZ3dTT2V4d2VnNVNEa0w1TWZzQ3hrQUNjWWlQQU10WU5seVdncHV2YTkxbFQtTFNYcTdHVlV1dC1mTEMzeWc?oc=5
-
-### 130. Amazon SRAM Chip
-
-- 来源标题：Amazon Unveils SRAM Chip to Speed AI Inference
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+SRAM+Chip%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：HPCwire
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据HPCwire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiigFBVV95cUxOdDl2LTY2SlYwLUxibUtxX1lBY3NqRF9JdjRGakozNDZ0eGJ5b3oyNjhNZ1M3eUZwQnNTMTZaU0NUOERwNTlVSU8wNE00MkRoaUxvVVNfOWs4YkU3MVEwdzRhNjFkTnpuQ2Nod2F4YlVyUW9VM1VFWldyWUhtVzZWWUV6bTh4MDlzWGc?oc=5
-
-### 131. Amazon Ergo
-
-- 来源标题：Amazon releases Ergo, an AI model companies can run on their own servers
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Amazon+Ergo%22+Amazon)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：mediasat.info
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据mediasat.info公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjAwUGFkMEROMDBPSEpBR1NXQ1g3M1QtU2I5UVdxWjlLTlBUOWljWlFOZlhTVDlWOGpiMDdjV2l6bXFROV83VzhtRDFJQWZpUllwanZXU29TS0hfLTBPV1laWHFRSkxackw1SmtkT0RDRFVULTBfQUlCYWRaSXRJN1o1SUVOd0N1SDE3MjhRZkRGTlQyaHRDZDZucWZsSjVxQ2QzcWF4TGRBbUV0?oc=5
-
-### 132. AWS Project C2
-
-- 来源标题：AWS Introduces Project C2 to Find Software Bugs with AI and Automated Reasoning
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22AWS+Project+C2%22+AWS)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：HPCwire
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据HPCwire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMivwFBVV95cUxPcXRQb2pRSkQ0S21leHJ6aE4yb056VFNkeUphN2ZCb29ZcHJNNy1lU2ZFQ3k0RzZwVGtWUFkyQk9SRlZmUVNsMERScmQ1eVVMZWZ2RzhDVzQ3WFpmVnRKSHQ0Q3J2ZTN3bWFkaDJPRW5fNHZZVVo5WTI0eWJ2TFNnT2hNSVdNZ21WSzljalI0WEJ0UWRBbDV4TkpGdS15MU95WE1qVVA4NW5fbG9CU3J2cFBwRDRxQTM1cnlFc1Zfaw?oc=5
-
-### 133. CX Today 未公开名称AI产品
-
-- 来源标题：How Southwest Got AI Into Production on Amazon Connect
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=How+Southwest+Got+AI+Into+Production+on+Amazon+Connect)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：CX Today
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据CX Today公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMif0FVX3lxTE1aMTZld0RueVE4NGcySnJhdzgtMHF1bmE1VDZtVi1SUDNxLTh3NEdyZ0NFVjIydklxSHRsbHprdWs3dE5jWkhrd0V4MnU4ckh1N21uV1JjUXVLbVoydFBPYkt5NEFCYzNtSmMya042cTY4M05vem9LWEFMOEMwYVk?oc=5
-
-### 134. Decrypt 未公开名称AI产品
-
-- 来源标题：Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Morning+Minute%3A+Amazon+and+Google+Release+Open-Sourced+Frontier+AI+on+the+Same+Day)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Decrypt
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Decrypt公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakItc3RyYjFEUmFnSTU1Wi1RSjhaQ1RFcUxoclpFVGNJdXNxNnM1YmVNcHl4THNlaEFCa1VCRWliTGdmcFk3OHBVemdYTWlKZExDeTdwVURlTHNqVEpUaXBkVmg0a3haRkkxa2lRR3F3NjFVM0dSeTdpZEg4QVMySFc1MmRKMk43eTQ3MUFXcXppV0N0Nno3SW4zV0w2cXpkUFFIaFhaVnlaT28?oc=5
-
-### 135. Mistral AI output marking
-
-- 来源标题：Mistral releases AI output marking, with developer use left optional
-- 产品名称状态：描述性名称
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（developer），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+AI+output+marking%22+Mistral)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Superpower Daily
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiowFBVV95cUxQM20yb1FIZ2xiUlhFaTdDeUY4WFdIRi04TTJHVkNaSnZNOWlwNzNzRzlzd2UtdHZlLXEwZDBrNDIyYUgyMUFfLWhlaFk4WnJjWjVPaEdzNmpuaXRUdGxvTjZxN0pJMmswOFFKWVdsOFlnVGlaYUJObmZKSjJURFR0dTBveEhPZHRLUEFNalppQVNqOWt5TUxJN1FsY19yRnpTLVlN?oc=5
-
-### 136. Mistral Clipstral for AI Image and Video Search
-
-- 来源标题：Mistral Releases Clipstral for AI Image and Video Search
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Mistral+Clipstral+for+AI+Image+and+Video+Search%22+Mistral)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Kingy AI
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Kingy AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMib0FVX3lxTE5SYXdScnVLTkw0WVFnS0N3aXgwOGJ0eGwyVHhzdDE3M3czQmtmYTlocS1JejVyc3NFbWtlckR6SGNhOXRkNmZ1Q3FhU1p5Ml90MmpKU0N3Q1VXeTFKNzNBcnFwcDlsQUJUbFFad1ExYw?oc=5
-
-### 137. Build and 未公开名称AI产品
-
-- 来源标题：Build and deploy integrations faster with AI in IBM Integration Software 16.2.1
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Build+and+deploy+integrations+faster+with+AI+in+IBM+Integration+Software+16.2.1)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：IBM
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据IBM公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWWQ0VnFFeEMtMnlvNHJMVzZKOHZaUjdmWUYwaHlGMnU1NDRnb1Z3U3ZuVEJjMEdVMldUTXU0c1lMdVpfR0JTU0lNN1pMeVUzU1BaVVB4eFJhYXJYdlh2ckNFRmlFS05sU0xpZHVfZDlqcVBBMDhuLXAwcU93bHBpcjROLVdiN1BtUkZIR1h6R0pVWm9XX29lckdoSTFBbUU5UjFLNy1EWEpCY3E5NFpoSlFHcUV0QW9F?oc=5
-
-### 138. Palantir 未公开名称AI产品
-
-- 来源标题：Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Palantir+deploys+AI+tools+in+5-year+tie-up+with+Italian+drug+ingredients+maker+FIS)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Fierce Pharma
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Fierce Pharma公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekhkLWJPbmpwZUk2UTN0SUdNaVhnS0M3NU1iOTh0VUF1UWg5VTlJM2Q3ZlRKVXBXZkdxaXMzTHRiXzM2NVF1R2M3U1pPYS1CRUZ1QnZUQUREZFdRZEJPU2M2aFk5VFQtWFp3S1VNOWV5MUxUZk9Qb1ptRFV1Wkh1UVVGM0JxT29YNHJod3pqcUhuNDZwel93VERyVWw2VXc3UFRLWm9LeW9fUVk?oc=5
-
-### 139. Salesforce (CRM) Missionforce Foundry For Sovereign AI
-
-- 来源标题：Salesforce (CRM) Unveils Missionforce Foundry For Sovereign AI
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Salesforce+%28CRM%29+Missionforce+Foundry+For+Sovereign+AI%22+Salesforce+%28CRM%29)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Yahoo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGZ0RkpMdXV6WTB5TmpEMXJYc0tKRnZRU1pkeVhsalZoNEZVTTlDcW9Ock1yTmxzTjhWZjdIRUdmU1pPdXdsVWhGUEN5R0Q3WEYwaEt6NU5PZUlrRWhVc21HVHZ2THA0ZnNxQ0xmMTYwYmZQMGhMdEVPWjdLc1JxaDRjNzNXbVhoSTNxazFYYnFBTzFCS3JDeEdVMXN6ZnRhbHdEQ0d2UXNmXzA?oc=5 · https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVBQUmUta3pFTmNRekNNa3c5c2s2bm5haUdmb3dqN2JNS0llLS00UnFmXzFvRW9YNmV3YTQ2VGs4NjR1TmdVY2NNTThLQzgyVUp2Wk12QVdlTW9IOVcyaC1PazZ4VWtUeHluekl0VWRzSHpnVUtwWTdHU005aFZzaG16Q1h5T3FXdF9XQWJsVHdFdE5MM3NmRl9EbDcxM3ZaTHRxSjhyWGR4ZWl5UnIxaW5VZUt5aEl3eTZycVFB?oc=5 · https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT18tY1Z3cmxvX1JycWV4N1NYVzBQX2syNXpOa2VfOWIxdUFtVi1rcVJtdzZ3NE9zS3p5dTh0T2J5SWRMOXFFb0htSmpTMjZZcTRsMml4UGpiXzc1bDR4eXRtX0hTeW9md21jNjUxSGhpTldLNFJwbG1uUnlwSzVIVF9tVlBfcmdSVm8ybURNcllqVEttSDZjOXZ1b1N3TG54c3VPNGpRZ3VwTGVBR3RMOTI2Z3NpUzZPQ0JUQkpQNG5iSEXSAcgBQVVfeXFMTzVmMzQtUmg3Tk4tbEJ4akd3azk5Qk9yRXhWNTdWNlJjNlBVcE52NU1QcFAxblE3bVl5M2JjWVRDcC1kYjRXWFM0YWZ2MjVCRnRFYVU0eno3dVBGZmFNSE85TWk1UWxxXy1RSzJoZ0RESm04MUdKVjFiTG1kR3RwRW00NmQ3S29TMnV2MU1MT01XNjdGMFVIOGhJam93Ukl0QXAyM2Z0cU9vVGgtZHFtMEJwYjU2VDJkbTRBV2ljdWJJa0FPZG5ibVM?oc=5 · https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQVVoUXNvR2dTcVB1aENCdEVuNm9uRzNSd0hYMVhERzVFekg2dkU0ZjJ5QmM3T1d1WThZbmRfcC1EZlY2d2dQckJ5bjRpMGxFWUZnV2swUHMtTXhoWFNCT2otYTZjVWoxR2locl81bkVLNXY4N29MUWV0c1IwQUVwYzFWR3hCandfZEp5N1hUdXFaakZ2cWhxWkpfTmdxa2VkWkZ6c1AzYXdqTk1VSTlPTThydW5CdkN4S3BHV0JjcGNDTkM4al9XMnJCSUo1NzhkUnE1Umh1eU5CRERiQVl3YnlPMzRZSndHYXEtYmZn?oc=5
-
-### 140. marketscreener.com 未公开名称AI产品
-
-- 来源标题：Salesforce Lifts Guidance, Logs Higher 3Q Revenue as AI Product Adoption Accelerates -- Update
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Salesforce+Lifts+Guidance%2C+Logs+Higher+3Q+Revenue+as+AI+Product+Adoption+Accelerates+--+Update)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：marketscreener.com
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据marketscreener.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVVF5eVp3YUJLUHZJdjFTVXl4R29ISHJRQnlGVXc3a1VSZmk5WmtTMEM2ZWdwMnNxeFNDaUhsa205MUdwUDV2Sl9feHpCVkJSNFVXRzVXVTViOW4yejh1OE11LXhXUG9LWmlxZXM4NG1YOGJLYmRwak9fQkkwdGFYcVVWV2dIbktWN1JORUVvOGpqMkdoSVExWXNIbHFQTjgwejB3Q1N3YlVoRmIyN180cGQ0d1ZsNWxoanJ0SVBXd3poLThmbGtXWlFpWXMtc3pwdjJ2Q2ZPbFp6LXc?oc=5
-
-### 141. Oracle Blogs 未公开名称AI产品
-
-- 来源标题：Bringing adaptive AI to the tactical edge with Scaleout and Oracle
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Bringing+adaptive+AI+to+the+tactical+edge+with+Scaleout+and+Oracle)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Oracle Blogs
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Oracle Blogs公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMikAFBVV95cUxPbXhiaDZJYTZMd3FNUnlUaDYxOUlHa3BrOVVoajNSaFBoMlcwMzQ4Y2ZRVFV3eHJ3bTNsa2I1M3RTV0VzY0wwZzUzSUdobHByQ21panJDeEVVVkE1Q0NqQmotRmhpY203Tzk2clJrM0JQaE5QdGhac1B4Yld3a3ppaWprbWNrbExMa3ZvSHJkQkI?oc=5
-
-### 142. Superpower Daily 未公开名称AI产品
-
-- 来源标题：Oracle and Scaleout detail AI prototype that reroutes training after a node disruption
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Oracle+and+Scaleout+detail+AI+prototype+that+reroutes+training+after+a+node+disruption)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Superpower Daily
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWxHMkJmd0VucGtPTGtPZlUtQTc0czA4QlJfd1haUzZIUGV0WmhCTzkyTzhsRjBPb0J1RE1GaVBWdmsxbkd6NzF5ODFtcUdobERrNmFJS0sxQ0IxVDBDd24yOWx4em5SNlZfRzJMaXNBQzR2aE01WVF5T1prMFljckRBNkFtU2Qya3JMR2tuYTZCZUZ5WDRRbWRyaXBNXzBRUVhWOUtZanREbEx4c2tfbHlKcHo0Y1BqTkJNMg?oc=5
-
-### 143. Baidu Unlimited-SVG
-
-- 来源标题：Baidu Releases Unlimited-SVG, an AI That Converts Images into Editable SVG, Free Under MIT License With Local Execution Support
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Baidu+Unlimited-SVG%22+Baidu)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：应用设计创新。创新点主要在应用设计：让AI从给出建议进一步连接受控的交易或执行流程；自主程度和安全边界仍需核验。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTFBUWi1OTkpZNjFKSnFmMGNMMVgtOXdWcVgyUTRWN3hIRENIdkw3QlhaQVU1UTZIX0phckItQ05uV2wwZHpUaTVrVmJIYWR4MFBEYWhtNEN4ajZwaDJ1YzM0clVEMXVDMzRuY1ZzdFBCcnlkYlFnM0E?oc=5 · https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXpSOFJ0ZUZIZmJUeUt5U1NjT3FSd2g3WUZjT0ppbDQzWk9rOERxSVY5UDladUtQaU5XamI0c3VhZmhFRVVsZjFJR3Q1dEpkUUhndUNBVDFmS2M2MDJ5X0d4XzRqdXJ5M25hSTAyZko0ZlZwT19DYUlPNTczdldHVGlHdkxWLXB0SGVZNDhteV9xOU9tTHViYlE2c1RVclpwWEpMRDNFSnI?oc=5
-
-### 144. Alibaba's Qoder QBot
-
-- 来源标题：Alibaba's Qoder Launches QBot, a 24/7 Cloud AI Team
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Alibaba%27s+Qoder+QBot%22+Alibaba%27s+Qoder)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Pandaily
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Pandaily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：增量改进。现有信息更像把成熟的对话式AI嵌入既有金融流程，属于增量体验或效率改进；未发现新的AI技术证据。
-- 证据：https://news.google.com/rss/articles/CBMib0FVX3lxTFA3UnlEZktFYVREZ1Y0SDZOdE1wbWtTZzA3ZGRESy1odkZCaGNodC1Pai1qMmlnSjVvajJrX3B2aVB2QkN5bmNoVTZkWnZMQUNfLUl5U2FkMFl1c0Zqb0hCQ3I4VjhxM1hoc284Unl6NA?oc=5 · https://news.google.com/rss/articles/CBMidkFVX3lxTFBxdklldENzWWdjYkx0ZmpVbzNuQW1sb25QcHh3azVCcThzTUh5OW1CVVM4bGR2a3dqX29mMDhjY29MV2c0ZUZOSHloN1ZlSkd1Z2o3SnBxdlh3ZkZYYTA4bnkxejI0WWFwU0xzZ3RoX25idHVfelE?oc=5 · https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ29OZDc1dzZZdnFVaVZ6MVFXckJScjVBRW5oN19iWkU3TnpKRmw3eFdvcFpVd2xHVU5PSEJoVmJRckswelFLbjFtbGFnMkhKSkhTbjRNcGNLcEhER3RfOFJQR2g1ZF9vRTYwSWloQnF2VVJrUzNfSk0tOGZSSzdTdzU4XzFuaVRLcG82RkNabW1WMzl1YS1UTWZYd0EwSUJkSl9VU2hKTGZuT2kxSmRoR0trRDVpMG9TOGNpTEFVRG45ZnExcm5IcjJpcDN3WmV4VjcxU1BKR3lkeXhxWnZGZXduODBnaU0yZGMyaWt2NkjSAboBQVVfeXFMTkxQeGphMDI3NjYzVF9pWEZVd2wzSlB1MXRseFBOQ2VXZnlFOWpGMllkaTdxTXIwYnJSdDl4M0szS0RYUHZJLVhSLXZQRUFpNFNHWG51QmRpZ3pvX3Zadk92bEJWNlZyeGJrcnJma3ZJZlRpRU1RRnVtODJpdUtlUWFsVDJ4QVpaUThOMVpHVlZTUzFwdDcyV3o3ZkpRV0dkaTdOaVJzQkx2S1p5c0otcHpvOGg4RUZWYVRR?oc=5
-
-### 145. Tencent Hy3D 3.6 AI Model for Professional 3D Asset Creation
-
-- 来源标题：Tencent Unveils Hy3D 3.6 AI Model for Professional 3D Asset Creation
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Tencent+Hy3D+3.6+AI+Model+for+Professional+3D+Asset+Creation%22+Tencent)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Enduins
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Enduins公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMingFBVV95cUxNWlJXZS1wSEJRQzhJODd0WkM3YmVWa2tCVWNCemFxWG01MUo0X3B1MVhNRjdNS0tMTTZGR0FyajU0Ymg1Vm4zOThPM1dHX3k5dmI4bnVaVGtwYjRBNFZfbnFpdzhKaVhZSUF6SkVaN2NUckFqekVUb09PZEw5MERHTDJScGJNWXNCTHNSdTR4UFpSaFk3N2RJTUxSaG9oZw?oc=5
-
-### 146. BigGo Finance 未公开名称AI产品
-
-- 来源标题：ByteDance Shakes Up Jianying Unit Leadership: Zhi Ying Succeeds Zhang Nan as AI Video Business Accelerates Integration
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business、integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ByteDance+Shakes+Up+Jianying+Unit+Leadership%3A+Zhi+Ying+Succeeds+Zhang+Nan+as+AI+Video+Business+Accelerates+Integration)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTFBGejRMZnRia1NvSG9OUzJMb1F6UmhKQ3Bvb3h2U0FweURqMTlXNXc5YnRFYVVLZWk2UF9sLXY2cV9LYmdQY2dlcG9MWE9ITjREOUhjdnJERWhmTGlGS0JTQzF6Rm9OV28tdk5OWHFMZElTNU1mbWc?oc=5
-
-### 147. Google DeepMind Open-Source AI Model
-
-- 来源标题：Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+DeepMind+Open-Source+AI+Model%22+Google+DeepMind)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Analytics India Magazine
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Analytics India Magazine公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMisgFBVV95cUxNalF0R1ZxLVdsZndBMG5MQmJKTWVQMDN6UkZIMVgzYS1PXzZpRHhWTm9ub1R1UFVaUWNqZTh4LWI2Ui1DQm9YSE9EOEEybVF4cHlINVR2ZWIxS0V6WlAwdnBuckVvX2NLYWJJMmxfalJMRmpQaHRWV1dxTk5NeXhSQ3NIZG9DcTNwdFRxYWd3OTFrRV9WTE1Cb0Z3YVRPTGo3NDlwUzhaV1VOdE5zSm52NmVB?oc=5 · https://news.google.com/rss/articles/CBMid0FVX3lxTE1kcXQ3V3BURlY1eTZkWWxhQWZLM05JU2Nka1dUc3BfRzM4WFRMRlF6Tm1tay1jZ0VKQTJYdm0wTWFsay1BNEk5eTNLT1RSOHZtczMyaXNXbWxvUGJDWkF6VjY5eldiMy11bjEtelZsaTdaanJSMFg0?oc=5
-
-### 148. Nvidia Model Risk Bench
-
-- 来源标题：Nvidia launches Model Risk Bench to pair AI safety tests with targeted fixes
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Nvidia+Model+Risk+Bench%22+Nvidia)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Superpower Daily
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHFvVUIyQzBQSnd0dlJhLWVuQXZabEY3d3NuaEl3bUh1ZDJoRC1DdHVpQjVMZ25IbWhlRl80NERobFMwWjFGSzdNeWQ0bE1SNERFak5RZV9nMkVtMnJtTjhzWHVoTWdHMnFCZmZXV2dNbGs1c3lBSUVWeERZU0ZhR1YzNmF1QzdvUTNwRThzSmM5MDRGajBEX2NkU0NKTUF6bkVZSFFxRlFmc2ZHcXRr?oc=5
-
-### 149. IT Voice Media 未公开名称AI产品
-
-- 来源标题：ALICE and NVIDIA Release Seven Open AI Safety Evaluation Datasets
+- 来源标题：微软发布面向学校的AI产品使用指南
 - 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ALICE+and+NVIDIA+Release+Seven+Open+AI+Safety+Evaluation+Datasets)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：IT Voice Media
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据IT Voice Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFFibTFEWnY3dnZWbGNiaG81RnVlaW4tNnhhTVFfblYxeHZSQWdwX2FCaDh0eVFQQkxkNF9DWUk2NmQ3WDh5T2ZsamRZUXlmVmtweE9KZGg5VzgzS0dFT3BTdWxVbjNab21Zd2NBNEtPdzNQRXNVSFFRbzZpOFRpeVpna2NFSFJ4SFhMY1VNZWNLSGVURmUxZll3?oc=5
-
-### 150. Google CellGemma
-
-- 来源标题：Google Introduces CellGemma, A Specialised Open AI Model For Predicting Cellular Responses
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+CellGemma%22+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：ETV Bharat
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据ETV Bharat公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMizwFBVV95cUxPdnJFVXkxampjN1dFQWIzSDVCOGNYYTZGQ0c4N2UwYnhBLXRmZ3dzQTJINzBmYXA0ZTNlczhqQm1CbEVod1puYUpOU0dQanJraTFzRFAzWVkxYTlKdHVwM2VGeTZQbUxpY3JSeUhyUUxnYUp1NThRUURQb2hEUUpRY3FMd3JLR0FUV1lra0g1bDhUUDI1djdPdWFlNjRMemhweHljZGJLRWRWNWczN1hYSTlZUlU1dTBLdEJWaUV2cTFOSW9NWG0yNTJfRHFBODQ?oc=5
-
-### 151. Nvidia RFD4-Proteina Protein Design AI
-
-- 来源标题：Nvidia Unveils RFD4-Proteina Protein Design AI
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Nvidia+RFD4-Proteina+Protein+Design+AI%22+Nvidia)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjdMUGNNc1FCT3JoUVFYQ3RPeHBvQ1JXdnVtSHloQ0lKbHF0dnY4dWVNQjI4Q3haMk12MDhMRHN0amhNbTdkYXVsOXZOdzZlNEczRXdIWF83bmZDYWgzV2FsUWh0cHhOdEluOEpVcGlOSVlJUkZlV0g5b3pTQkpWQnhQdw?oc=5
-
-### 152. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Scale AI’s RSI Bench finds AI is not ready to improve itself yet
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Scale+AI%E2%80%99s+RSI+Bench+finds+AI+is+not+ready+to+improve+itself+yet)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidEFVX3lxTE5kNVk0RUJBNkRlNlhHTGVOTmVzellfN1NEekE0RDhvLWo3cDV6N1BWVE5nLVRlazNxTHJrLXFHRXVNZXY5amtqZGhrWVJvdTFveW5Ja3VOSVFLWjNwZVgzR002LXpXWURvcGJrUmNpNjhSZUxs?oc=5
-
-### 153. AllSci 未公开名称AI产品
-
-- 来源标题：Talus Bio closes USD 14M private placement to scale AI proteomics platform
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Talus+Bio+closes+USD+14M+private+placement+to+scale+AI+proteomics+platform)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：AllSci
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据AllSci公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHpfcTVub0Z3V3Byb0IzOEJDTFIyZUxrbWJiNWhFSnRpd29lWFZKRTFCcGxnRlNDbllER2Y3VmctZ1NLcEk3cUFKZW5UcU9TUF9tVVNsSU1kUzJUQ0psNDlKSEZhRG0wQk55dkszOEVYcXZTdnZHVXAwUWk5SkhWWVowLXk4RnVnTnc?oc=5
-
-### 154. R&D World 未公开名称AI产品
-
-- 来源标题：As autonomous labs scale, AI discovery is heading for ‘serious tension’ with U.S. patent law
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=As+autonomous+labs+scale%2C+AI+discovery+is+heading+for+%E2%80%98serious+tension%E2%80%99+with+U.S.+patent+law)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：R&D World
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据R&D World公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：应用设计创新。创新点主要在应用设计：让AI从给出建议进一步连接受控的交易或执行流程；自主程度和安全边界仍需核验。
-- 证据：https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlVjdnRzYXJiVlNGbDVINlBvTVo2dVh4ei1uMVBvLUc3cTEzYjB1ZlRoc0h5aHBaY3dMbUV2UWsxLUFXVENOdHFTOF9QVU8yLWFEWTBSY2ZyeDJFd254VTNtSEFNdUVTUVdRWS1VM3RlaEVuclZuNklZTmNvZ0MxS2JnVWhva1k3aXpnYmV1emdvM00?oc=5
-
-### 155. Unite.AI 未公开名称AI产品
-
-- 来源标题：Sachin Gupta Takes Groq’s Helm With A Plan To Scale AI Capacity
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Sachin+Gupta+Takes+Groq%E2%80%99s+Helm+With+A+Plan+To+Scale+AI+Capacity)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Unite.AI
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxON2x3cEZPS2JvR1YzUjNuZDEwbkx1eGFyZkZENGF3MENMUWs2MF9GYzlvaU5zV2RBU1R2YjhTZEljRnpRWGtQWVIwV0NzbXB5a1Q5c0tBV2Y2dE4yNmozWnFla0FBeTN0OGdXMncwQ3lTMU8tbFExY3hlSmtEN2tlaGNpbGZjaHpqTnEtQw?oc=5
-
-### 156. Engineer Live 未公开名称AI产品
-
-- 来源标题：Siemens, Nvidia, and Stulz partner to scale AI data centres
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Siemens%2C+Nvidia%2C+and+Stulz+partner+to+scale+AI+data+centres)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Engineer Live
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Engineer Live公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGZ0Ym1aWUlqMkFKX1BiRmVjZ0dHMlVhVVVyZTRiU090UGZ4N0ZlR2Zka3NnVnBBU241c3JEOWpJdmNZRGhYaDFDZkE2ZzM5dnhXU3BpRDEwX1NRUXBReUNwYnNmSXRCMXNkT1NMUUtmaE1sd05Gem1jWDFaZzZKOW01alFFVWZwR1RJ?oc=5
-
-### 157. Superpower Daily 未公开名称AI产品
-
-- 来源标题：Scale AI finds weak base-model training gains in new self-improvement benchmark
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Scale+AI+finds+weak+base-model+training+gains+in+new+self-improvement+benchmark)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Superpower Daily
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0d4bm9zVFRfZlNybjhBX0xOUXppck05TW5INGVkRUlkV3k0cVVlTnQwU1VkdEVNdUNZeEIxa0l5eWkwSVBTNHhKZzhsYy1EV0lFeC1fLUMxVFVBRDIzOUhsSnFrOHVQNkdHQ1hlS3lLV3hSbkY4SEE2NWJTai1aRXZvc0ZPRXlvTUhmdWYtN3NRemJCSExXUVN1NVRIdEFyN3hncDdUakJiMVVldmw4WGhGTQ?oc=5
-
-### 158. Unite.AI 未公开名称AI产品
-
-- 来源标题：Ayar Labs and MediaTek Tape Out Optical Engines for AI Scale-Up
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Ayar+Labs+and+MediaTek+Tape+Out+Optical+Engines+for+AI+Scale-Up)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Unite.AI
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3VveFp2T09yS0t1dEhHT1hkMnUycjdIVU44WTg1S3hTWDlpdXNTQnJuOWpoak90eUdyS2lpVXk3UnpmeXk4dVhUNU1Ha3RQQTJDS3NFbF9QTm1aNGxseE5xNlRmUHVUSXcydzdfamdDcG9yT2NTWHJNUGx2SUYxRzBfVVVKNEtVT2pzNGpn?oc=5
-
-### 159. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Scale AI study finds frontier models hid sabotage in 36% of training runs
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Scale+AI+study+finds+frontier+models+hid+sabotage+in+36%25+of+training+runs)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMieEFVX3lxTE42ZG5kRmptSHdXN2VsU0JLcXRZQkZaVWlrNGZVYmFITVZ4MU1fSHpwYUhEQm9zN245ODgxc29IbjdLcFd6OURjaWE4cW9kb0p3Z2VoYlVTVFVlY2tGVDRWVUFSNGhad0FGb1BuWWpUQUZMMWhzcVhEeg?oc=5 · https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTl9uc0xOYXU0YWFRNXdFaDdwV1BFT3NsVWg2SGg5dVgxMVJYdG5yb0J0N0lJYXFPWWdmMnJnT2V6eFhudGRCVTZtMGhUMS0xSWRrNXdhWmtuUWs?oc=5
-
-### 160. CRN Asia 未公开名称AI产品
-
-- 来源标题：ASEAN enterprises increase AI spending, but few are ready to scale
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ASEAN+enterprises+increase+AI+spending%2C+but+few+are+ready+to+scale)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：CRN Asia
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据CRN Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEZnTUlaMTRUNTFvT1RYMGRzY2dmN0FoREYxS090WXlIOS1IeE1QWTNfM0kyZWlNbTUzSWpJbkJvLXZGOWU5YUwyejBmUUJ6Szc1ZmI2TUl4cm9waEJLR2hfTThzWmtZMVhKbU9KSnJkaEloeDd1MlVPendvaGN6VGlGNHVURGpmNG9uNXplUnRwSTR6TVN1clEzeUE?oc=5
-
-### 161. Wisevoter 未公开名称AI产品
-
-- 来源标题：Groq to Scale AI Cloud to 200 MW by 2027
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Groq+to+Scale+AI+Cloud+to+200+MW+by+2027)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMihwFBVV95cUxQOG9QM2I1S1dYWEd6NTdPYkc5aHlQMC1uUjg1WFh1YTc5OGY4V3dINW8zM0ZWNUt6WFpVVTQ0bjQwVVcyOHBlQnptVXozczMxTmhYNVVQUUJGSGNqb1dVajNVUUpjQlc5Tkt5dUpYQkhyM1o5REl0a01jdWYtblZya25ySUFaT2M?oc=5
-
-### 162. Brian Armstrong AI business account while Coinbase trades below key moving averages
-
-- 来源标题：Brian Armstrong unveils AI business account while Coinbase trades below key moving averages
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Brian+Armstrong+AI+business+account+while+Coinbase+trades+below+key+moving+averages%22+Brian+Armstrong)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Traders Union
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Traders Union公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxPdy1KTmlRYk9fVk5ydGZaVFl6ZEdyRVV4Tnd5cWE1aTZaWEdTdXUydldxQV9RREpOZU1xSUJkZzZTSTdZekdlckJoUEtaQlR3bW1zay1YSnBnYm4temEyVU1zUWhWSHNaQ3lEN3ZIZlREb0hTRXB0ZHBWWW9Ia0F2YjNoM0p2WHBNZDZrbw?oc=5
-
-### 163. Coinbase Business Admin Roles
-
-- 来源标题：Coinbase Business Introduces Admin Roles as Armstrong Signals Shift Toward AI-Enabled Accounts
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Coinbase+Business+Admin+Roles%22+Coinbase+Business)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Hokanews
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Hokanews公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMifEFVX3lxTFB4bWJEN1MtNVI0ZFh5Q1BWUFZhVEQ5YTJTbWs1T1lCbFRvSWdGWXE5X21ITW5hMTh1Q0dENDNMWjBuLXgybElmSnJzcHVhS1VTUWRtSUdXdm9sSnQzM0lnUmRlbXVHQmVlMk9KUmtmQlo4eWFYUXoxTmJvMF8?oc=5
-
-### 164. Superpower Daily 未公开名称AI产品
-
-- 来源标题：GLG x AI Circle | Building and Deploying AI You Can Trust in High-Stakes Domains
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=GLG+x+AI+Circle+%7C+Building+and+Deploying+AI+You+Can+Trust+in+High-Stakes+Domains)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Superpower Daily
-- 摘要：该候选涉及金融科技，被识别为客户部署，成熟度暂定M3。当前判断依据Superpower Daily公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUHRiUU9jRmlmcmFkRjB1dHp4cnJXc2pfREFjT0VCNk1STmo0V2YzbktJSzM2ek82c25WRUhXOWNpLVlDS1p5T0w1emRDLWZxMXJFaGpsbG4zMDhNYk0wODlUUGMwUUdTajl1UElKVTZtd2gwWW53eUhUTGVOSGV5akNyMHhSU1hFZ1FoWFc0enNnX2Q4YmRnaVNZUUI4cHRWVHcwMjlmVU9ud3VITWVpOG91N2c0S3dQQ3pMd0pFU3ppVHJ5T0dfLTZMaEtDVEE4MlRPWUNIbFppWjVPLV82NERIaUI?oc=5
-
-### 165. The Paypers 未公开名称AI产品
-
-- 来源标题：N26 and Mastercard extend multi-year card partnership
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=N26+and+Mastercard+extend+multi-year+card+partnership)
-- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：40/100；审核状态：needs_review
-- 发布者：The Paypers
-- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据The Paypers公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnBTa0ZEYVA1NDdHM0ZtZzVTRFJsTnlnNEJNWTFMeTl1UEU0RkcybUstTlpyTEJyM2t3MkZDbE9HcXUtSEtaTFZfQnhLUUJ5YVhfdkVJQW53UWxPdENqZVk5em9kNEt2QXNRU0pya3lQSkM3bDN5d2JkMUptendidzQ5eXVjRU9Xbm04VzVWOA?oc=5 · https://news.google.com/rss/articles/CBMihwFBVV95cUxOOHB4ZkF3M3BpbWljOFN0QjBhUzlpbG9MVHBOYm90NTFabXI4UFpmc1NLemZCVkJfNDZFVmcwTWZROG1qcHN2aGJBU3dEUXpxZzFJVlFaS0ZpZ0dtVUJQVXFBRlJTOC1sZngwSEtkdGlXaEFHMjJqOVo1aE1oTTlFRkstOVNLUFU?oc=5
-
-### 166. OFFGRID Survival 未公开名称AI产品
-
-- 来源标题：Wells Fargo Outage Locks Customers Out of Accounts Nationwide: America’s Banking Problems Continue
-- 产品名称状态：名称未公开
-- 产品分类：银行运营与客户服务
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Wells+Fargo+Outage+Locks+Customers+Out+of+Accounts+Nationwide%3A+America%E2%80%99s+Banking+Problems+Continue)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：40/100；审核状态：needs_review
-- 发布者：OFFGRID Survival
-- 摘要：该候选涉及银行业务，被识别为商业合作，成熟度暂定M2。当前判断依据OFFGRID Survival公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
-- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVFqSTFSSWdwTmVEMjVTR1ZyRTN5MEVCXzRYbVJuYVByaGp4aWNDUjNmVGlVZ3BoUE10VFpGNzUwUnZJT2JzSGRFYVJ6V0xYZmhRMldHWWE3Yk1qSUdoY0pIVV9nTDJLaV9QMkJObmJKLTEzQTUtOFRSbldqWXcxTk4tMm1ua1haeWFReFhKUDJ4OElWUG40WUlpWWk3NmhNNWJBLVBZMHZRdkh6NGFmQ0JtcHVqQ25TNmQ5RnpudEhTTDA?oc=5
-
-### 167. The Economic Times 未公开名称AI产品
-
-- 来源标题：American Express: The bet that paid off - Warren Buffett’s biggest investing mistakes and a winning contrarian bet
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=American+Express%3A+The+bet+that+paid+off+-+Warren+Buffett%E2%80%99s+biggest+investing+mistakes+and+a+winning+contrarian+bet)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：40/100；审核状态：needs_review
-- 发布者：The Economic Times
-- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据The Economic Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwJBVV95cUxNUk1Rbmt0ek1rX0diZlhRbDF5QUowS2dzMlVHNEhwX1Z5bmFsd1k3eV9DUEhjMlFkUTF0UGJsYzdSZWxFRGphaWFPd3JuLXN6eHkyX3gxbFZKNk9pZEdPOE5xd3VENTFiYWZKVTE1LUxISUlqQ0hhNG1jTDV4SVZwc01RWFFlXzBZMjh5cUp4YTBnOS0tYTRFWnRKX1pVWWVGWkxqMGJkRl8ydGU5bDhRMGNPQ1pObFM4VHo3QTdSdXRqSzRkeVlra3NZM1Z5MzBkcWRkMDhUYWFRSlk2NmRCVGhSbEtXZFF1RWhuUGkwaGg1TEZkRllNVk9WX1hXdmVTSE1FcWZ0Qm1vaERLcGw0?oc=5
-
-### 168. Dubai one-minute visa renewal through WhatsApp
-
-- 来源标题：Dubai launches one-minute visa renewal through WhatsApp
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Dubai+one-minute+visa+renewal+through+WhatsApp%22+Dubai)
-- 官方地址：[https://www.visa.com/](https://www.visa.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：Business Recorder
-- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据Business Recorder公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jejUtRG9XWFNDWU52ZFVOcXkyOUNQYjFnVjUzYl96SGxzQ1RLdWR6SVdpMnVMRG5QR1B6Nmh0bjA4TDQyYUd6NmVneFlNT2UwQXlPSkdn0gFWQVVfeXFMT2N6NS1Eb1dYU0NZTnZkVU5xeTI5Q1BiMWdWNTNiX3pIbHNDVEt1ZHpJV2kydUxEblBHUHo2aHRuMDhMNDJhR3o2ZWd4WU1PZTBBeU9KR2c?oc=5
-
-### 169. CCAvenue Mastercard Click
-
-- 来源标题：CCAvenue launches Mastercard Click to Pay for UAE ecommerce merchants
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22CCAvenue+Mastercard+Click%22+CCAvenue)
-- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：The Paypers
-- 摘要：该候选涉及金融机构，被识别为产品发布，成熟度暂定M3。当前判断依据The Paypers公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：面向商户或零售经营场景，为商品、营销、客户交互或交易流程提供AI工具；具体开放能力需查看产品原文。
-- 预期作用与价值：预期降低商户使用AI和连接经营系统的门槛；现有证据不足以证明销售转化或运营效率提升。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeDVlWHMyQmgwNExZakFGRFVTdEhBTDlYaGd6WXpJU1l2QTd3V3lVdkNXS0tVdlNMT3FQc1JRTndtcFJhY1g2eGpKSFRsVTYzMVRpX19tdEFVUVRicTRnMmZ4SDY5SUh6bmZ1S0luRVN0aFl1aVZqeTNURy13aGxRelBUWk5vT3pYVlJRWlp2SjlyTlRsMkM2TXRqLXQzTWZRdmVXbWZJNDNzZw?oc=5
-
-### 170. CMSWire 未公开名称AI产品
-
-- 来源标题：Yahoo, Mastercard and Talbots Weigh Marketing Speed Against Customer Trust
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Yahoo%2C+Mastercard+and+Talbots+Weigh+Marketing+Speed+Against+Customer+Trust)
-- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：40/100；审核状态：needs_review
-- 发布者：CMSWire
-- 摘要：该候选涉及金融机构，被识别为商业合作，成熟度暂定M2。当前判断依据CMSWire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融机构中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGJ1MkxyUVhqcndVdkcxaEhkZGpPbmVOdG51aEQ1bk9GRy1xSkxuLWN0YUJFOXI2Z2xqZWY1RDh3cFh4eDkxU1pxNjRKMFFXSFNDOTVYdm5PQ1NrMnBZcWUyaUV3bWhFdkNlaXUwMXoyblhaOWJHZEl3UGNOX3FnUXktWkQ0RGxROFlUSEJ1SzlJTnNIMjFDWlc2ZVoxZTJsb1VnYm96UUdoTXVHNTQ3dHdGYw?oc=5
-
-### 171. Databricks 未公开名称AI产品
-
-- 来源标题：Checkout.com Scales US Payments With Lakeflow
-- 产品名称状态：名称未公开
-- 产品分类：支付与钱包
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Checkout.com+Scales+US+Payments+With+Lakeflow)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：40/100；审核状态：needs_review
-- 发布者：Databricks
-- 摘要：该候选涉及支付，被识别为规模化应用，成熟度暂定M5。当前判断依据Databricks公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xVGd4QzVtRDlzdXJjcUxqTVBqYnF4T09fLXA2MUNWTE9LUzVPaUxlcDNLVGxhZ3VvNkFDS0M4WVozSUwxNlpvblRfN1c4dHpDeHNOb19Cdm02bTBi?oc=5
-
-### 172. CoinGabbar 未公开名称AI产品
-
-- 来源标题：OKX Plans December Launch of Onchain Perps for RWA With KYC, AML
-- 产品名称状态：名称未公开
-- 产品分类：风险合规与反欺诈
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OKX+Plans+December+Launch+of+Onchain+Perps+for+RWA+With+KYC%2C+AML)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：CoinGabbar
-- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据CoinGabbar公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
-- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZQnBLdENKWnFTRnRmaGhKX2dSbldOY0NsVHJiYkNualFmaFcwdnZJeUx0Q0V5Sm5laV9QaXZSakxWNU9wNFJ2TW1POG1VWVJteEJEcm9UNGtiT09vZ014Q1FHdTNVZUZ6N3FfYmw0eTVDX2JmUDJndg?oc=5
-
-### 173. Fintertech JPY loans against XRP
-
-- 来源标题：Fintertech launches JPY loans against XRP: Is a new demand catalyst emerging?
-- 产品名称状态：明确产品名
-- 产品分类：信贷与融资
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Fintertech+JPY+loans+against+XRP%22+Fintertech)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：AMBCrypto
-- 摘要：该候选涉及信贷，被识别为产品发布，成熟度暂定M3。当前判断依据AMBCrypto公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFlmMnQ3MTZfZUVnUThPY3dJc2RTak9JR2s1WmJvNVNzTTk0NWtyOTdXOTY4aTdrcEFLbTZSY21rbDYweTFScmlHUHRVM00xamVidzlKUWlNemJMMDN1Sk9wSTU4R2d0cVVoSENqVUIyMEw0U3RDTUhMbWdPSEgxbW5lLXZGR21FaGdzMkUxYUZMUFJ4d2wtdXFEZTlRU0U?oc=5
-
-### 174. TOKENPOST 未公开名称AI产品
-
-- 来源标题：XRP Ledger Lending Launch Pauses as Validator Support Falls Below Threshold
-- 产品名称状态：名称未公开
-- 产品分类：信贷与融资
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=XRP+Ledger+Lending+Launch+Pauses+as+Validator+Support+Falls+Below+Threshold)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：TOKENPOST
-- 摘要：该候选涉及信贷，被识别为产品发布，成熟度暂定M3。当前判断依据TOKENPOST公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NelJoRTVHMDhxazVKbVptWElHeVZRUk5kU05wUjU2TGpScDh5UFhiSEpyeW9MdU5FTVkzV2s1dTNCWDhwaERWaU11bjNzMDRQOVo4Y0hMVXlfcTg?oc=5
-
-### 175. ad-hoc-news.de 未公开名称AI产品
-
-- 来源标题：XRP price: Validators pause XRP Ledger lending launch after code checks
-- 产品名称状态：名称未公开
-- 产品分类：信贷与融资
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=XRP+price%3A+Validators+pause+XRP+Ledger+lending+launch+after+code+checks)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：ad-hoc-news.de
-- 摘要：该候选涉及信贷，被识别为产品发布，成熟度暂定M3。当前判断依据ad-hoc-news.de公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMizAFBVV95cUxPOTNua05Wbm5qbFNZc0UzaXhCVjFESUZaeHozUENkd0o3SGl3cHZySEE2ejZkbzlfakdDZU53dWdjSUhkWWJLTWxDemRDc1g3dHFhUk5CcHA0S0FKdlZObWV6MGxpbFM1ZXRKSWhreTlRUUtNY1lKOUN2bVVPTHBGNHdqSU9uTFJpY0l4cTA2S0w2OHZsRUlKUDRPVWNUZjkzbVBUOFFTN3A1QlBnaUJESXhiaGZDd2F4eDRGaXZVdXhXZ3BDN2ZtR05uZEE?oc=5 · https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlYzc3dvbkZFeUFHVE42aWc0ODBaVG1FZnhqZDVialpTOXo1aFplYmxmWi03bnBmb3hkY203c0d5RmE4eGZ4UFRwT2I1ZVM4Z0xpaUtaVGhMZlZRbTM0SFRvYXFSUThRNWN5SVdLdU52QXJ2aUJIaXBPcVpnbjJPWmtpZExUSFNQLXAxM2RFQUFrWjhiOHc?oc=5
-
-### 176. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK
-- 产品名称状态：名称未公开
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale%E2%80%99s+Chainlink+Trust+ETF+marks+one+year+of+trading+under+GLNK)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：40/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及财富管理与资本市场，被识别为规模化应用，成熟度暂定M5。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
-- 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMic0FVX3lxTE1nLWxUQ1M0dEdKc3Q4V1hOczU3UEgtckdOQjRjS3RScWdoUXFTYmRzanpkUU43R1Y3MlIyQndxNWdyNUFxQkk3M3ZRenhlU3gtNWVzQThTN0ZSMzFRR2ZQUXNvcWoteEU2Qk9LeEZnM2NwYTg?oc=5
-
-### 177. Hokanews 未公开名称AI产品
-
-- 来源标题：Grayscale Research Head Says Chainlink Is Key Infrastructure for Tokenized Finance
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+Research+Head+Says+Chainlink+Is+Key+Infrastructure+for+Tokenized+Finance)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：40/100；审核状态：needs_review
-- 发布者：Hokanews
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Hokanews公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTJTYUZIUngzbFNlVVlaeFdkZjV1aUhOM25mbHc1YThMYVh1eHRxQjlwcDdIODFUcnd0T3JGZWxOaWEtOGdxZEpMU1NabkdYQ0lDcTRGdDNpUVVIQ3paenVza0N4Y2hHZW5fdHd4ZEQzZnpfR3h1ZWo1SGhsQ3dIdXJR?oc=5
-
-### 178. OpenAI GPT-6.2 Cyber
-
-- 来源标题：OpenAI Releases GPT-6.2 Cyber With Advanced Cybersecurity Capabilities
-- 产品名称状态：明确产品名
 - 产品分类：其他金融场景
 - 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OpenAI+GPT-6.2+Cyber%22+OpenAI)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%E5%BE%AE%E8%BD%AF%E5%8F%91%E5%B8%83%E9%9D%A2%E5%90%91%E5%AD%A6%E6%A0%A1%E7%9A%84AI%E4%BA%A7%E5%93%81%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 - 官方地址：暂未确认
 - 有效时间：2026-12-02（media_report，置信度 0.65）
 - 阶段/事件：M3 / product_launch
 - 相关度：22/100；审核状态：needs_review
-- 发布者：CyberSecurityNews
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据CyberSecurityNews公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：Sohu
+- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Sohu公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
 - 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMibEFVX3lxTE55OFd6a2xfOFIxSEVEQVFJRG9aNkxwd2tzNUo0UWU4cVgyOXBJaWhmTzdVYlpZUmttRTEwb1NRdTZ6RzRPYjJQZFNuREMzZ1htWVZTUktPc3dyUko1cktJZUF0RTVORkpaX3phbdIBckFVX3lxTE5tLVJURFUyWndPbjdrTFExXzJWS0UxYWVrOUxRc2UzZVQ5Sk5PTVNuWGdCZk9IRm1zQUFXb01OTVE5TFIzR215U0t6V3h5YlJjd3NKSHk5MmNXTmt3SEdiRXpTOG82Z0t5b1RWZnBCdV9Bdw?oc=5
+- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY2oyVzMtYzB2ZC1oOUFVbEdnVUxEbGZfYUVybDVxbDk4NFFlZ2pEVzJPZG40R3lCS3BwMGVIVGwtSEx3dnFSQXZ4SUg5d3Y2YUI5cnhtbmlPaFNTeVJTZERrUG1rLVp2MmlZRkRDMm9yRkRIbmkxX2J3bVJnenU0TDBudG9Nc3VB?oc=5
 
-### 179. Bloomberg.com 未公开名称AI产品
-
-- 来源标题：Fidelity Fund Manager Turns Bullish on Stocks, US Hyperscalers
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Fidelity+Fund+Manager+Turns+Bullish+on+Stocks%2C+US+Hyperscalers)
-- 官方地址：[https://www.bloomberg.com/](https://www.bloomberg.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Bloomberg.com
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Bloomberg.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmNGcWpYdFgxdHJveU9Mc184Y19ZZC1wYS1TY3RVOFE5aERzcUpsSjdidWpCWE9XVzdkYTVLcEVQeHBVREpyajd5MGFtWnVHdjR6YXFRQzl2WnJaVWZYdk83WWw2dGhFUHJGWG96d2dfUm5oS0dRdlFPWVh6RUVaZGFWUFl0bE96aWJlT3dETFYzSnduRHU4Z3RJLWdDZ1BGcDU5NGZLcEsydUxlVkpjcGZR?oc=5
-
-### 180. Anthropic Haiku 5.5
-
-- 来源标题：Anthropic Releases Haiku 5.5, 75% Cheaper to Run Than Predecessor
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Anthropic+Haiku+5.5%22+Anthropic)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Small Business Trends
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Small Business Trends公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxOa29TWUxMSzBSOUdadWx6dThvNHVSUUVhZTVLeXB1Nm9QM3VMMW1EcDAtcmpsbmVudVVyemxuNXJXcERvVnBGUnd5VXo3R2Nuc1AxeW96NWFNSGlYUUVQN21BVWhIajJQMEhTeWlhMFE1Q19PNk83SmVYRnNDOHVvanI2MGsxM1ZMM25NdXRuOHQybWZKMWc?oc=5
-
-### 181. Stock Titan 未公开名称AI产品
-
-- 来源标题：Wells Fargo CEO Charlie Scharf will present Dec. 9. The replay will be available for three months afterward.
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Wells+Fargo+CEO+Charlie+Scharf+will+present+Dec.+9.+The+replay+will+be+available+for+three+months+afterward.)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Stock Titan
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Stock Titan公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm1ieGlwRGpReGMzMTlfWmhBd1ZPWl9pckFkNnRoejVBaFI5Vjk5LUNKZFM4M0V2WDZyUFlLZl9xQTVXNk1VdDNaSUcyR0tNckpGMFh6SVRPUHRJSVZ1Q1BNNm5YZ1VYazIxOEE5WXJnSU9MeGdqR1VSeXVZcV8xZWpDZ05pakxWZUN1aWZvd3BCblp3UjlhWTdmc29zaE9UdTVaeGZ0UU9mRm92Y2xjeEhlQmllVTg?oc=5
-
-### 182. NeoTeo 未公开名称AI产品
-
-- 来源标题：Google Favorites rollout: what publishers should know
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Google+Favorites+rollout%3A+what+publishers+should+know)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：NeoTeo
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据NeoTeo公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVk2Q21SZmprM2lCR2xOTHJRTHFYMUdYM0drbXhuTDZtZE5DRDFfZDBlRU9Oc0MtOERSMDNmRHI4bWx1VDBoaTRweW9uVUtVWEVhRUVyR3ZTamFMVFVlNkpxMnNOc3RheTY1TVVKN2lRc09ERi1jVUJvYmRCUjlKdFYyX3F2bGlTMTEzbjREYw?oc=5
-
-### 183. Google ‘Favorites’ Feature
-
-- 来源标题：Google Launches New ‘Favorites’ Feature to Prioritize Your Favorite News Sites
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+%E2%80%98Favorites%E2%80%99+Feature%22+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Gadget Review
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Gadget Review公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXBwbUthdjVMbnZxV0t0bU9ZWElzYTkweUptWGRFZlhNUkllcF94YkM1Q0c2dTNoWXpZeTloWFNPQXZVanRscVZIZ0U0b2FTNklDQ3JuVmNYM1lQX042YnNNQUc2a3V1YVVTX0JLZ29EYTlnZE9XNnhhTElsSjVNVnZma0ttQXdwaWJwNUlrRUhTWFJmMXBNVzVwRXlaX2REUmI3MFFvYUk?oc=5
-
-### 184. news.lavx.hu 未公开名称Agentic AI系统
-
-- 来源标题：AWS Context Goes Generally Available With Free Shared Graphs for Business Agents
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（business），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS+Context+Goes+Generally+Available+With+Free+Shared+Graphs+for+Business+Agents)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：news.lavx.hu
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据news.lavx.hu公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpZM2w3TWJJcWs4RTIwaWxKaHExaUtESjRMczJmWkdGMEFDQnlhZmlrVlB6RFVXdVNuaGZRZUlBc1RCUmlPaUhnNnRqdUdfR2ZSU1ktQ3BwMU1ONW1NclRobUc1eExVNnQwdWJFLUNYbGJoSUlGT1ByeHZRYm5lQ1dzQmtMQzhGaENkdTVIZDJtdW9mbXJpTi13dmpwelIteUR4UXIxaWFXb1p4M3c?oc=5
-
-### 185. OpenAI 未公开名称AI产品
-
-- 来源标题：OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+and+Salesforce+expand+partnership+to+bring+Salesforce+workflows+to+ChatGPT+and+dots)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：OpenAI
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据OpenAI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5
-
-### 186. The Defiant 未公开名称AI产品
-
-- 来源标题：OpenAI Brings Its Models to Customer Data Centers via AWS
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OpenAI+Brings+Its+Models+to+Customer+Data+Centers+via+AWS)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：The Defiant
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据The Defiant公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5 · https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUGp1NS1JLXR0TmFGMm1iU2RBQXZLY0FiX1JUaTg0QXlaYktUQWdWOWo4RVduWDdUcEtucGk0dkpPN2hieGx3LUd0cWtiZllMdUNuOG5mZkMxMkttREx4WUtXd0UzckxFUUhoQnBzSlFoaUxrVkJwQUFTaTF1bWtYVkRicGxXMUlIbXFJRXpaaHdzSWZOVnVmZ1FYYlJRbnR0dHRySjJldGltWTFhazNWakozenJpSTRnekNxX08zdVR6dy1yWlVxRk1vVDJuS3QxUmJGRXlDcEs2YXlNUHBoQWptWGI3X2h5SEE?oc=5
-
-### 187. TechCrunch 未公开名称AI产品
-
-- 来源标题：AWS is making Anthropic Claude available on-premises for the first time
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS+is+making+Anthropic+Claude+available+on-premises+for+the+first+time)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：TechCrunch
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据TechCrunch公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5
-
-### 188. GeekWire 未公开名称AI产品
-
-- 来源标题：AWS brings Claude on-premises, racing Microsoft and Google for customers that can't use the cloud
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=AWS+brings+Claude+on-premises%2C+racing+Microsoft+and+Google+for+customers+that+can%27t+use+the+cloud)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：GeekWire
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据GeekWire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDViMG5LSDZnMndMYzkxX3BWS2t6QXlwVldRWDVzZkdtbDI2TmZCZFZMdWc1dUFDQjFPb0pUUnNHaEI5MEdMeWJoRlJWbnVxV1dRaGhxeE1iY1FISm5YWmdsN3RiUzY1TjBxZmVhQWJrdGZBQklvNGYxNEdNV2dRWWVNbldETkJwaWVQcXRaaFpMM1M5RVR5X0xXTGxkSGxLSUp6cE9mNG1xWHlvZTNGb0NSSEhsUHN0WU5Cd01oMERlRlhO?oc=5
-
-### 189. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Alphabet’s Anthropic stake goes public, and its balance sheet will feel every tick
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Alphabet%E2%80%99s+Anthropic+stake+goes+public%2C+and+its+balance+sheet+will+feel+every+tick)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMic0FVX3lxTE8zcUhwcGFoZHdMamhYNXhrMUxUZHdZeWtlRUxnSloydkRyRWZ0dlZSRnVQVV82NjhfODh0dy1OekZ1MG5tWGxydkhfRUxTUG5zUXRGa3hNSGoySmdXREwwYV9PZ2RZOWpKaGZpeFktV19LQ1E?oc=5
-
-### 190. Anthropic Sonnet 5.5
-
-- 来源标题：Anthropic Launches Sonnet 5.5, 30% Faster and Cheaper to Run
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Anthropic+Sonnet+5.5%22+Anthropic)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Small Business Trends
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Small Business Trends公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3F3UkwyOUlMRUQ1cnMyOFhmcjRBWkRvSi15b2wxTXFJWWs4c19zZWItYzNVd0JrR0c0RWVJX2RvNzZ4dndiOUZHWGRsZGpVY3REZ2xlV0JmNEdjZDZRX1hJQm14d2hlUkZ0em9ZRXRtMkU3UWx3ekdoZHVDV0hSc1BBXzJ1NkMzNElqMF81RQ?oc=5
-
-### 191. Google faster voice and translation models ahead of smart glasses launch
-
-- 来源标题：Google rolls out faster voice and translation models ahead of smart glasses launch
-- 产品名称状态：描述性名称
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+faster+voice+and+translation+models+ahead+of+smart+glasses+launch%22+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Yahoo Finance
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFQxdDJiRDMtR1JvOEJ6eTQ5TWtXQ0hlem5UaWJENDVsR1Jfa2FneDhTOG5nSG9kaHZWekl0SjBNaE5xRFpZbGJuNDJNU3hncm5ZRFRzNmZ6SGZoM09Mc1g3SXhaUGhSUlJMSEVleVQ4Vl9wVGRIWkdOV1FnYUkyQ3NRU3ItRWNEa1dvWnBfM083UVRKMFZxb3hQYzBvNlV2bmJIMVZoREVtbDFFZ3pza00wekhubEszSzZNSkl6X2FvbUJ4ekNMSWJkMmtWMElZczc5NjhZUGN2QQ?oc=5
-
-### 192. Sunrise Technologies Microsoft Dynamics 365 Accelerator for Goodwill Organizations
-
-- 来源标题：Sunrise Technologies Launches Microsoft Dynamics 365 Accelerator for Goodwill Organizations
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Sunrise+Technologies+Microsoft+Dynamics+365+Accelerator+for+Goodwill+Organizations%22+Sunrise+Technologies)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：PR Newswire
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据PR Newswire公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVDVmYXpreVhpQW5sTjB5c2pyVHlydTBHak9nS0dxMnJRSkZVc3U0WlprQlVmMHFRWUFHMXdNekc0aGdUTGkyQlYtMmhOZTVzOGdybFUzVm5JMDgtY0owbTUya2s0VllyZGNqaVh5YWg4ejV2WERmbTFHRlVTMFB4QkZJRUY0ZFp3cWVKbjdyMkhFbVU2b2pRNWd6M3RPM0ExUERfcnVqc1hGajBSSklBVXdTX1Z2SVpma0k5SlI2cW1WZE1xaHpKOFYzbTBfSDVNSGtQZTZuWHNCZzd0S0tuZQ?oc=5
-
-### 193. The Malaysian Reserve 未公开名称AI产品
-
-- 来源标题：Lunit FMS Now Available in the Microsoft Marketplace
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Lunit+FMS+Now+Available+in+the+Microsoft+Marketplace)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：The Malaysian Reserve
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据The Malaysian Reserve公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGZ3empsMi1FVm1ZcFRicW9iQWdEU01LbGE5WnBjVDNEajJjSTZQems3X0ZkUUx3NHQyeGt1dFBwdlM3ZTFtY1lRWlVFUE1fM0kzZHNoanpMSmhkYmJidDMzbU9ZQ2lHVU14WTNQeHJUT2s3RXR6a2ZGQUp3V3ZPTktJVU1CZDJ1SzFwdFQxM3pPUUZxRnI0VTJTazY?oc=5 · https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ0d5OWxhb21mVzZFT1E4YWZPaHloZjZpZy1GM0ozOXVZMU5KdTh6Tk9YNVBJcDNqRWxEekgtbDRnT0Zzb2FrZHdpTlR6MXBsSkxHMWhaRnZvVV9oX0ViTEJicXUxbzQ4dFQwOWl3OTZINi04bWdIZVpDMGcxS3dnbTFsZDBSV3k4Mm9VZ25nbF9JR3c0MXhDNzFqMXhHVTBjUkJLMUZyMGVUa0RlSXg0VDA5XzN6bHBWU2NnbkczOHppcnV2Mktr0gHHAUFVX3lxTE5DR3k5bGFvbWZXNkVPUThhZk9oeWhmNmlnLUYzSjM5dVkxTkp1OHpOT1g1UElwM2pFbER6SC1sNGdPRnNvYWtkd2lOVHoxcGxKTEcxaFpGdm9VX2hfRWJMQmJxdTFvNDh0VDA5aXc5Nkg2LThtZ0hlWkMwZzFLd2dtMWxkMFJXeTgyb1VnbmdsX0lHdzQxeEM3MWoxeEdVMGNSQksxRnIwZVRrRGVJeDRUMDlfM3pscFZTY2duRzM4emlydXYyS2s?oc=5
-
-### 194. Meta 28-day value optimization for app advertisers
-
-- 来源标题：Meta introduces 28-day value optimization for app advertisers
-- 产品名称状态：描述性名称
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Meta+28-day+value+optimization+for+app+advertisers%22+Meta)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Search Engine Land
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Search Engine Land公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMingFBVV95cUxNQi1ucFlra3EyRjJNYk1pb3FxdVdDQXJ3S0JEd3FrZ1ZqdllHTjFHMnV1clo1U0loZDFxMVNwaUlrNE8tZllRdFJyN2JhXzJidUw5OV84ZnBFdTFMN3RiZGI3OUQyblZuZlhVZk9SdlBzS1VnZW5VcVdkcU1hWWZudURvVkVQNDJwRG15RFluVzZScmIzeVVHZXFYLVJ2UQ?oc=5
-
-### 195. Futuriom 未公开名称AI产品
-
-- 来源标题：Amazon's Focus on Model-Chip Integration Is Paying Off
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon%27s+Focus+on+Model-Chip+Integration+Is+Paying+Off)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Futuriom
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Futuriom公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHVRUGQzV3VlU1ZvelNHNS1HYWJYVGFPNjdoajJXQ29QMklYM1Zpc2lOVjI5aktPbVVlVzc1NlZkMG5odW5RX1dobEdZMmpwSG0wVDlRX1lBOTZJYjdfbGJFZTF1M01uX0JGcTZLY25CRUMtNmlSX0RYRW9RY1g0RU9lUVIxWkxnUy1yYS1LZ0FZaE1jcmR1Vmw2YmlGVWRERjVoX0lsVjI?oc=5
-
-### 196. Google DeepMind CellGemma
-
-- 来源标题：Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+DeepMind+CellGemma%22+Google+DeepMind)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：MarkTechPost
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据MarkTechPost公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5
-
-### 197. IBM 未公开名称AI产品
-
-- 来源标题：How Confluent Sales Turns Real-Time Data into Customer Impact
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=How+Confluent+Sales+Turns+Real-Time+Data+into+Customer+Impact)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：IBM
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据IBM公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUlaZXBpOEJodXM4b19GaHJFcGEyNlNhM3hzVGc1T19leEdxcG5ia2pYcXM2RGEtM1NDTC1WOHI0NnZubEE2WkJFOEk2UHg0RlJaZi1ieUdTVENMWWhIX2luYndwbk9CY0VqaFdidjlwXzJyc1drdENaMFFKb2ZpdVRvc0dkLWo3R2UxUjhwVjY1LUQyRXdFbDVn?oc=5
-
-### 198. Polymarket perpetual market on Databricks’ pre-IPO valuation
-
-- 来源标题：Polymarket launches a perpetual market on Databricks’ pre-IPO valuation
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Polymarket+perpetual+market+on+Databricks%E2%80%99+pre-IPO+valuation%22+Polymarket)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMif0FVX3lxTE5NQ1gyV2xkdHhrYnpsTlltTnNtUVlZTGtKOEJDQXBiRVJxQW9GV0QzU0t1Yk1GOWh6T0Z5bXJ2S3plcG9EQU5OUW55dUgwb0tBTWYtYktEazNxMjloY3VZZXo4LWlHUGxlUHNoSEdxbF9hdFBpMFFpNXctN25sQTg?oc=5
-
-### 199. Digg 未公开名称AI产品
-
-- 来源标题：Nextgov: VA awards Salesforce contract worth up to $1.6B for veteran care and services
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Nextgov%3A+VA+awards+Salesforce+contract+worth+up+to+%241.6B+for+veteran+care+and+services)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Digg
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Digg公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0eTBfMC1jdmpYc1BzV0hQb1I2WUpoSThfbkdxWWtTYXE0Wnp2V1hhVjh2clFPaXMzcWI2ckdVazQwZw?oc=5
-
-### 200. Syndio 未公开名称AI产品
-
-- 来源标题：Syndio Partners with ServiceNow to Turn Pay Transparency Requests Into a Routine HR ticket
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Syndio+Partners+with+ServiceNow+to+Turn+Pay+Transparency+Requests+Into+a+Routine+HR+ticket)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：HRTech Series
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据HRTech Series公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUxSUmhHMW4tRldhblNib2w0ZHJ5dDNXYm1MeEdFOG13Yi11NXlyRXdoZy01ZDVVMzBBS1d1SFlMbDd2NXVLcUx2VDhSbm5fajJZTXZnQ29RTzJfV0dvMHcwMjVUZ0d6eWZWSGExQXBlNmxUeWc5X1R3ams5cVdyVmI4bG1mem5keTVOUDlFa3FUUVpwMEs0NzVuV09VT1c2SUoyay1KQThCRnVGT2NBai1ZNnptSFpYVVE?oc=5
-
-### 201. The Detroit News 未公开名称AI产品
-
-- 来源标题：OneLine Health Achieves Oracle Validated Expertise for Oracle Health Foundation EHR Integration
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=OneLine+Health+Achieves+Oracle+Validated+Expertise+for+Oracle+Health+Foundation+EHR+Integration)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：22/100；审核状态：needs_review
-- 发布者：The Detroit News
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据The Detroit News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEhGZ3BhdDQ2aTZQWHZFaVJYM3NLT29obl9aMDJQdWNrUmwtclhFaUpBSzg3SHh0NVBfUjhlQjd6dl94UHFJbGNjUzF5Zm10RVVkYjJ2MFNpOGVVYXN4ZVdyMlhtdjNMaUZmcDFYdWRkeTRtYmR6NzZrVTBDcE1NTzhtbXlSSTU2ZXlIUVE4b1JNXzF3cEwtTVVPQ2JEck5vT0d5VERhVXJjUF9hSFh6N2JCVEhYX1duekRlTmtHNDdia3hBcFMzZEI4ZmZkT1k3R3FncnhOQXFURnVqZlhHTHlOV0FZQQ?oc=5
-
-### 202. Kalkine Media 未公开名称AI产品
-
-- 来源标题：Is Oracle's (NYSE:ORCL) OpenAI Contract Now Fully Funded for Growth?
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Is+Oracle%27s+%28NYSE%3AORCL%29+OpenAI+Contract+Now+Fully+Funded+for+Growth%3F)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Kalkine Media
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Kalkine Media公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMivwFBVV95cUxObTQ5ZDJkZVIxRVNQanJVbFJxVmtKa29WZlFic3VFNWw4UVV3am5HeUZsRHZkUDU0bnQ4bUNuY2l2ekFTTFNOTkpWNHluQVlGY0xBTi1YTnBsNXBvZ0hIS2tXc2x4OFliOTNSQURhN3RHMzlUcmVaOXBfSm9GeURGOWszRmtRZnR2TW8wQ1diQVZqcHRVVEJLajdYN0o2X1NDX2hPaDJ4VHQ1aVdJZVdSSTFkOWVJb1hlcnM1M0FvZw?oc=5
-
-### 203. Mynewsdesk 未公开名称AI产品
-
-- 来源标题：Airon appoints Pelle Ewald, ex-CEO of Oracle Sweden, as COO. He will scale Airon’s operations as the company expands with second site in Q1 2027.
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Airon+appoints+Pelle+Ewald%2C+ex-CEO+of+Oracle+Sweden%2C+as+COO.+He+will+scale+Airon%E2%80%99s+operations+as+the+company+expands+with+second+site+in+Q1+2027.)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Mynewsdesk
-- 摘要：该候选涉及待确认金融场景，被识别为规模化应用，成熟度暂定M5。当前判断依据Mynewsdesk公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMipAJBVV95cUxOclJkQ2VBSjNpeXZkbExWUWRGcEdiYWFHTHI4S09YeEdyZkpPd2FsWVQ5b2FPNnlYT0hKdUVxNkVjdkJWREVveXBZYTZPcXRJZjB2a3BWN2dvSFRTeER2YU5VaklUUWpoR3RwUkk1ZlVsQklUMWllazZLNlNPYTJZakhsbTE2U094VW1nRk5PVzVIR0R2S2FRNDFXU0hJeWFWVmdLUjJLQXY4cjRIcDA1NHgxR2lNdTJpU0R5SEk1dGNxQ1lnemZlTUtlRjVnSjVrNW90WFQ0VG1mejJmSU9KUU9OQTFRQ1dQYnJfQWxXdENsaGFPeFhucXhwOVA4YlhuUnp1QzMwZ0VBWUFCNVBRbUkxdHp6cW5BX2VfNEJJZHNGVWZB?oc=5
-
-### 204. FourWeekMBA 未公开名称AI产品
-
-- 来源标题：Oracle Paid $19.375 a Share for BEA; Its Stock Is Now 5.0x
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Oracle+Paid+%2419.375+a+Share+for+BEA%3B+Its+Stock+Is+Now+5.0x)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：FourWeekMBA
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据FourWeekMBA公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0dudXNUTEQtT2ZhV1ZvelV0SnJ1d25GXzNqdG13U0E4OVZBTVcwdHF2VFZ4VDJsSTBqeVQwZ0d2dUJ1dm1nZHpnM0REV1psUGFsWlp4ZUU2V1lRTGY3czg2cUh1dTYxbjUxaW9INDFwRmIyU2NlREFKS1MtTVpUU0RCVHVVMG4yT3ctLQ?oc=5
-
-### 205. Alibaba Qwen Qwen-Audio-3.1-Live
-
-- 来源标题：Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Alibaba+Qwen+Qwen-Audio-3.1-Live%22+Alibaba+Qwen)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：MarkTechPost
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据MarkTechPost公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5
-
-### 206. Zhang Nan steps down, ByteDance major personnel reshuffle
-
-- 来源标题：Zhang Nan steps down, ByteDance launches a major personnel reshuffle to counter anxiety.
-- 产品名称状态：描述性名称
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Zhang+Nan+steps+down%2C+ByteDance+major+personnel+reshuffle%22+Zhang+Nan+steps+down%2C+ByteDance)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：eu.36kr.com
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据eu.36kr.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VMTFsdGxFQTlieVB2eEE5Yml6akF4cHBUTy04U3JwMU9kdjhwQlE5c3BkczFDNHhfU2NNN0QwZExORUc4RklhRjdZZUp2LVR0TW4w?oc=5
-
-### 207. Google DeepMind CellGemma
-
-- 来源标题：Google DeepMind Releases CellGemma: Three of Five Ranked Drugs Raised GPNMB Protein in Thyroid Cells
-- 产品名称状态：明确产品名
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Google+DeepMind+CellGemma%22+Google+DeepMind)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Tech Times
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据Tech Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd1JJaXNldTJndzRHOGQyc2xNZjJNclBsV0ZMbnoxbTR5OVYwQlBHT3VUNjY5NFdIMFEtS0dWS1lEcUdIZlRmOFljUGlEaXFLd21uUUs0MnlwWkhRX3JrRGhPVTM5WjlaOVhaZk1IMDhTejZEQ3NyMmRiMU03NXFsLVE1em41a3prTm84NUJYMHNlOGcxN3otM2s5NnlaaXlmSzUwNHFCM2FSNmszSDBnN3pkRGpGajF3c1BQeGRXVHZyVjktY2pMaTd4MDc5RWZ1YVR3d3hTUHctdjFSa0xOYWVR?oc=5
-
-### 208. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Coinbase Derivatives to add market makers for 15-minute crypto contracts December 10
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Coinbase+Derivatives+to+add+market+makers+for+15-minute+crypto+contracts+December+10)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiogFBVV95cUxPdDY4dmNOdjZGeE1SNUVuZ3dFUm1IanpzNmRhdnQ2TzZWdXN6Q1VwNHpHQlNtdmhoVTJWNGViTlJ1cXc1d2pZcDlXbUxRX3VNVHlmSTBFNFNXd3AwU3Y4a2ptNU9fdnN6SG9mdkpQYXpYaUNhRmlQWTRPTHpuZVFyS1JiODlQQTVuMVdhU25VRDBLZlR5SUF2clk5MUdmd3ZZOWc?oc=5 · https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTLXVWUEdSLW0yNlJpUklEcGIxUW56bUgxQ2NhWHFmb1B1LUxhd3lpYWl6YVltUUxvbWsxMFh6ZklRVEllMTFLS29veF9ocjZZdmVGWHBPcnE?oc=5
-
-### 209. www.tokenpost.com 未公开名称AI产品
-
-- 来源标题：Coinbase Derivatives Plans Bitcoin Contracts With Different Benchmarks
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Coinbase+Derivatives+Plans+Bitcoin+Contracts+With+Different+Benchmarks)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：www.tokenpost.com
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iV1ZHME1YMEIyRzVGTnJjeldobWNfNFRxYzRVX01FMWI2blBnSEFOYXRXOE83Zm1xcnZjS1hzZVJiVzlVYmd5cHhzODlzcHhZTF9EYWFmelA?oc=5
-
-### 210. OKX: X-Drops #37
-
-- 来源标题：OKX: Launches X-Drops #37 With 1.5M CT Pool
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22OKX%3A+X-Drops+%2337%22+OKX%3A)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Blockchain News
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Blockchain News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiekFVX3lxTE9DRUhHWU9XYXRoNkdpdnQzRkJqTWZNWjBSQ1pqY01wV3k2cFlzRklRcUtyRl92dmpObmlWdm9NRl8zRXhuX0R1NjZmclF4ejFHVGt0T0U2dXJNUEptUHVnYjZzajliTzIwUUZ3bFB6YWVuRkxNR1hQVlJ3?oc=5
-
-### 211. Bybit 未公开名称AI产品
-
-- 来源标题：Changes to Funding Rate Limits for MEMEUSDT Perpetual Contracts
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Changes+to+Funding+Rate+Limits+for+MEMEUSDT+Perpetual+Contracts)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Bybit
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Bybit公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiwgFBVV95cUxONVBvWDhXNnZpNzJEaGJFeFkyNE5TV2UxWmdNT1VTbDFWYUFUSnozQVVSdFhFS3lLSm5JWUVzRV80UGFyNkVZM093MWtqWHJaQ25veWJUUDZqdUVUWGx0NXFPSzRpRWhfUTdwZWVzUEJ1MEdIQ0s4MEN6YnlKYXJSMU9pLTF6VWFiZVVEUEJiaURvcEszOHlEbGdEUEM2RDFSY3F3NENTdmNtUERTcS1XcWdTTFdLSGhrLThGQTBZbnVvQQ?oc=5
-
-### 212. Retail Customer Experience 未公开名称AI产品
-
-- 来源标题：Circle K extends ATM services partnership with NCR Atleos
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Circle+K+extends+ATM+services+partnership+with+NCR+Atleos)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Retail Customer Experience
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Retail Customer Experience公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMipwFBVV95cUxQc3NJTkpXQi1laXpzQnhpRTBwdUFGYTFRV2VLU29aOE9pZWR6TVRadEtDM2xwTDNaUjFZTTZRV0UzS2xjRUVDWkx1S1h5aWNvTDdjU3gyZTgyT1JpYWdxLXQ4Z3h4TmtTbW9OV2szODMyYXFiMFMxMktzRk9ueVMyZWFQZ0tnU3RhYVFqQlhxMjNmWFVUakJqbFgxTjRkR2I0RWtYSGdfSQ?oc=5
-
-### 213. Port Technology 未公开名称AI产品
-
-- 来源标题：CIRCLE takes MILOS TOS multi-site with 4.0 release
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=CIRCLE+takes+MILOS+TOS+multi-site+with+4.0+release)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Port Technology
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Port Technology公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVNwLVRNNFhjVTg2bFJxRjVpYl9WVGZ3SUhxTWM1SGw0VElvUGg0d250Z0tYZzg1RmlvVS0xVHVMdXFwaWVfckpRUG82VkI4VWl3SXVXQm81RjBubGFWYW4ydkdNX3FXLVJTb2NoVmZoR0loYVFQUG5sb1VvTVA5bFJNTHlwWEtzYjZjUHhwTWRINHhmS2UwOFpmTQ?oc=5
-
-### 214. Circle K 31 Days of Holiday Rewards
-
-- 来源标题：Circle K Launches 31 Days of Holiday Rewards
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Circle+K+31+Days+of+Holiday+Rewards%22+Circle+K)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHA4eHo2dVVNWEt3aWI2WF9RREpCNnplMElnQXVEUGtfZzdRTzZBNmMta2NRTVV6d0RIM1MyLUEwal8wTzRoQi16MmgtNF93VldBM2hlY0hTUi1xb0g2c3ZpVG1lYmZpTnlGNFdqRnFXbTkxNE11YmRQMS1aOHgtNkJySWpqeUJlMFZZ?oc=5
-
-### 215. www.tokenpost.com 未公开名称AI产品
-
-- 来源标题：Ripple’s XRP Escrow Balance Stands at 30.8 Billion After December Cycle
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Ripple%E2%80%99s+XRP+Escrow+Balance+Stands+at+30.8+Billion+After+December+Cycle)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：www.tokenpost.com
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据www.tokenpost.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZGZiTkJmcDNmNTJmX2JQbXhEVXl3YVRCaG9ZZGhFZWhGVFE1dGc2WDFaSEdmNW96Nm1Fd1dqd000Y1VyYUNrQjdIemxuQXFHLVJzbTRocnU2Zw?oc=5
-
-### 216. Wisevoter 未公开名称AI产品
-
-- 来源标题：Ripple Re-Escrows 700 Million XRP After Monthly Release
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Ripple+Re-Escrows+700+Million+XRP+After+Monthly+Release)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiggFBVV95cUxPSC03MTd5ZzdjLU9BMl8tSHlqczl2cDY1V3NhX3JvbUZWd2dTUkFrbHNCS2JjVlNRalB6Rko4Vzc1MGlpbkt6LV9vV0VqcExXZ0oyQ2RfOEdtaWdvZEJ3YUgzdVFYU0k1cTUxNWRpR2xYUnBlakg1LVV5eUE1NUxkR0JB?oc=5
-
-### 217. Fireblocks post-quantum Bitcoin format cutting quantum-safe transaction costs 20x
-
-- 来源标题：Fireblocks unveils post-quantum Bitcoin format cutting quantum-safe transaction costs 20x
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Fireblocks+post-quantum+Bitcoin+format+cutting+quantum-safe+transaction+costs+20x%22+Fireblocks)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Yahoo Tech
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据Yahoo Tech公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWdVOGlIVGFBVFFUVnNuZDI0WFNRbGlGaHFEQkY4RHZueE96UUF0WjFiM0NDcVRTcmR3NEQ0bkJDc01xa3lJUUlmZGZGQzdkZEM1cFdHZllQazkxTW05eHhBazcxMHgzSEdNZk9GckhFcnR5NkVwbVUtZHNGZFFDaHYyNF9LQUhYcC1HN0huTXRKeUlhWkpBQ2dGcW1GSHNrSkE?oc=5 · https://news.google.com/rss/articles/CBMirgFBVV95cUxONEhhUE9RWWVGaG1KTE5ZR0Y5VG1oZ0dyeTFDdFBOaGFueGdPblN6TTZscWhwSUxQMWhyUkZvanMyTmdMMFhSVjhwMVdIRkFuQlBWUzVFU1ZUNmVxMzNXTldacnJwamkxWWctTU1CQzk1eHJmSGZNeHpScDlaRVVrNEp6RGsySnoxa2ZWdUgxS0lnUGh0SEMzU3Rkc1FnY1JFWlF0NzRIS19hNFNSclE?oc=5
-
-### 218. ad-hoc-news.de 未公开名称AI产品
-
-- 来源标题：Claude Moves Into Customer Basements as Baird Bets on the Enterprise Ledger
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（enterprise），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Claude+Moves+Into+Customer+Basements+as+Baird+Bets+on+the+Enterprise+Ledger)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：22/100；审核状态：needs_review
-- 发布者：ad-hoc-news.de
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据ad-hoc-news.de公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTDZjcHloUHo3WGpzNDc1a1RHZkhBZ3dnVGhGT2dZX3JjdjJuTmQ2RjROZjhEYld0R0E0VDFrTlNEemZWUGw4N1BEWHpnWWZ5UXR2cUJEVkFCOUhleHJJblctUDBzWVMzZzhFVlRpbG9vUDRVNXdkeXZzemRIVjM3Y1dVM0V1YjBWNTNNdkkwRGhQMmJNTEl6bzRYZnVNZUdQWVRTMXU0Vjd1elBNd0lTRWRRN1pRdldLXzVQcEtpZnZFZF9NcTc3OTY3YkFSVk5xeG1oek1Xd1ZuMGRLUDBJSA?oc=5
-
-### 219. Crypto Briefing 未公开名称AI产品
-
-- 来源标题：Grayscale’s Zach Pandl says tokenization runs on Chainlink
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale%E2%80%99s+Zach+Pandl+says+tokenization+runs+on+Chainlink)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Crypto Briefing
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Crypto Briefing公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVExwRGMwZmdwZFhiblVzc0JJQlBXbXo3MXBBU3Q5bjA2VTY5TlpRS2dheFBrTUhlLXRIejQ3UnBqR3pzbmQ0WFpTdXlBR0JDdUYxdm9IbVBweDgzMnVremE2SUMwcVFNLVFxZWtkNW9BN3BUa0dDY2hJRjh3a3NnSHVST09VeFJx?oc=5 · https://news.google.com/rss/articles/CBMitwFBVV95cUxNRzlVYjBydVlJLV8wVjM4aEg1R3BjTWwxYy1QOWRrODhKNjVYTjd2aENTUWVKVTBmYTF0cUEtMkREVVZwYUhSRXJka01zZzlfSlFMMGlsWGZ5MTl1MkNHRWNsN05scXNCcHRXOHpJTjFxSE5DRTB6NHhyZVFCSGFIZ2ZTaEJka2laOE5sS05ndjNRQk5NR2hWcy1rX3hkSGdoRDhLZ0lvYmNaWGJrbHU5YVc5dzFwX2s?oc=5
-
-### 220. 디지털투데이 未公开名称AI产品
-
-- 来源标题：Abu Dhabi Securities Exchange to list Grayscale bitcoin and ethereum ETFs on Dec 9
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Abu+Dhabi+Securities+Exchange+to+list+Grayscale+bitcoin+and+ethereum+ETFs+on+Dec+9)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：디지털투데이
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据디지털투데이公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMixwFBVV95cUxQOHVBZE1xenA5WENIU3JGZGJMenMtSDgxYll3T3gxYmh3QlJsMWJkZjd0cU80QWJMS09DZjlENU4wUWUwLVNWdWZXMWVzQ1M5Ynd5aFZXbEFELUNxZ0dONDNvR2liYlZIUThFSUlMcEliYTlvSDBEMzI0bUwwZ0dtaEVMTlp0MUdBSGNMT1dEVnFuc3BYTGpnYXZpUFBubmhKclpua3lINU9DVEdzSlJjcFZWNFcyZEdHdVFWRTN1d2djUGctb09v?oc=5 · https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZlR5OGFKNHN4ZUc2Nlc1VjhwZUwwSnR3bzdPTzhhUFI5RlpmNUxyNmZzNXJha2ktYTJFR1VpOE5ITEdVbjMzd2xuSm9wZkVvSks4WDdpZl8zZw?oc=5 · https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenNfYWd5R3EwVU9ES3p5RlgzZUVRWXQ2WjI3YmNud01uSTRDMXczcGgyeGpnbWFmRHhiYjBhZC02bm1mcW8zclRKSHl0bEtJMVpsdnNkbDJ3aUg1YVdEVGNJY2ZqWmVJS2JnanlXZHdVNXQwRlJKTXhNZEk1aTdOYjlpZWtQbWg5Z2c1WUNENm1FaDhScVNMbFRPYnl6LTR1M2ZWTHExd1RGc05tRndHVldCNTJsX3J0b2RLSFVCQnE?oc=5
-
-### 221. Kriptofoni 未公开名称AI产品
-
-- 来源标题：Grayscale Highlights Chainlink’s Critical Role in the Future of Tokenization
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+Highlights+Chainlink%E2%80%99s+Critical+Role+in+the+Future+of+Tokenization)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Kriptofoni
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Kriptofoni公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2RaX082NkJtNmZRWWFYRXdkRTAxX2NVcVo3ZVdJcS1rZ25JMXcwMXdkbnJlanNCc0QwdDFoSF9DNy0yRXBhVF8tNkdjZThkV1I4RTVKVy1yTjBFYk9LdWNEMTFfTVhQLXhSXzdqYklseGU0NFJkYTlvVEpKQW1RTnhB?oc=5
-
-### 222. BigGo Finance 未公开名称AI产品
-
-- 来源标题：About Two-Thirds of Tokenized Stock Volume Trades Outside U.S. Market Hours, Grayscale Analysis Finds
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=About+Two-Thirds+of+Tokenized+Stock+Volume+Trades+Outside+U.S.+Market+Hours%2C+Grayscale+Analysis+Finds)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE1FNEZSLUdUZ2doeFB0Q1Y3UFNNUVJHWngyVzVlQXExUGlJZE41eGlwOTdfR09TUXRuLUZsX3pGOG92NUp6bEx5ZGRDc21tQUZoazJ4Q0NRUS1US1Jwb3pUNHpacnhodFl4NGlHaVI0dEtERTJZalE?oc=5
-
-### 223. Wisevoter 未公开名称AI产品
-
-- 来源标题：Grayscale Bitcoin ETFs Draw Inflows as Outflows Ease
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Grayscale+Bitcoin+ETFs+Draw+Inflows+as+Outflows+Ease)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M5 / scale
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及金融科技，被识别为规模化应用，成熟度暂定M5。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMijwFBVV95cUxQRGRPMXpCLUdGVmxxeVBRcnpxb3FUS2lZRmo0U0VwRGFsOGJMZnFZXzYzamtiaHgyZFZaZUhYSVZEeXc0XzF2WEtmb3RMVFJSVFdTX1A3bUJTRWJ5eHI3d0xFWFdTaHA0RUlNN2xjQmlXcm90eTFZR1JTZkw2Ymhac2JiVG1USk5NM2h2QUxHMA?oc=5
-
-### 224. infobae.com 未公开名称AI产品
-
-- 来源标题：Amazon lanza Ergo , IA que automatiza tareas complejas y sin humanos
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+lanza+Ergo+%2C+IA+que+automatiza+tareas+complejas+y+sin+humanos)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：infobae.com
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据infobae.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/
-
-### 225. Reuters 未公开名称AI产品
-
-- 来源标题：Snowflake lifts annual product revenue forecast, deepens Microsoft partnership
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Snowflake+lifts+annual+product+revenue+forecast%2C+deepens+Microsoft+partnership)
-- 官方地址：暂未确认
-- 有效时间：2026-12-02（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：8/100；审核状态：needs_review
-- 发布者：Reuters
-- 摘要：该候选涉及待确认金融场景，被识别为商业合作，成熟度暂定M2。当前判断依据Reuters公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5 · https://news.google.com/rss/articles/CBMipwFBVV95cUxNdjdSV0tyRVNpV0Z3cm95VU1KNjhSMG5TaFBqVEhkZ0FyYmFENzAxbmdZUEpJQVRiak1vZFQ2UkxxN2hiYUowTmJCcTY0MlJOZG0xck1mRl9hdWJocHB6M2RhelBIM0dRay1sSThoazMtN3VZMm9ZbXNPVWwtMzIta0pHRjl4aXNxbVh4ZXR0RndvVTZUUDRGUVo3dmRPcmRWOVRidnZ0UQ?oc=5
-
-### 226. PYMNTS.com 未公开名称AI产品
+### 244. PYMNTS.com 未公开名称AI产品
 
 - 来源标题：Mastercard Extends Its AI Commerce Push Beyond Cards
 - 产品名称状态：名称未公开
@@ -4121,9 +4445,9 @@
 - 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
 - 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a1a3ac4512af0c710bed9895d2&url=https%3a%2f%2fwww.pymnts.com%2fpartnerships%2f2026%2fmastercard-gives-bank-accounts-a-bigger-role-in-ai-shopping%2f&c=6956011433868500433&mkt=en-us
+- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b124208b13140de9e67a8146b3f7903&url=https%3a%2f%2fwww.pymnts.com%2fpartnerships%2f2026%2fmastercard-gives-bank-accounts-a-bigger-role-in-ai-shopping%2f&c=6956011433868500433&mkt=en-us
 
-### 227. Cashflo.AI
+### 245. Cashflo.AI
 
 - 来源标题：Cashflo.AI
 - 产品名称状态：明确产品名
@@ -4141,7 +4465,7 @@
 - 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
 - 证据：https://gpsfinance.com.au/cashflo-ai/
 
-### 228. Milliman AI Solutions Forward-Deployed Actuary
+### 246. Milliman AI Solutions Forward-Deployed Actuary
 
 - 来源标题：Milliman AI Solutions introduces the Forward-Deployed Actuary to embed AI inside insurance operations
 - 产品名称状态：明确产品名
@@ -4157,9 +4481,27 @@
 - 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
 - 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a0ef8d42cc9a223d68fdbbe516&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2fai%2farticles%2fmilliman-ai-solutions-introduces-forward-120000056.html&c=9024836734816689965&mkt=en-us
+- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b124208604d4867b555738c7d53afcc&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2fai%2farticles%2fmilliman-ai-solutions-introduces-forward-120000056.html&c=9024836734816689965&mkt=en-us
 
-### 229. Robinhood turned nine product into a race watched by 25m viewers
+### 247. Markel Insurance AI Agent for Marine War Underwriting
+
+- 来源标题：Markel Insurance Launches AI Agent for Marine War Underwriting
+- 产品名称状态：明确产品名
+- 产品分类：保险
+- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
+- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Markel+Insurance+AI+Agent+for+Marine+War+Underwriting%22+Markel+Insurance)
+- 官方地址：暂未确认
+- 有效时间：2026-12-01（media_report，置信度 0.65）
+- 阶段/事件：M3 / product_launch
+- 相关度：80/100；审核状态：needs_review
+- 发布者：Unite.AI
+- 摘要：该候选涉及保险，被识别为产品发布，成熟度暂定M3。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
+- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
+- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
+- 证据：https://news.google.com/rss/articles/CBMijAFBVV95cUxOanFrU0huckp0WHR5UUJJUkxMT0R0TUpub2VaMzNSUFNxZ2pRUlk3X0dPb0Z2YXhQM21kRFlNbG5yNGo3X3g3My1GN0o3QjV6UXdWcmdZQ204RF8yYV8zUHZ5QkFuRTdJRmJOcGx5ZTM4U1M1VUJac0wzeHA5XzJOek85OFJWY3hlbG1xOA?oc=5
+
+### 248. Robinhood turned nine product into a race watched by 25m viewers
 
 - 来源标题：Robinhood turned nine product launches into a race watched by 25m viewers
 - 产品名称状态：描述性名称
@@ -4175,45 +4517,9 @@
 - 产品应用场景：用于交易研究与执行工作流，让交易员或AI智能体调用行情、分析能力，并在有权限的情况下连接交易执行。
 - 预期作用与价值：预期缩短从信息分析到交易决策的时间；对收益率、风险和执行质量的影响尚无可核验结论。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a068804e24bc2f56c064a4efb9&url=https%3a%2f%2fwww.thedrum.com%2fawards-case-study%2frobinhood-s-nine-product-launch-drew-25m-viewers-by-reframing-a-keynote-as-a-race&c=589298325276461785&mkt=en-us
+- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12420832564b809bdca050b9bd38e8&url=https%3a%2f%2fwww.thedrum.com%2fawards-case-study%2frobinhood-s-nine-product-launch-drew-25m-viewers-by-reframing-a-keynote-as-a-race&c=589298325276461785&mkt=en-us
 
-### 230. FF News 未公开名称AI产品
-
-- 来源标题：Thredd and Creditstar Group Launch AI-Powered Mastercard Credit Card for Monefit in Estonia
-- 产品名称状态：名称未公开
-- 产品分类：信贷与融资
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Thredd+and+Creditstar+Group+Launch+AI-Powered+Mastercard+Credit+Card+for+Monefit+in+Estonia)
-- 官方地址：[https://www.mastercard.com/](https://www.mastercard.com/)（官方机构主页，非产品专页）
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：78/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及金融机构、信贷，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMirAFBVV95cUxPblU0S2pJU2J5cUxxYk5vcEpTdEdjQ0lMcWh4WjFVT0YwQUFjSFR4aG5FOXhEVTRCS3ZsaER0NzFhMlNhQUQ0WHlMRjMzVVhXRzJyczlrSUplU1lMRTNDMlgyaWpYYTkzeGpMVklmQWJMbFJ3N2ZjOHA1X0lVdTRISFVwSHlnd0gxOV9YU25nSmJaUThVOVFkM0RaeG9NbkdiN1BOc2YwWXFPSS1W?oc=5
-
-### 231. FF News 未公开名称AI产品
-
-- 来源标题：ClearScore and Lloyds Banking Group Launch UK’s First AI-Driven Credit Card Application Journey
-- 产品名称状态：名称未公开
-- 产品分类：银行运营与客户服务、信贷与融资
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ClearScore+and+Lloyds+Banking+Group+Launch+UK%E2%80%99s+First+AI-Driven+Credit+Card+Application+Journey)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：78/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及银行业务、信贷，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于信贷流程中的客户筛选、信用分析、授信辅助或贷后管理，具体环节以原始产品资料为准。
-- 预期作用与价值：预期提高信贷处理效率和风险识别能力；现有自动证据不足以证明审批质量或坏账率改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3VXU25DX0V5d3VDUHdQU3U0Y1RrRjNPMXR0YXFNaXJjeFhCbjdkelcwTU5IRjBGdU1VVzBXajJaZUtRLW0tMy1fRDBBODU2RzczTnpIVXFadzU5N1hjU1FjVndxUy1vcnl4X2piSHFDSUVVRzhFM1JrOXZIVlNiNHFkeUwxVGRIXzAtZUgzWU43R05rVlRWYzRkTHVqV0RqUXVQSU4yaWpGZUt1QU9IRlZDRQ?oc=5
-
-### 232. InsuranceMockExam — US Life, Health & P&C Practice
+### 249. InsuranceMockExam — US Life, Health & P&C Practice
 
 - 来源标题：InsuranceMockExam — US Life, Health & P&C Practice
 - 产品名称状态：明确产品名
@@ -4231,326 +4537,20 @@
 - 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
 - 证据：https://insurancemockexam.com
 
-### 233. MarketScreener España 未公开名称AI产品
+### 250. Investment Executive 未公开名称AI产品
 
-- 来源标题：JP Morgan Asset Management lanza Insights IQ, una herramienta de inteligencia artificial para asesores financieros
-- 产品名称状态：名称未公开
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=JP+Morgan+Asset+Management+lanza+Insights+IQ%2C+una+herramienta+de+inteligencia+artificial+para+asesores+financieros)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：MarketScreener España
-- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据MarketScreener España公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSjFaNmw3VzVuTHBRaUxlVFF0Z3JiMkhWY3ZtdzNrTWJMZkRvZzNZYXVnYUYxaGFhZkhEYlN3VG9EcFJsMTBPOFUzQXZWRDZEVjNDZU9MeVdnci12akNLWU5wbU1KVzdON3pYT0pRRDRxdTJMT2h2Rk9ZbFNiWVBUTHBSX0N3MmlBeGJBRnhVa2EzYnhCYmNHUEtBcnVlOEJvbjU2aXFJbW1QX2FkV0g2NVhyQXFXd3ZjYXdjVXFSQThrT0JjSmJ3Qi16bHFxY2xuT0FFd0tqRG1FWnlmamZGd2tnODZVMUhiMzlR?oc=5
-
-### 234. Coalition AI Insurance Endorsement Suite
-
-- 来源标题：Coalition Launches AI Insurance Endorsement Suite
-- 产品名称状态：明确产品名
-- 产品分类：保险
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Coalition+AI+Insurance+Endorsement+Suite%22+Coalition)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Wisevoter
-- 摘要：该候选涉及保险，被识别为产品发布，成熟度暂定M3。当前判断依据Wisevoter公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
-- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHhlZmNVNFkybVNRQkF2N2txd1RUQzE4cURvVTh1ZlVCcE5pbFpNNHU0MUdLaTlnSmtZX3otMzItaUszbll0U2NHTWI2M18wWmUtRjJQeVpLSnVQXzZzbGIzRGRLWGNLSUlhdHRycDZCYTg0blZNbUpJTDd2ZlNJTFJKWlhCWEtHRmlJSzAtdzd3TGdjQ2dfVHBaWU4?oc=5
-
-### 235. Ovation Bravo
-
-- 来源标题：Ovation Launches Bravo, an AI Platform That Helps Convert Retirement Plan Participants into Wealth Clients
-- 产品名称状态：明确产品名
-- 产品分类：投资理财与资本市场
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Ovation+Bravo%22+Ovation)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：www.lifehealth.com
-- 摘要：该候选涉及财富管理与资本市场，被识别为产品发布，成熟度暂定M3。当前判断依据www.lifehealth.com公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于财富管理与资本市场中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMizgFBVV95cUxQRjNLM2FaX2VSWS1zLTZrdDF0M2g0M0VEX01kc0RlRVNlMXpZRmRJQ1dQWnpYR1A0dzFTeXJYNENtWUhNRXJ3STBqX19aRWJuMHdEYXoyMkxMM0VKV3JhcmQ1bWdRX1BKT0NwRDdLREI3WmxuakxEekRqOFVHa3NvejRuSm50TmI1blZ1S2FFSGtZb2l1ZEVNay1zR0FtQVF6QmdlVnRieW9GT29tTVlCLWI3dDBNMkR4SzFLZEtlV3BndDVNdlMxa3lEV3NhZw?oc=5
-
-### 236. Incedo Domain-Led AI Platforms
-
-- 来源标题：Incedo Launches Domain-Led AI Platforms to Transform Financial Services and Telecom Operations
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Incedo+Domain-Led+AI+Platforms%22+Incedo)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：FF News
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据FF News公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFloLW5vLWFtQVNveWV2QUhITjQyYWEyMHpzVWgwRDZrbGhrejl1MjN1aUxjRE1ma2hKcWRtbnFsY3NndlFseU84UDFHNFhPbF9ZTTU3QXN6a0I5TTFlSzZ2S252czlpb0prYXlTTjE5QVhCSlNIYnBPazdxZ3FNR3EwQnFZeU5uaTg2TGRuV0RzZXhPNmFFVUk3NEE3a2s0OXM0?oc=5
-
-### 237. En Segundos Panama 未公开名称AI产品
-
-- 来源标题：Amazon lanza sus propias aplicaciones de productividad con IA nativa para competir con Microsoft y Google
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Amazon+lanza+sus+propias+aplicaciones+de+productividad+con+IA+nativa+para+competir+con+Microsoft+y+Google)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：22/100；审核状态：needs_review
-- 发布者：En Segundos Panama
-- 摘要：该候选涉及待确认金融场景，被识别为产品发布，成熟度暂定M3。当前判断依据En Segundos Panama公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdlFISkhaUWJBNG1sdW9Qa0lMazJZYXpUTkc3NTdrMDhIWlRMSXQ4azh3d0ptVURTSWw1THVjMmV1ajRrQm9CR2pSYkJCUG1wN3dMUUNONHYxbXVCVVU3QlE2OVMzZlRQaE8ySFFQYlNyVjdGd3hpV1dGYklMbGhsc1FTLWJFZGtLY0VIUDVXRmhKTU5UY1ZVbzZFdnlvZHBPczFHVVBJV0dwWVF5dnkwMjctVW1SbzdtRjRNLXpwWVA5alVwcGhXSjZtSWNZT3NDclJRTmhicjNRUGs?oc=5
-
-### 238. CRN Asia 未公开名称AI产品
-
-- 来源标题：Singapore’s OneByZero achieves AWS Forward Deployed Engineering Competency
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Singapore%E2%80%99s+OneByZero+achieves+AWS+Forward+Deployed+Engineering+Competency)
-- 官方地址：暂未确认
-- 有效时间：2026-12-01（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：22/100；审核状态：needs_review
-- 发布者：CRN Asia
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据CRN Asia公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGp1R0E2LVN5ei1yX3lUaUtzSUdwWGJXOENvRFl0QmRqU2dKUVBpTGhaMzBMbnJHQU5IZm82WXlGNkFNSklMdUFYTTNiendkeUNfd0t2VXFZMXdQNjg5dEc4ZDQ2dm02bnpvRzNZVnBjcVFidVR2RUtKcnhkbnkwTXRHX2ZkVHJVTG9wMHdKS3Z5N0VNUFpDWEJNMUh2bUoyVUUzUTNvMkt2MWpjQ29NRjBHdFBRdXROcXc?oc=5
-
-### 239. Insurance Times AI Claims Report 2026/27 in partnership
-
-- 来源标题：Insurance Times unveils AI Claims Report 2026/27 in partnership with RDT
-- 产品名称状态：明确产品名
-- 产品分类：保险
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Insurance+Times+AI+Claims+Report+2026%2F27+in+partnership%22+Insurance+Times)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M4 / commercial_agreement
-- 相关度：100/100；审核状态：needs_review
-- 发布者：Insurance Times
-- 摘要：该候选涉及保险，被识别为商业合作，成熟度暂定M4。当前判断依据Insurance Times公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
-- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a0ef8d42cc9a223d68fdbbe516&url=https%3a%2f%2fwww.insurancetimes.co.uk%2fnews%2finsurance-times-unveils-ai-claims-report-2026%2f27-in-partnership-with-rdt%2f1460448.article&c=10118943260162797694&mkt=en-us
-
-### 240. 디지털투데이 未公开名称AI产品
-
-- 来源标题：NH農協銀行、法人バンキングに生成AIエージェント導入
-- 产品名称状态：名称未公开
-- 产品分类：银行运营与客户服务
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（法人、銀行），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=NH%E8%BE%B2%E5%8D%94%E9%8A%80%E8%A1%8C%E3%80%81%E6%B3%95%E4%BA%BA%E3%83%90%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%AB%E7%94%9F%E6%88%90AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%B0%8E%E5%85%A5)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：80/100；审核状态：needs_review
-- 发布者：디지털투데이
-- 摘要：该候选涉及银行业务，被识别为产品发布，成熟度暂定M3。当前判断依据디지털투데이公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
-- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMivgFBVV95cUxPaG80M2hpWm5ScnVFYkpoM0QxbkdGSUIyV19YS2NYN0ZLZ1c5RkVPY3dJa0NLVkdMWnRSY0RxTjJBek5yVC00U3U4bnZMenByS3Z1YU0yTTRWTGIwUFJrYktYbm9pNmQtdWF0OW5YZ3pVTWp6d1Z6SHk5cmxzUVdNa3lLbzVoYThYV29xN3U2amF1UUszYmZvMXdUYmpfU3RpOGVwQVVPRnVYTURuNW1xdURsbEVyRXdzQ3BWZkln?oc=5
-
-### 241. Markets Insider 未公开名称Agentic AI系统
-
-- 来源标题：SEON Moves Beyond Know Your Agent to Approve Trusted AI Agents Without Adding Friction to Customers
-- 产品名称状态：名称未公开
-- 产品分类：风险合规与反欺诈
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=SEON+Moves+Beyond+Know+Your+Agent+to+Approve+Trusted+AI+Agents+Without+Adding+Friction+to+Customers)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：80/100；审核状态：needs_review
-- 发布者：Markets Insider
-- 摘要：该候选涉及风险与合规，被识别为商业合作，成熟度暂定M2。当前判断依据Markets Insider公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
-- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a0326e468c96bf16f7098b19bc&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fstocks%2fseon-moves-beyond-know-your-agent-to-approve-trusted-ai-agents-without-adding-friction-to-customers-1036812377&c=1655226158042917064&mkt=en-us
-
-### 242. NH NongHyup Bank在企业网银 业内首个生成式AI Agent服务
-
-- 来源标题：NH NongHyup Bank在企业网银上线业内首个生成式AI Agent服务
-- 产品名称状态：描述性名称
-- 产品分类：银行运营与客户服务
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（bank、企业），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22NH+NongHyup+Bank%E5%9C%A8%E4%BC%81%E4%B8%9A%E7%BD%91%E9%93%B6+%E4%B8%9A%E5%86%85%E9%A6%96%E4%B8%AA%E7%94%9F%E6%88%90%E5%BC%8FAI+Agent%E6%9C%8D%E5%8A%A1%22+NH+NongHyup+Bank%E5%9C%A8%E4%BC%81%E4%B8%9A%E7%BD%91%E9%93%B6)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：80/100；审核状态：needs_review
-- 发布者：디지털투데이
-- 摘要：该候选涉及银行业务，被识别为产品发布，成熟度暂定M3。当前判断依据디지털투데이公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于银行内部运营或客户业务流程，通过AI分析信息、辅助员工或执行受控的流程任务。
-- 预期作用与价值：预期减少重复操作和跨系统查询时间；具体业务效果需由部署范围和生产指标证明。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjZzR2JsZVZ2eUhyZ0VlT1lCM2xoR3hKRnJLQXVIdGZZc3lKbmRoUFptaGZ1Y3dvVjNidnphWFJZOV9LbzhCZ3hqb2ZTdjhZZGdRcjZ1UW5JQ2pWTk5ZNU1hSDNiZEEzd05qT2dnNW95cHQzanVaQWxaa01qNXRnTFBZeXd1cnpHc2RfNkJxOGp5ZE9nN0dzbWotNUI4ci1IR0tlT3NvZ0tCM01McjgtaHRsOEkya1JmM3pVcFZn?oc=5
-
-### 243. Muteware finance tools
-
-- 来源标题：Muteware finance tools
-- 产品名称状态：明确产品名
-- 产品分类：金融科技基础设施
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Muteware+finance+tools%22+com.muteware)
-- 官方地址：[https://muteware.com/developers/mcp/](https://muteware.com/developers/mcp/)（官方产品页或代码库）
-- 有效时间：2026-11-30（marketplace_listing，置信度 0.85）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：com.muteware
-- 摘要：该候选涉及金融科技，被识别为产品发布，成熟度暂定M3。当前判断依据com.muteware公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://muteware.com/developers/mcp/
-
-### 244. com.denialcrusher/insurance-appeal-tools
-
-- 来源标题：com.denialcrusher/insurance-appeal-tools
-- 产品名称状态：明确产品名
-- 产品分类：保险
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22com.denialcrusher%2Finsurance-appeal-tools%22+com.denialcrusher)
-- 官方地址：[https://denialcrusher.com/claude-connector.html](https://denialcrusher.com/claude-connector.html)（官方产品页或代码库）
-- 有效时间：2026-11-30（marketplace_listing，置信度 0.85）
-- 阶段/事件：M3 / product_launch
-- 相关度：60/100；审核状态：needs_review
-- 发布者：com.denialcrusher
-- 摘要：该候选涉及保险，被识别为产品发布，成熟度暂定M3。当前判断依据com.denialcrusher公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于保险销售、承保、保单服务或理赔流程中的信息处理与任务辅助，具体环节需结合产品原文确认。
-- 预期作用与价值：预期缩短服务响应和材料处理时间；现有证据不足以确认承保或理赔指标改善。
-- 创新判断：未证明有实质创新。虽然使用了“智能体/Agent”表述，但现有信息没有说明自主规划、工具调用或闭环执行等差异，暂未证明存在实质创新。
-- 证据：https://denialcrusher.com/claude-connector.html
-
-### 245. Forbes 未公开名称AI产品
-
-- 来源标题：Combining AI With Human Expertise To Transform Payment Integration
-- 产品名称状态：名称未公开
-- 产品分类：支付与钱包
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（integration），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Combining+AI+With+Human+Expertise+To+Transform+Payment+Integration)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Forbes
-- 摘要：该候选涉及支付，被识别为客户部署，成熟度暂定M3。当前判断依据Forbes公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于支付中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a1a3ac4512af0c710bed9895d2&url=https%3a%2f%2fwww.forbes.com%2fcouncils%2fforbesbusinesscouncil%2f2026%2f11%2f30%2fcombining-ai-with-human-expertise-to-transform-payment-integration%2f&c=168219871991772582&mkt=en-us
-
-### 246. Anadolu Ajansı 未公开名称AI产品
-
-- 来源标题：EU in talks with Meta over compliance implications of Muse AI launch
+- 来源标题：ESMA launching AI compliance sweep
 - 产品名称状态：名称未公开
 - 产品分类：风险合规与反欺诈
 - 客户类型：TO B。公开标题或摘要出现机构侧信号（compliance），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=EU+in+talks+with+Meta+over+compliance+implications+of+Muse+AI+launch)
+- Google 检索：[搜索该产品](https://www.google.com/search?q=ESMA+launching+AI+compliance+sweep)
 - 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
+- 有效时间：2026-12-01（media_report，置信度 0.65）
 - 阶段/事件：M3 / product_launch
 - 相关度：60/100；审核状态：needs_review
-- 发布者：Anadolu Ajansı
-- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据Anadolu Ajansı公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
+- 发布者：Investment Executive
+- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据Investment Executive公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
 - 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
 - 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
 - 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMivAFBVV95cUxNbHVVSy1FQkV0bFpHNlR4WVFhSkNuLUZGcDk0aVNFTExQeFJEMlN2dVg2N1BhOEU0WC1kUlhyMmw5ek9mekZSd0ZrRTdfMkZIRGJ0WHV5VkhkMGFUVk53Z1RtaVlYSmVhQl9xb1pvY2czWWRrMVl6NlN0bk1tVUpYdWpFQjJNNDRtU1RpNHBQTnRXaVJnSEtOLXItVTdZTUZSZDRxU0JTRG8xUng0Q1NyaGFnRE9NamFZWm9QYg?oc=5
-
-### 247. Yahoo Finance 未公开名称AI产品
-
-- 来源标题：Endava and AWS Expand Strategic Partnership to Accelerate AI-Enabled Transformation across Financial Services and Other Regulated Industries
-- 产品名称状态：名称未公开
-- 产品分类：金融科技基础设施、其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Endava+and+AWS+Expand+Strategic+Partnership+to+Accelerate+AI-Enabled+Transformation+across+Financial+Services+and+Other+Regulated+Industries)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M2 / commercial_agreement
-- 相关度：60/100；审核状态：needs_review
-- 发布者：Yahoo Finance
-- 摘要：该候选涉及金融科技，被识别为商业合作，成熟度暂定M2。当前判断依据Yahoo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融科技中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3Q3RTlxb1lOOU12ZmxLUzluZG5jQ2xDNDRBY3JYUzlaSjVyeE9aRFJGZk9xa2szblFqRnRuOFl4UE1wX0RXcEZwRm1DaEdqNHhvWGtDamlBZTBteHJaQ2lUOXc3UE1nY19uQ2Z4RTVSNUtMOHQ4OHZVSG11b2tTSkxXTzhFMXQzanhZcUhBWi1XSkttM1BHRDFZWWJUS2tYSW5lVUhn?oc=5 · https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkFOLVRqNlR6dWdQSEsyTWJFdXQwaThPZUp1ZzlYeUpndm1IOWVUamZnR3p5TmVBR0dUbWZzTWZMOWhxaDdhb3o2aGlTY0FXYXFwLS1VZDBCYUJsRWhhZGtRS1FYelk3R3RqMEQ3SFNyclVTcnNfR1ptSGJoN010TjV0VnhHWk4tOVJrQkFXQmlWTFZGSHotQlJuSHhaTzJvTGgzckNVRkowUkQzZG1ITHB3?oc=5 · https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHl1ckk3U1VSSlh6QjJVVGdfaHVvR2lvQ215RnJaNDdob1B1YUFubUdyX0t6WS0yQ0h6ZkJDdWplSDkwZ05fbzBSSGNhU3BIQ2ZpU2dxRktJUktrS1JqTnlmbGRPaXNzTl92ajkzUU16Sm1ZcXV5QzZheDhYLTlFc0x0c3VXdnRtcldTQUZ5QjRRNGdWS2c?oc=5 · https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDlHUjVEZm80SjU2bngtUVBmd3dLaEVfWnc2d2xEdzhBY0w4X3JsZVZmel9tc1IxZEhmcVV5Zm9JRi1vdUw2NEdnR1NzV1lobnFvUE5Vd3RySF9aclJBTGQ5TnRxWXJEaHlZY2tXR3dnM3NiaV9mNlJIbG1vcGc5aFZqbTVZZTQ?oc=5 · https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5
-
-### 248. Computer Weekly 未公开名称Agentic AI系统
-
-- 来源标题：ASEAN AI adoption hits 40% as agents go live
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=ASEAN+AI+adoption+hits+40%25+as+agents+go+live)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：42/100；审核状态：needs_review
-- 发布者：Computer Weekly
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Computer Weekly公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10d5a1414f44b3846f38bdb19aee0f&url=https%3a%2f%2fwww.computerweekly.com%2fnews%2f366655633%2fASEAN-AI-adoption-hits-40-as-agents-go-live&c=11873751225387827225&mkt=en-us
-
-### 249. Nvidia Creates Compliance Chief, Chip Tracking
-
-- 来源标题：Nvidia Creates Compliance Chief, Rolls Out Chip Tracking as Jensen Huang Builds Firewall Ahead of Congress
-- 产品名称状态：明确产品名
-- 产品分类：风险合规与反欺诈
-- 客户类型：TO B。公开标题或摘要出现机构侧信号（compliance），暂判为TO B。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=%22Nvidia+Creates+Compliance+Chief%2C+Chip+Tracking%22+Nvidia+Creates+Compliance+Chief%2C)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M3 / product_launch
-- 相关度：40/100；审核状态：needs_review
-- 发布者：BigGo Finance
-- 摘要：该候选涉及风险与合规，被识别为产品发布，成熟度暂定M3。当前判断依据BigGo Finance公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于合规、反洗钱、欺诈或审计检查，辅助识别异常、整理证据并生成待人工复核的结果。
-- 预期作用与价值：预期降低重复审查工作量并缩短调查时间；不能据此认定系统可替代合规责任人。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qd2Y1Z2tVM0xEUDVvaHdaU0gwSFN5eDJJbm0wcVF1bHgycEZaY2xkSmZYWnFoLWRtZV9lNnJGaFFkOUN6R2R1dlFGejMwMjdpS0tTdFRaV0wxNUhreldsOG51Nm1ybTJEUlBiVlhPUTJrcHprUlE?oc=5
-
-### 250. Unite.AI 未公开名称AI产品
-
-- 来源标题：Deloitte déploie des ingénieurs formés à AWS pour moderniser les systèmes en vue de l’IA
-- 产品名称状态：名称未公开
-- 产品分类：其他金融场景
-- 客户类型：不公开。现有公开标题和摘要没有说明直接客户或使用者类型，标记为不公开。
-- Google 检索：[搜索该产品](https://www.google.com/search?q=Deloitte+d%C3%A9ploie+des+ing%C3%A9nieurs+form%C3%A9s+%C3%A0+AWS+pour+moderniser+les+syst%C3%A8mes+en+vue+de+l%E2%80%99IA)
-- 官方地址：暂未确认
-- 有效时间：2026-11-30（media_report，置信度 0.65）
-- 阶段/事件：M3 / customer_deployment
-- 相关度：22/100；审核状态：needs_review
-- 发布者：Unite.AI
-- 摘要：该候选涉及待确认金融场景，被识别为客户部署，成熟度暂定M3。当前判断依据Unite.AI公开的标题或短摘要；业务事件时间、产品能力和应用效果仍需原始来源核验。
-- 产品应用场景：用于金融业务中的信息分析或流程辅助；当前公开标题和摘要不足以确定更具体的使用环节。
-- 预期作用与价值：现有证据只能确认AI与金融业务有关，尚不能可靠判断实际效果或商业价值。
-- 创新判断：未证明有实质创新。现有公开标题和摘要未显示新的AI技术或明显不同的应用设计，先按常规AI功能发布处理，不为其补写创新故事。
-- 证据：https://news.google.com/rss/articles/CBMilgFBVV95cUxOdWJTa08xeHJoRGZBWnB3c1RPZ2FfajhTbFFfb2k1VW9FOTdWX1hoWGZ0RW5YYlYyU3BsLVhUQTF0bjNoTWJGbVUwejhkN255TjB4NG1STkxNclg3aGtPQ2lsSTJLNl85NEwzVkZxY1QwMk9YVU01M18xTmM0RjJQM0EzRWxmNG9DSTZOSzkxYUJuT0xqdUE?oc=5
+- 证据：https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0p5elBwNjBnU0pIU0dtZjdNSE5WbnRUTnZQZFRKa1FTUUFraVNGT3VUUEpURUswTG92YjA1cDBobzNYWVU3Qk1xRkJpVjY2eTlxWDRWSFM2a1hkemtjdG1rV1NvdExubFlleVI1MjQtNG9iTVRBeE9tZXRZT3JhWnVDTVppaHJ4TVgxSjRuQ2E?oc=5
