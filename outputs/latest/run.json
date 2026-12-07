@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-06T12:13:28.623918+00:00",
+  "generated_at": "2026-12-07T13:50:24.935418+00:00",
   "window": {
     "days": 30,
-    "start": "2026-11-07",
-    "end": "2026-12-06"
+    "start": "2026-11-08",
+    "end": "2026-12-07"
   },
   "time_policy": {
     "business_event_preferred": true,
@@ -12,33 +12,32 @@
     "warning": "Evidence publication time is not necessarily product release time."
   },
   "metrics": {
-    "raw_items": 3375,
-    "items_in_window": 3196,
-    "accepted_candidates": 402,
+    "raw_items": 3876,
+    "items_in_window": 3698,
+    "accepted_candidates": 435,
     "reported_candidates": 250,
-    "deduplicated_items": 201,
-    "below_threshold": 2593,
-    "source_success_rate": 83.3,
+    "deduplicated_items": 188,
+    "below_threshold": 3075,
+    "source_success_rate": 91.7,
     "sources_ok": 10,
-    "sources_partial": 0,
+    "sources_partial": 1,
     "sources_total": 12,
-    "watchlist_candidates": 135,
-    "new_candidates": 113,
+    "watchlist_candidates": 150,
+    "new_candidates": 140,
     "hot_candidates": 0
   },
   "source_health": [
     {
       "id": "bing-news-en",
       "status": "ok",
-      "items": 58,
+      "items": 59,
       "errors": []
     },
     {
       "id": "gdelt-news",
-      "status": "error",
-      "items": 0,
+      "status": "partial",
+      "items": 21,
       "errors": [
-        "bank artificial intelligence: HTTP Error 429: Too Many Requests",
         "fintech generative AI: HTTP Error 429: Too Many Requests",
         "insurance artificial intelligence: HTTP Error 429: Too Many Requests",
         "payments AI: HTTP Error 429: Too Many Requests",
@@ -49,49 +48,49 @@
     {
       "id": "github-repos",
       "status": "ok",
-      "items": 87,
+      "items": 88,
       "errors": []
     },
     {
       "id": "google-news-en",
       "status": "ok",
-      "items": 649,
+      "items": 673,
       "errors": []
     },
     {
       "id": "google-news-es",
       "status": "ok",
-      "items": 71,
+      "items": 76,
       "errors": []
     },
     {
       "id": "google-news-fr",
       "status": "ok",
-      "items": 98,
+      "items": 96,
       "errors": []
     },
     {
       "id": "google-news-ja",
       "status": "ok",
-      "items": 196,
+      "items": 193,
       "errors": []
     },
     {
       "id": "google-news-zh",
       "status": "ok",
-      "items": 215,
+      "items": 214,
       "errors": []
     },
     {
       "id": "hacker-news",
       "status": "ok",
-      "items": 1,
+      "items": 5,
       "errors": []
     },
     {
       "id": "official-mcp-registry",
       "status": "ok",
-      "items": 222,
+      "items": 221,
       "errors": []
     },
     {
@@ -105,35 +104,35 @@
     {
       "id": "watchlist-news",
       "status": "ok",
-      "items": 1778,
+      "items": 2230,
       "errors": []
     }
   ],
   "distributions": {
     "maturity": {
-      "M3": 197,
-      "M2": 36,
-      "M5": 14,
-      "M4": 3
+      "M4": 4,
+      "M5": 22,
+      "M2": 44,
+      "M3": 180
     },
     "event_type": {
-      "product_launch": 167,
-      "customer_deployment": 30,
-      "pilot": 8,
-      "commercial_agreement": 31,
-      "scale": 14
+      "commercial_agreement": 36,
+      "scale": 22,
+      "pilot": 12,
+      "product_launch": 156,
+      "customer_deployment": 24
     },
     "relevance": {
-      "90-100": 11,
-      "75-89": 59,
-      "60-74": 85,
-      "<60": 95
+      "90-100": 15,
+      "75-89": 48,
+      "60-74": 82,
+      "<60": 105
     },
     "innovation": {
-      "not_demonstrated": 218,
-      "substantive": 13,
-      "incremental": 10,
-      "application_design": 9
+      "not_demonstrated": 221,
+      "substantive": 9,
+      "application_design": 8,
+      "incremental": 12
     }
   }
 }
