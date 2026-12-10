@@ -1,8 +1,760 @@
 {
   "cases": {
-    "finai-4f671dc556fe": {
-      "first_seen": "2026-12-09",
+    "finai-0bd5dbb6f77a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-c463e3b60415": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-5fb28cadab9a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-6a1b3358d6f6": {
+      "first_seen": "2026-12-10",
       "evidence_count": 3
+    },
+    "finai-d9b73400ff4a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-2e8586cddfd9": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-cc85ccfc111b": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 4
+    },
+    "finai-2b39f45bbe1d": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-cdd92fbd3e3c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 4
+    },
+    "finai-d9f205772190": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-f5214f30944d": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 10
+    },
+    "finai-8766f5f93798": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-166b55d40825": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-ff9363db6588": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-f4fdccc142bf": {
+      "first_seen": "2026-10-22",
+      "evidence_count": 1
+    },
+    "finai-c6ac1982b5cb": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8ef0536f180c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-fca0cc771f1e": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-5f2921bd7f46": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-e5a4acca91fd": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ef896781fd55": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-982a62573a6e": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-e3843f3057a2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-abcfd433cff1": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
+    },
+    "finai-0c124962ecee": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-9fe5ebef4376": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-cd5f9398ad78": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-bf7155264ba8": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-cae24c7dca4e": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ca45421d142b": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-7cd55b180afc": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-6074b4f0d3be": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-99ba19fe50e2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-accd03fb62f6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8120f1191667": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-f03bcb59973b": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-a920abd28303": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-5249ff036222": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-cea16c00f836": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-9c425cc438b0": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-072be12a5b19": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-16b7d0bcf08f": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-59e0817db7cb": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-edea3b144d0c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-3d04cffff263": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-fb88888d5b55": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-0e35393fb3e5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-9e39955b1007": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-e283ca6a5f46": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-e90b14836ee0": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-2ca87e3ba247": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-78c0ad1e8c89": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-723fefe642d1": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-98fbb563a27b": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-0408700c7dbc": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-7de9ebaa5b55": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-d7b3084ba08a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-d21f45f14056": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-eacc0022ed90": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
+    },
+    "finai-c66975079a21": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-23333680bf9c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-50bfa3d2afd6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-24e30109e3f5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-323da8a1f761": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-54e6101cba0a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-047cf6a6b818": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-500dbd7496c6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-dfcd175a2e48": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-2fd9ad9548a8": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 5
+    },
+    "finai-d6511a4b670c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-1267c61b4663": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-21ab5bd57ee9": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 5
+    },
+    "finai-fce6b7747ec3": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-c5d54bfcec01": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-707460053cea": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-49cc699620bc": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-c314a69b57fe": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-4538159eafe6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-12c9940bb2b2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-399893d29655": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-8851f2be7b08": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-7ce5e9cc0212": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-5993417170b6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-06b3c9fb1af4": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-61042b464d53": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-2e961402091e": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-21d29080ee31": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-d9b743abcb86": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-9cd6197d3e66": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-16ff474ec34a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-1c337bc8e43d": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8b510d89377a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-152c2ac1d147": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-2fbf105fbd41": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ed8bf605beb3": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-03162e142cab": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-41030b9fb09e": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-0d5b774931f7": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-a997bba2bd10": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-f48056acecf1": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-e4f9dc1e1d33": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-eed35603acf3": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-df4fe11fdb38": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-2cf89ef23305": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-4e2e7ccf5806": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-b40b2f324dc2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-848417779b0b": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-df115bb5384d": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-64652a4d0b0c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-b7477eedbf65": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-41b1d11526f2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ed33b391f907": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-7d8f7eac0082": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-79c516975cb5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-d8bbbcbf4d01": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-241a360a5e92": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8b67b33c313a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-c58eda777589": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-af1d5a64e82e": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-cc9f17e23f02": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ab667c93f1c2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-5e2b061bc63f": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-217d778befb8": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-a6d6d7260465": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-b9dcf3799179": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-301833ae2911": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-7c8f490f5831": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-78566bf0e579": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-4c7a88c6dfb3": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-b4bd3ae10e2a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-f381f5c74edc": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-72a5b7c243b7": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-9d551d863f4d": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-eb86f7bb5ed4": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-e64856ffa332": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-324dde936ab5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-5db38eca1183": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-83fa100b9f9a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 3
+    },
+    "finai-5125019845cf": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-95f63a5bac23": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-37d2825ad546": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-628c7fde37b7": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8d932550fa99": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-14caaa83e105": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-64e9b680528c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-486208da19ae": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-76f8886b7265": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-d7ba41a44298": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-208501fa24c5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-f3e78109ada5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-bb26281d26ad": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-6cb3d16a63ed": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 4
+    },
+    "finai-a08eaac30371": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-3cfc1ef895b2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-24e8f46959a5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-05fb8aff0391": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ebfb8585aaa4": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-232d1896a4f2": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-bc635acc71b5": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-d8e2ed55c42c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-a7ea48be20cb": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-a05330e979b8": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-43c856212485": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-49c73871c647": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-3e084186c28a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 2
+    },
+    "finai-b2fcdbed6690": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-15ed6fce9755": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ec02cc506489": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-cb3e0a816cc8": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-9aadfd0fde30": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-021ef58a6e1a": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-b1830d62fd01": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-965c8a63e391": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-b70d58c27a87": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-cca35d7670a6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8b0ba8dd0014": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-c1248ccc9c70": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-8fd9773f5a2f": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-6b5941ef34d6": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-4fdaf4603d04": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-724960dc24c3": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-4804e198597c": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-864226c5cb55": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-2f18fc60f761": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-a93c238b3ce3": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-90678d6783ef": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-ec4cf88c7cbb": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-6b4614a44388": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
+    },
+    "finai-5d644e58aa37": {
+      "first_seen": "2026-12-10",
+      "evidence_count": 1
     },
     "finai-66aa70f1ed85": {
       "first_seen": "2026-10-23",
@@ -12,41 +764,17 @@
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-ca4f090ad274": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-8cdf55014660": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
     "finai-6963f63900ea": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-3f80e4781fd0": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 6
-    },
-    "finai-c1556a0b7e6b": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 3
-    },
-    "finai-a5a0d9ad16c1": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-049734169836": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-291674f35fb3": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
     "finai-5589f5cd23cb": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
+    },
+    "finai-99e5c4fab2fb": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 2
     },
     "finai-48711dc83239": {
       "first_seen": "2026-12-05",
@@ -64,97 +792,37 @@
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-5790a4b01ffd": {
+    "finai-917b7dd3a913": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-8d68bbb084fa": {
+    "finai-b1cb5e90d1d6": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-5645a9fb880a": {
+    "finai-ff4c87fcc83f": {
       "first_seen": "2026-12-09",
-      "evidence_count": 1
+      "evidence_count": 5
     },
-    "finai-3bc21ffaf731": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-abcfd433cff1": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-79144f69f1a6": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-b2de62a93192": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-0672a192060f": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-2f6cd5e7fb82": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-e3b8127ab338": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-84b1f9312ea4": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-2c49b8781a6a": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 8
-    },
-    "finai-b0e6ea772320": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 6
-    },
-    "finai-92004b63c7a6": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-82670f3dd181": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-0c6e2440d8e6": {
+    "finai-d7b32297362a": {
       "first_seen": "2026-12-09",
       "evidence_count": 2
     },
-    "finai-fe0ef2e40d28": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-1fd4486eace4": {
-      "first_seen": "2026-12-09",
+    "finai-d768b2d336d3": {
+      "first_seen": "2026-12-07",
       "evidence_count": 1
     },
-    "finai-d8924d359249": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-6d3ab60c2743": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-8b21b885faa3": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-8bceb32daeb6": {
-      "first_seen": "2026-12-09",
+    "finai-ab07bbf52703": {
+      "first_seen": "2026-11-24",
       "evidence_count": 1
     },
     "finai-06517b55be7a": {
       "first_seen": "2026-12-09",
       "evidence_count": 2
+    },
+    "finai-86f0e34105f9": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
     },
     "finai-a2ecddc3cd64": {
       "first_seen": "2026-12-09",
@@ -170,7 +838,7 @@
     },
     "finai-57e749bf7492": {
       "first_seen": "2026-12-09",
-      "evidence_count": 2
+      "evidence_count": 1
     },
     "finai-a96add8e0a29": {
       "first_seen": "2026-12-09",
@@ -178,77 +846,21 @@
     },
     "finai-a89005c3d4df": {
       "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-d4538ede0a8f": {
-      "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-25d1eeac9704": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-1f25efd25a88": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-17fef76eb6aa": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-282ecbcd7783": {
+    "finai-fee9a9474537": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
     "finai-52bf8375d9e2": {
       "first_seen": "2026-12-09",
-      "evidence_count": 3
-    },
-    "finai-10ff27707765": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-4718c761ee33": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-d5374354f8a6": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-e907580aa956": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-455aa20093a5": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-83946354316a": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-236e271e9810": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-eacc0022ed90": {
-      "first_seen": "2026-12-09",
       "evidence_count": 2
     },
-    "finai-204c6720c2d2": {
+    "finai-61bb650b2162": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-996ec345ea1e": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-4867f09b7161": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-3f9fcaaf86b3": {
+    "finai-7d80b48ab637": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
@@ -264,203 +876,55 @@
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
+    "finai-09b281c954e8": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
+    },
     "finai-bf33c85f0bca": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-ce05ebd28e64": {
+    "finai-2665702e546e": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-a8f5598b5521": {
+    "finai-2c27bb9f86b4": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-876a98db10ea": {
+    "finai-a228c2fa5da9": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-109a1849cfae": {
+    "finai-60a642d2be9c": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
+    },
+    "finai-7843fd3d77e2": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
+    },
+    "finai-79d795b98c0e": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 4
+    },
+    "finai-2330a287dec7": {
       "first_seen": "2026-12-09",
       "evidence_count": 2
     },
-    "finai-4d939e85f0ac": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-edbba1822694": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-fa909fd10158": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-ff9d2745caa2": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-189cb183d480": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-d21e4efd4147": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-6bf5a8f6fe2b": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-6ce6549f5fa0": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-7e78e028dacf": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-c7e4d6d86976": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-b5933499e075": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-dd781c68882d": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-efed3cbe27f7": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-9b1a36a4e4bd": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-59bebab4eac9": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-2c22636171d3": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-6dc2b38ab34d": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-498899ca4946": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-3b52b3027c86": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-5eaf4547546d": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-ecec6bff62a2": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-0ca04f03fd4e": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-be7963201add": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-ece8922b3841": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-098e6f679e29": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-b54d431d71ae": {
+    "finai-c5c7ecddf2e7": {
       "first_seen": "2026-12-09",
       "evidence_count": 5
     },
-    "finai-831cb7fdaf7f": {
+    "finai-94ac2514ec0c": {
       "first_seen": "2026-12-09",
       "evidence_count": 2
-    },
-    "finai-bcbf9c6c5c1b": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-8965738a1b4b": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-a3ee9e868097": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-91ba545ffcd7": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-c6bd115cd1fc": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-c5ff01ab5fbc": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-d74014c5a6aa": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-69868b90bc90": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-ddba858b2625": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-7916c8683d03": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-156ddd7f4b0d": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-aaab57e604bd": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-520b3437265b": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-394b8021093a": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-6c5bd11524c4": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-cb6ea072326f": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-f01981b0f042": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
     },
     "finai-88e49b3e625c": {
+      "first_seen": "2026-12-09",
+      "evidence_count": 1
+    },
+    "finai-2ac6bce861ae": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
@@ -468,147 +932,59 @@
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-cf251a1de1ab": {
+    "finai-1039ad32a84e": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-35a6ec4a5729": {
+    "finai-4d82611fa460": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-9656f837902f": {
+    "finai-5f7a63c79e45": {
       "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-04b491271a62": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-373a95936144": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 3
-    },
-    "finai-3e1f00bf23ed": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-ddddfe29e805": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-698c432d2ed1": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-a1c22518813d": {
+    "finai-edf840f37a88": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-2a95c7ce66e1": {
+    "finai-bf7176c8c6ac": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-779fe5d0087d": {
+    "finai-19c1b6375e60": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-f92ebe205a88": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-5d7ae5f470e4": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-445c3f707222": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-7a8f1d498e9a": {
+    "finai-148e3f9007d8": {
       "first_seen": "2026-12-09",
       "evidence_count": 2
     },
-    "finai-93979b76cbdc": {
+    "finai-0dd52faeb1e6": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-6c1afdf12000": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-97079078790a": {
+    "finai-2c1c49ab3bc6": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-3db5e90a70fa": {
+    "finai-c7927f3492d9": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-473a779f3dfa": {
+    "finai-e5d2ab4d2253": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-7427857cc1b2": {
+    "finai-ba79b45f5cc2": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-9ab2b2ea2d86": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-e0257a4ad69f": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-8f220f547576": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-9f528f97064d": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-9c151edf1730": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-511a2757fb68": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-5dbbe5f673ca": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-c30be51d6917": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-a47feafac8e1": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-bddc2a2252fe": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-bc405568968f": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-64e2dd2c6884": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-76d6a04157a1": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-9430fe7b4c70": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 2
-    },
-    "finai-4f4e18be1c40": {
+    "finai-9325b75b6741": {
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
@@ -616,32 +992,8 @@
       "first_seen": "2026-12-09",
       "evidence_count": 1
     },
-    "finai-3b8b69af7b56": {
+    "finai-d702a22f571d": {
       "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-f364237c64d1": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-381b954b834a": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-f0d4b3e56ce3": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-b40a5a5e1f2e": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-fee7756d4f36": {
-      "first_seen": "2026-12-09",
-      "evidence_count": 1
-    },
-    "finai-76a0eb1897cd": {
-      "first_seen": "2026-12-07",
       "evidence_count": 1
     },
     "finai-dcdebc8a0f9f": {
@@ -650,19 +1002,15 @@
     },
     "finai-a91f33bea1b7": {
       "first_seen": "2026-12-08",
-      "evidence_count": 2
+      "evidence_count": 1
     },
     "finai-955a0514cb3e": {
       "first_seen": "2026-12-08",
       "evidence_count": 1
     },
-    "finai-2020042e36c7": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 3
-    },
     "finai-6ae7414f2cbd": {
       "first_seen": "2026-12-08",
-      "evidence_count": 2
+      "evidence_count": 1
     },
     "finai-f0824f932631": {
       "first_seen": "2026-12-08",
@@ -672,25 +1020,17 @@
       "first_seen": "2026-12-08",
       "evidence_count": 1
     },
+    "finai-a4574dcf60bb": {
+      "first_seen": "2026-12-08",
+      "evidence_count": 2
+    },
     "finai-0b3f998915b1": {
       "first_seen": "2026-12-08",
       "evidence_count": 3
     },
-    "finai-1307f7fb3697": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
     "finai-aaad0e53c369": {
       "first_seen": "2026-12-08",
       "evidence_count": 1
-    },
-    "finai-5190980769fc": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-04005e1edd3d": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 3
     },
     "finai-76719da762ba": {
       "first_seen": "2026-12-08",
@@ -700,49 +1040,13 @@
       "first_seen": "2026-12-08",
       "evidence_count": 1
     },
-    "finai-eb4079495de7": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-262b93e4adad": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-d71d74f9fa58": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 5
-    },
-    "finai-d89095d4a5fe": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-0376b53c8b0d": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-c05ec6efed59": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-2faac5046051": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-34a847311a88": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-bc2021feb2c1": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-04c0c253835d": {
+    "finai-561dd132cb80": {
       "first_seen": "2026-12-08",
       "evidence_count": 1
     },
     "finai-e4425029bb4d": {
       "first_seen": "2026-12-08",
-      "evidence_count": 3
+      "evidence_count": 1
     },
     "finai-bd83d824ebf5": {
       "first_seen": "2026-12-08",
@@ -764,225 +1068,25 @@
       "first_seen": "2026-12-08",
       "evidence_count": 1
     },
-    "finai-844219549b77": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-db710086dc95": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-072fc6020af0": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-d759b98aa6bf": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-c818feadd2b9": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-350726401c77": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-8740b0acf226": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-7edb89a52e0c": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-deaf8b871367": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
     "finai-75a91f60d721": {
       "first_seen": "2026-12-08",
       "evidence_count": 1
     },
-    "finai-f6655a72513f": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-48a3c10faa18": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-ed80e60feec4": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-2d13dcdbbb5f": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-60c500ccd6ae": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 3
-    },
-    "finai-78af3143aba2": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-b3892472cf97": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-3042d06695fa": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-83131efa22fd": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-9d889850bac3": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-b7d46363da30": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-13d958e6ff18": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-c054e0dfd782": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-c60b22f3a33a": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 2
-    },
-    "finai-04a1e9bf5a2c": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 3
-    },
-    "finai-d8ca53766749": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 3
-    },
-    "finai-967fdf562ddd": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 4
-    },
     "finai-4c84951f3cfb": {
       "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-971392715c39": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-19af4094e070": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-d62a6be1e6ea": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-e06d6e27fb68": {
       "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-016c27127b6a": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-c0f2e0762521": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-290982177a16": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-0f50f361bda4": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-efdfc2827410": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-b0422920f13c": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-4ccee14c171c": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-e38607e37662": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-80e8ab1f240e": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-3782909ba6dc": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-3feeb1224226": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-ff31391d88f9": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-3cefc82a66a1": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-0b1e49d0e744": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-6fc68f7f62c0": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-a41c783caab8": {
-      "first_seen": "2026-12-08",
-      "evidence_count": 1
-    },
-    "finai-d0158ac11de0": {
-      "first_seen": "2026-12-07",
       "evidence_count": 1
     },
     "finai-a0d7ee499c54": {
       "first_seen": "2026-12-07",
       "evidence_count": 1
     },
-    "finai-123e7dcb8040": {
-      "first_seen": "2026-12-07",
-      "evidence_count": 5
-    },
-    "finai-e5d5e7eb53e8": {
-      "first_seen": "2026-12-07",
-      "evidence_count": 1
-    },
     "finai-ec73b22105f9": {
       "first_seen": "2026-12-07",
       "evidence_count": 4
-    },
-    "finai-8de4d5082583": {
-      "first_seen": "2026-12-07",
-      "evidence_count": 1
-    },
-    "finai-89d0c569b435": {
-      "first_seen": "2026-12-07",
-      "evidence_count": 1
     },
     "finai-b63ac41ad9cf": {
       "first_seen": "2026-12-07",
@@ -1012,10 +1116,6 @@
       "first_seen": "2026-10-26",
       "evidence_count": 1
     },
-    "finai-d768b2d336d3": {
-      "first_seen": "2026-12-07",
-      "evidence_count": 1
-    },
     "finai-9293008d35e0": {
       "first_seen": "2026-12-07",
       "evidence_count": 1
@@ -1024,11 +1124,11 @@
       "first_seen": "2026-12-07",
       "evidence_count": 1
     },
-    "finai-a994e2cca9a6": {
+    "finai-1ac4684c96f5": {
       "first_seen": "2026-12-07",
-      "evidence_count": 1
+      "evidence_count": 3
     },
-    "finai-8f585f8197a7": {
+    "finai-a994e2cca9a6": {
       "first_seen": "2026-12-07",
       "evidence_count": 1
     },
@@ -1072,10 +1172,6 @@
       "first_seen": "2026-12-05",
       "evidence_count": 1
     },
-    "finai-252625f9362f": {
-      "first_seen": "2026-12-05",
-      "evidence_count": 1
-    },
     "finai-da8f5b63393c": {
       "first_seen": "2026-12-05",
       "evidence_count": 1
@@ -1084,21 +1180,9 @@
       "first_seen": "2026-12-05",
       "evidence_count": 1
     },
-    "finai-1ff3247624a1": {
-      "first_seen": "2026-12-04",
-      "evidence_count": 1
-    },
-    "finai-a288b70c2d91": {
-      "first_seen": "2026-12-04",
-      "evidence_count": 1
-    },
     "finai-6ce171f00a09": {
       "first_seen": "2026-12-04",
       "evidence_count": 1
-    },
-    "finai-a7368fa7e157": {
-      "first_seen": "2026-12-04",
-      "evidence_count": 2
     },
     "finai-79b42bc6cec1": {
       "first_seen": "2026-11-07",
@@ -1122,27 +1206,15 @@
     },
     "finai-43af0ab441be": {
       "first_seen": "2026-12-04",
-      "evidence_count": 2
+      "evidence_count": 1
     },
     "finai-474d011affc4": {
       "first_seen": "2026-12-04",
       "evidence_count": 1
     },
-    "finai-cefdf6667ffa": {
+    "finai-7e87f8d5c71f": {
       "first_seen": "2026-12-04",
-      "evidence_count": 1
-    },
-    "finai-196ea4f6c3a9": {
-      "first_seen": "2026-12-04",
-      "evidence_count": 1
-    },
-    "finai-f7f9bd8c0d51": {
-      "first_seen": "2026-12-04",
-      "evidence_count": 1
-    },
-    "finai-5d203cedcdb7": {
-      "first_seen": "2026-12-02",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-66e3c40861d0": {
       "first_seen": "2026-12-02",
@@ -1164,16 +1236,8 @@
       "first_seen": "2026-12-03",
       "evidence_count": 1
     },
-    "finai-40ed0bfa7dd9": {
-      "first_seen": "2026-11-30",
-      "evidence_count": 1
-    },
     "finai-0eea3d718ec8": {
       "first_seen": "2026-11-24",
-      "evidence_count": 1
-    },
-    "finai-9d31f1764245": {
-      "first_seen": "2026-12-03",
       "evidence_count": 1
     },
     "finai-204835da4548": {
@@ -1185,10 +1249,6 @@
       "evidence_count": 1
     },
     "finai-675629aa3685": {
-      "first_seen": "2026-12-03",
-      "evidence_count": 1
-    },
-    "finai-839e166a432f": {
       "first_seen": "2026-12-03",
       "evidence_count": 1
     },
@@ -1216,17 +1276,13 @@
       "first_seen": "2026-12-02",
       "evidence_count": 2
     },
-    "finai-d34f2b2e39c0": {
-      "first_seen": "2026-12-02",
-      "evidence_count": 1
-    },
     "finai-6e3c798aa358": {
       "first_seen": "2026-12-02",
       "evidence_count": 1
     },
     "finai-23f9aeabd54e": {
       "first_seen": "2026-12-02",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-c1618fe24c86": {
       "first_seen": "2026-12-02",
@@ -1240,9 +1296,9 @@
       "first_seen": "2026-12-02",
       "evidence_count": 1
     },
-    "finai-0e9e74cadfc6": {
+    "finai-5f10f1dc075e": {
       "first_seen": "2026-12-01",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-eb4828d8b305": {
       "first_seen": "2026-12-01",
@@ -1254,7 +1310,7 @@
     },
     "finai-3629a7a8278f": {
       "first_seen": "2026-12-01",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-7ee3c953f83b": {
       "first_seen": "2026-12-01",
@@ -1272,19 +1328,11 @@
       "first_seen": "2026-11-30",
       "evidence_count": 1
     },
-    "finai-3752a2dd1d65": {
-      "first_seen": "2026-11-30",
-      "evidence_count": 1
-    },
-    "finai-666bcf41d9e4": {
+    "finai-0eb0e31c2050": {
       "first_seen": "2026-11-30",
       "evidence_count": 1
     },
     "finai-59a21e036116": {
-      "first_seen": "2026-11-30",
-      "evidence_count": 1
-    },
-    "finai-0eb0e31c2050": {
       "first_seen": "2026-11-30",
       "evidence_count": 1
     },
@@ -1296,20 +1344,16 @@
       "first_seen": "2026-11-30",
       "evidence_count": 2
     },
-    "finai-2ca41f3fe974": {
+    "finai-5e4ea54951db": {
       "first_seen": "2026-11-30",
       "evidence_count": 1
     },
-    "finai-5e4ea54951db": {
+    "finai-9f3d0391c056": {
       "first_seen": "2026-11-30",
       "evidence_count": 1
     },
     "finai-c150b996a2c1": {
       "first_seen": "2026-11-29",
-      "evidence_count": 1
-    },
-    "finai-f4fdccc142bf": {
-      "first_seen": "2026-10-22",
       "evidence_count": 1
     },
     "finai-f54455f67ab1": {
@@ -1336,10 +1380,6 @@
       "first_seen": "2026-11-28",
       "evidence_count": 1
     },
-    "finai-abcfbaac48d8": {
-      "first_seen": "2026-11-15",
-      "evidence_count": 1
-    },
     "finai-2705cec8935d": {
       "first_seen": "2026-11-28",
       "evidence_count": 1
@@ -1364,10 +1404,6 @@
       "first_seen": "2026-11-27",
       "evidence_count": 1
     },
-    "finai-7b924d4958a1": {
-      "first_seen": "2026-11-27",
-      "evidence_count": 1
-    },
     "finai-ef064d618ed5": {
       "first_seen": "2026-11-27",
       "evidence_count": 1
@@ -1380,11 +1416,23 @@
       "first_seen": "2026-11-26",
       "evidence_count": 1
     },
+    "finai-516d64ec5492": {
+      "first_seen": "2026-11-26",
+      "evidence_count": 1
+    },
     "finai-005089ca2e71": {
       "first_seen": "2026-11-26",
       "evidence_count": 1
     },
     "finai-a92c5fb4fadb": {
+      "first_seen": "2026-11-26",
+      "evidence_count": 1
+    },
+    "finai-bc607b8f10de": {
+      "first_seen": "2026-11-26",
+      "evidence_count": 1
+    },
+    "finai-6ca334f65b67": {
       "first_seen": "2026-11-26",
       "evidence_count": 1
     },
@@ -1414,15 +1462,15 @@
     },
     "finai-f18bb2b433a3": {
       "first_seen": "2026-11-24",
-      "evidence_count": 1
+      "evidence_count": 2
     },
-    "finai-71788490b047": {
+    "finai-ef6d324d0534": {
       "first_seen": "2026-11-24",
-      "evidence_count": 1
+      "evidence_count": 2
     },
-    "finai-d01b44f1e465": {
+    "finai-1a84ba9ced9c": {
       "first_seen": "2026-11-24",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-a6b4841e1ceb": {
       "first_seen": "2026-11-24",
@@ -1440,19 +1488,27 @@
       "first_seen": "2026-11-24",
       "evidence_count": 1
     },
-    "finai-ab07bbf52703": {
-      "first_seen": "2026-11-24",
-      "evidence_count": 1
-    },
-    "finai-481ade89f5f6": {
+    "finai-dd157982d1fc": {
       "first_seen": "2026-11-24",
       "evidence_count": 2
+    },
+    "finai-ae29f934a5ef": {
+      "first_seen": "2026-11-24",
+      "evidence_count": 1
     },
     "finai-906e03eedb11": {
       "first_seen": "2026-11-24",
       "evidence_count": 1
     },
+    "finai-77cadb6644d7": {
+      "first_seen": "2026-11-24",
+      "evidence_count": 1
+    },
     "finai-e093277ab9fb": {
+      "first_seen": "2026-11-24",
+      "evidence_count": 1
+    },
+    "finai-8689e24499f5": {
       "first_seen": "2026-11-24",
       "evidence_count": 1
     },
@@ -1462,7 +1518,7 @@
     },
     "finai-77cb6d170e75": {
       "first_seen": "2026-11-23",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-36c3bc864e04": {
       "first_seen": "2026-11-23",
@@ -1477,6 +1533,14 @@
       "evidence_count": 1
     },
     "finai-eb7bc546aeb9": {
+      "first_seen": "2026-11-23",
+      "evidence_count": 1
+    },
+    "finai-ada0f1d750ec": {
+      "first_seen": "2026-11-23",
+      "evidence_count": 1
+    },
+    "finai-b577831608cd": {
       "first_seen": "2026-11-23",
       "evidence_count": 1
     },
@@ -1518,7 +1582,7 @@
     },
     "finai-dd8f248efbc2": {
       "first_seen": "2026-11-22",
-      "evidence_count": 2
+      "evidence_count": 3
     },
     "finai-5e89e0b19bf4": {
       "first_seen": "2026-11-21",
@@ -1536,20 +1600,12 @@
       "first_seen": "2026-11-20",
       "evidence_count": 1
     },
-    "finai-89548b7040d1": {
-      "first_seen": "2026-11-20",
-      "evidence_count": 1
-    },
     "finai-d23c28d1bdc2": {
       "first_seen": "2026-11-20",
       "evidence_count": 2
     },
     "finai-487087e685b6": {
       "first_seen": "2026-11-18",
-      "evidence_count": 1
-    },
-    "finai-7c64243613ef": {
-      "first_seen": "2026-11-20",
       "evidence_count": 1
     },
     "finai-5e225261a04e": {
@@ -1568,15 +1624,7 @@
       "first_seen": "2026-11-20",
       "evidence_count": 1
     },
-    "finai-3b79939b8a97": {
-      "first_seen": "2026-11-20",
-      "evidence_count": 1
-    },
     "finai-6ce073698e53": {
-      "first_seen": "2026-11-20",
-      "evidence_count": 1
-    },
-    "finai-06bf7b7bb8d0": {
       "first_seen": "2026-11-20",
       "evidence_count": 1
     },
@@ -1604,10 +1652,6 @@
       "first_seen": "2026-11-19",
       "evidence_count": 1
     },
-    "finai-b9e51d312390": {
-      "first_seen": "2026-11-19",
-      "evidence_count": 1
-    },
     "finai-161925134417": {
       "first_seen": "2026-11-19",
       "evidence_count": 1
@@ -1617,10 +1661,6 @@
       "evidence_count": 1
     },
     "finai-41f1a77566af": {
-      "first_seen": "2026-11-19",
-      "evidence_count": 1
-    },
-    "finai-d86539cd04d7": {
       "first_seen": "2026-11-19",
       "evidence_count": 1
     },
@@ -1634,21 +1674,21 @@
     },
     "finai-98472186dc31": {
       "first_seen": "2026-11-19",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-4399c5997115": {
       "first_seen": "2026-11-19",
       "evidence_count": 1
-    },
-    "finai-069259ed01a4": {
-      "first_seen": "2026-11-18",
-      "evidence_count": 2
     },
     "finai-73da9e3d728c": {
       "first_seen": "2026-11-18",
       "evidence_count": 2
     },
     "finai-4e35a7762537": {
+      "first_seen": "2026-11-18",
+      "evidence_count": 1
+    },
+    "finai-069259ed01a4": {
       "first_seen": "2026-11-18",
       "evidence_count": 1
     },
@@ -1674,7 +1714,7 @@
     },
     "finai-191574cd3bae": {
       "first_seen": "2026-11-18",
-      "evidence_count": 2
+      "evidence_count": 1
     },
     "finai-abd076f58e1d": {
       "first_seen": "2026-11-18",
@@ -1690,7 +1730,7 @@
     },
     "finai-3f7e47bf2c44": {
       "first_seen": "2026-11-18",
-      "evidence_count": 2
+      "evidence_count": 3
     },
     "finai-1ef9c02b2d6b": {
       "first_seen": "2026-11-18",
@@ -1708,11 +1748,11 @@
       "first_seen": "2026-11-18",
       "evidence_count": 2
     },
-    "finai-7dedae5e2d5d": {
+    "finai-1254128d85f9": {
       "first_seen": "2026-11-18",
       "evidence_count": 1
     },
-    "finai-1254128d85f9": {
+    "finai-7dedae5e2d5d": {
       "first_seen": "2026-11-18",
       "evidence_count": 1
     },
@@ -1721,10 +1761,6 @@
       "evidence_count": 1
     },
     "finai-5f9223a3d51c": {
-      "first_seen": "2026-11-18",
-      "evidence_count": 1
-    },
-    "finai-c03c722fa4d8": {
       "first_seen": "2026-11-18",
       "evidence_count": 1
     },
@@ -1750,17 +1786,13 @@
     },
     "finai-21851cd947b8": {
       "first_seen": "2026-11-17",
-      "evidence_count": 4
+      "evidence_count": 3
     },
     "finai-ebdac15687ba": {
       "first_seen": "2026-11-17",
       "evidence_count": 1
     },
     "finai-3fbcc312b45b": {
-      "first_seen": "2026-11-17",
-      "evidence_count": 1
-    },
-    "finai-0a6640081f80": {
       "first_seen": "2026-11-17",
       "evidence_count": 1
     },
@@ -1783,6 +1815,10 @@
     "finai-715da0f3825d": {
       "first_seen": "2026-11-17",
       "evidence_count": 1
+    },
+    "finai-6d9890a6984c": {
+      "first_seen": "2026-11-17",
+      "evidence_count": 2
     },
     "finai-a2e281ac33ec": {
       "first_seen": "2026-11-17",
@@ -1818,7 +1854,7 @@
     },
     "finai-69b08af19c43": {
       "first_seen": "2026-11-16",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-bf6f8ae4f255": {
       "first_seen": "2026-11-16",
@@ -1852,11 +1888,7 @@
       "first_seen": "2026-11-16",
       "evidence_count": 1
     },
-    "finai-e87a82fa10b3": {
-      "first_seen": "2026-11-16",
-      "evidence_count": 1
-    },
-    "finai-d5ef66b4523f": {
+    "finai-dd52dcf68694": {
       "first_seen": "2026-11-16",
       "evidence_count": 1
     },
@@ -1866,7 +1898,7 @@
     },
     "finai-a28197783303": {
       "first_seen": "2026-11-16",
-      "evidence_count": 5
+      "evidence_count": 3
     },
     "finai-16a404ead34f": {
       "first_seen": "2026-11-16",
@@ -1884,9 +1916,9 @@
       "first_seen": "2026-11-15",
       "evidence_count": 2
     },
-    "finai-33f06dcf07c6": {
+    "finai-a3627e2bd681": {
       "first_seen": "2026-11-14",
-      "evidence_count": 2
+      "evidence_count": 1
     },
     "finai-5206cd61080c": {
       "first_seen": "2026-11-14",
@@ -1904,9 +1936,13 @@
       "first_seen": "2026-11-13",
       "evidence_count": 2
     },
+    "finai-65e0ec6c9bb9": {
+      "first_seen": "2026-11-13",
+      "evidence_count": 1
+    },
     "finai-a3f3cd478a07": {
       "first_seen": "2026-11-13",
-      "evidence_count": 17
+      "evidence_count": 21
     },
     "finai-2eb67701f006": {
       "first_seen": "2026-11-13",
@@ -1920,21 +1956,17 @@
       "first_seen": "2026-11-13",
       "evidence_count": 1
     },
-    "finai-0d1b2c309800": {
-      "first_seen": "2026-11-13",
-      "evidence_count": 1
-    },
     "finai-b9f568b77094": {
-      "first_seen": "2026-11-13",
-      "evidence_count": 1
-    },
-    "finai-ec7a5e4784f2": {
       "first_seen": "2026-11-13",
       "evidence_count": 1
     },
     "finai-2a788f5b785b": {
       "first_seen": "2026-11-13",
       "evidence_count": 2
+    },
+    "finai-d4372b719072": {
+      "first_seen": "2026-11-13",
+      "evidence_count": 1
     },
     "finai-a74630201a86": {
       "first_seen": "2026-11-13",
@@ -1952,27 +1984,19 @@
       "first_seen": "2026-11-12",
       "evidence_count": 3
     },
-    "finai-72629bb241ed": {
-      "first_seen": "2026-11-12",
-      "evidence_count": 1
-    },
     "finai-11ec7b13d790": {
       "first_seen": "2026-11-12",
       "evidence_count": 1
     },
-    "finai-a44c7f9485a5": {
+    "finai-982e02161238": {
       "first_seen": "2026-11-12",
-      "evidence_count": 1
+      "evidence_count": 2
     },
     "finai-3709a65b595c": {
       "first_seen": "2026-11-10",
       "evidence_count": 1
     },
     "finai-19a26cfbab14": {
-      "first_seen": "2026-11-12",
-      "evidence_count": 1
-    },
-    "finai-86b9700eb33c": {
       "first_seen": "2026-11-12",
       "evidence_count": 1
     },
@@ -1984,17 +2008,13 @@
       "first_seen": "2026-11-12",
       "evidence_count": 1
     },
-    "finai-9f78d00dd650": {
-      "first_seen": "2026-11-12",
-      "evidence_count": 1
-    },
-    "finai-eb249d0c5620": {
-      "first_seen": "2026-11-12",
-      "evidence_count": 1
-    },
     "finai-99b43b5a2f06": {
       "first_seen": "2026-11-11",
       "evidence_count": 4
+    },
+    "finai-95f4c9880fdf": {
+      "first_seen": "2026-11-11",
+      "evidence_count": 2
     },
     "finai-bfef286db653": {
       "first_seen": "2026-11-11",
@@ -2024,73 +2044,25 @@
       "first_seen": "2026-11-11",
       "evidence_count": 1
     },
-    "finai-12dc82d21500": {
-      "first_seen": "2026-11-11",
-      "evidence_count": 1
-    },
-    "finai-dd52dcf68694": {
-      "first_seen": "2026-11-16",
-      "evidence_count": 2
-    },
-    "finai-3bbd7e712f6e": {
-      "first_seen": "2026-11-11",
-      "evidence_count": 1
-    },
-    "finai-a5e9bc7a4cb9": {
-      "first_seen": "2026-10-31",
-      "evidence_count": 4
-    },
-    "finai-c9d95a3610cf": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 1
-    },
-    "finai-68bdda5a9d4a": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 1
-    },
-    "finai-11e3988ad4f1": {
-      "first_seen": "2026-11-06",
-      "evidence_count": 2
-    },
-    "finai-12374f2b1271": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 1
-    },
-    "finai-dbed76fa965e": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 1
-    },
-    "finai-d846b5ff9919": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 2
-    },
-    "finai-9d4b20083581": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 1
-    },
-    "finai-06751ff416d2": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 1
-    },
     "finai-356589b87318": {
       "first_seen": "2026-11-10",
       "evidence_count": 1
     },
-    "finai-8e8508f5ff87": {
-      "first_seen": "2026-11-10",
+    "finai-12dc82d21500": {
+      "first_seen": "2026-11-11",
       "evidence_count": 1
     },
-    "finai-f890e985bd8c": {
-      "first_seen": "2026-11-10",
+    "finai-bdc2ccfebf04": {
+      "first_seen": "2026-11-11",
       "evidence_count": 1
     },
-    "finai-42d0741f9cd5": {
-      "first_seen": "2026-11-10",
+    "finai-4354aade550b": {
+      "first_seen": "2026-11-11",
       "evidence_count": 1
     },
-    "finai-84c4e1646312": {
-      "first_seen": "2026-11-10",
-      "evidence_count": 2
+    "finai-3bbd7e712f6e": {
+      "first_seen": "2026-11-11",
+      "evidence_count": 1
     }
   }
 }
