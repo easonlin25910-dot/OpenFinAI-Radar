@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T18:34:58.263015+00:00",
+  "generated_at": "2026-12-11T19:51:49.804612+00:00",
   "window": {
     "days": 30,
-    "start": "2026-11-11",
-    "end": "2026-12-10"
+    "start": "2026-11-12",
+    "end": "2026-12-11"
   },
   "time_policy": {
     "business_event_preferred": true,
@@ -12,77 +12,72 @@
     "warning": "Evidence publication time is not necessarily product release time."
   },
   "metrics": {
-    "raw_items": 4308,
-    "items_in_window": 4127,
-    "accepted_candidates": 516,
+    "raw_items": 4343,
+    "items_in_window": 4163,
+    "accepted_candidates": 511,
     "reported_candidates": 250,
-    "deduplicated_items": 261,
-    "below_threshold": 3350,
+    "deduplicated_items": 231,
+    "below_threshold": 3421,
     "source_success_rate": 83.3,
-    "sources_ok": 8,
-    "sources_partial": 2,
+    "sources_ok": 10,
+    "sources_partial": 0,
     "sources_total": 12,
-    "watchlist_candidates": 215,
-    "new_candidates": 220,
+    "watchlist_candidates": 199,
+    "new_candidates": 224,
     "hot_candidates": 0
   },
   "source_health": [
     {
       "id": "bing-news-en",
       "status": "ok",
-      "items": 59,
+      "items": 63,
       "errors": []
     },
     {
       "id": "gdelt-news",
-      "status": "partial",
-      "items": 75,
+      "status": "error",
+      "items": 0,
       "errors": [
         "fintech generative AI: Expecting value: line 1 column 1 (char 0)",
-        "payments AI: HTTP Error 429: Too Many Requests",
+        "insurance artificial intelligence: HTTP Error 429: Too Many Requests",
+        "payments AI: Expecting value: line 1 column 1 (char 0)",
         "lending AI: HTTP Error 429: Too Many Requests"
       ]
     },
     {
       "id": "github-repos",
-      "status": "error",
-      "items": 0,
-      "errors": [
-        "fintech ai: HTTP Error 403: rate limit exceeded",
-        "finance llm: HTTP Error 403: rate limit exceeded",
-        "trading ai: HTTP Error 403: rate limit exceeded",
-        "banking ai: HTTP Error 403: rate limit exceeded",
-        "payments ai: HTTP Error 403: rate limit exceeded"
-      ]
+      "status": "ok",
+      "items": 102,
+      "errors": []
     },
     {
       "id": "google-news-en",
       "status": "ok",
-      "items": 661,
+      "items": 668,
       "errors": []
     },
     {
       "id": "google-news-es",
       "status": "ok",
-      "items": 78,
+      "items": 76,
       "errors": []
     },
     {
       "id": "google-news-fr",
       "status": "ok",
-      "items": 95,
+      "items": 94,
       "errors": []
     },
     {
       "id": "google-news-ja",
       "status": "ok",
-      "items": 151,
+      "items": 163,
       "errors": []
     },
     {
       "id": "google-news-zh",
       "status": "ok",
-      "items": 224,
+      "items": 215,
       "errors": []
     },
     {
@@ -94,7 +89,7 @@
     {
       "id": "official-mcp-registry",
       "status": "ok",
-      "items": 218,
+      "items": 217,
       "errors": []
     },
     {
@@ -107,37 +102,36 @@
     },
     {
       "id": "watchlist-news",
-      "status": "partial",
-      "items": 2740,
-      "errors": [
-        "Wise: HTTP Error 429: Too Many Requests"
-      ]
+      "status": "ok",
+      "items": 2738,
+      "errors": []
     }
   ],
   "distributions": {
     "maturity": {
       "M3": 151,
-      "M5": 43,
-      "M2": 56
+      "M2": 64,
+      "M5": 34,
+      "M4": 1
     },
     "event_type": {
-      "product_launch": 124,
-      "scale": 43,
-      "customer_deployment": 27,
-      "commercial_agreement": 42,
-      "pilot": 14
+      "product_launch": 122,
+      "commercial_agreement": 49,
+      "pilot": 16,
+      "customer_deployment": 29,
+      "scale": 34
     },
     "relevance": {
-      "90-100": 5,
-      "75-89": 23,
-      "60-74": 57,
-      "<60": 165
+      "90-100": 17,
+      "75-89": 25,
+      "60-74": 63,
+      "<60": 145
     },
     "innovation": {
-      "not_demonstrated": 231,
-      "incremental": 12,
-      "application_design": 4,
-      "substantive": 3
+      "substantive": 10,
+      "incremental": 14,
+      "not_demonstrated": 220,
+      "application_design": 6
     }
   }
 }
