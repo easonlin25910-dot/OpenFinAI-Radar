@@ -1,18 +1,12 @@
 {
   "nodes": [
     {
-      "id": "finai-35914554ef2b",
+      "id": "finai-b7df13aa3da0",
       "type": "case",
-      "label": "Hellboys87 未公开名称AI产品",
-      "heat": 48,
+      "label": "Rahonam 未公开名称AI产品",
+      "heat": 24,
       "relevance": 100,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Circle",
-      "type": "entity",
-      "label": "Circle",
-      "region": "US"
+      "is_watchlist": false
     },
     {
       "id": "source:github-repos",
@@ -21,91 +15,25 @@
       "channel": "code"
     },
     {
-      "id": "finai-00e862face5b",
+      "id": "finai-b190d937bd6f",
       "type": "case",
-      "label": "DjiwaTsakit 未公开名称AI产品",
-      "heat": 34,
-      "relevance": 100,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-5125f6d0d5f0",
-      "type": "case",
-      "label": "pmittal1803 未公开名称AI产品",
+      "label": "S1dSharma04 未公开名称AI产品",
       "heat": 24,
       "relevance": 98,
       "is_watchlist": false
     },
     {
-      "id": "finai-354956fcf70d",
+      "id": "finai-4a67547a9f96",
       "type": "case",
-      "label": "Zawya 未公开名称AI产品",
+      "label": "3News 未公开名称AI产品",
       "heat": 36,
-      "relevance": 82,
+      "relevance": 94,
       "is_watchlist": true
     },
     {
-      "id": "entity:NVIDIA",
+      "id": "entity:Visa",
       "type": "entity",
-      "label": "NVIDIA",
-      "region": "US"
-    },
-    {
-      "id": "source:google-news-en",
-      "type": "source",
-      "label": "google-news-en",
-      "channel": "news"
-    },
-    {
-      "id": "finai-b1c3042a14b4",
-      "type": "case",
-      "label": "Bangzo1708 未公开名称AI产品",
-      "heat": 34,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-ec53766857d0",
-      "type": "case",
-      "label": "reksi77 未公开名称AI产品",
-      "heat": 34,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Ledger",
-      "type": "entity",
-      "label": "Ledger",
-      "region": "FR"
-    },
-    {
-      "id": "finai-f40fffab14a3",
-      "type": "case",
-      "label": "Charlotte-973 未公开名称AI产品",
-      "heat": 34,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-a7889a17ff31",
-      "type": "case",
-      "label": "aistackex 未公开名称Agentic AI系统",
-      "heat": 24,
-      "relevance": 80,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-7eae09ba7473",
-      "type": "case",
-      "label": "TechAfrica News 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Mastercard",
-      "type": "entity",
-      "label": "Mastercard",
+      "label": "Visa",
       "region": "US"
     },
     {
@@ -115,71 +43,57 @@
       "channel": "news"
     },
     {
-      "id": "finai-11bc4f3016ee",
+      "id": "finai-90a2ad79cf5c",
       "type": "case",
-      "label": "Lentra Ambitious AI Roadmap For Banks",
-      "heat": 28,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-baa06f8ff79b",
-      "type": "case",
-      "label": "trangiabao4474-glitch 未公开名称AI产品",
-      "heat": 24,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-3596757dc3df",
-      "type": "case",
-      "label": "priiyanshuraj 未公开名称AI产品",
-      "heat": 24,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-9eb4664e83e9",
-      "type": "case",
-      "label": "Muheet3436 未公开名称AI产品",
-      "heat": 24,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-e15d2c221908",
-      "type": "case",
-      "label": "Stocktwits 未公开名称AI产品",
+      "label": "wenwijaya 未公开名称AI产品",
       "heat": 36,
-      "relevance": 78,
+      "relevance": 80,
       "is_watchlist": true
     },
     {
-      "id": "entity:JPMorgan Chase",
+      "id": "entity:Circle",
       "type": "entity",
-      "label": "JPMorgan Chase",
+      "label": "Circle",
       "region": "US"
     },
     {
-      "id": "finai-c9bb186bcbe6",
+      "id": "finai-d73be8eaf42a",
       "type": "case",
-      "label": "Brazil's Vivo AI Agent Hub in Google enterprise offer",
-      "heat": 36,
-      "relevance": 62,
+      "label": "rayhelsabo954-glitch 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 80,
       "is_watchlist": true
     },
     {
-      "id": "entity:Google",
-      "type": "entity",
-      "label": "Google",
-      "region": "US"
+      "id": "finai-87ab80ead5a9",
+      "type": "case",
+      "label": "baymux 未公开名称AI产品",
+      "heat": 24,
+      "relevance": 80,
+      "is_watchlist": false
     },
     {
-      "id": "finai-9f295670c42a",
+      "id": "finai-b53e48fe9d94",
       "type": "case",
-      "label": "Express Computer 未公开名称Agentic AI系统",
+      "label": "rapid-falcon-16-9117 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 80,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-cf09db98bf0d",
+      "type": "case",
+      "label": "paridhi2810-hue 未公开名称AI产品",
+      "heat": 24,
+      "relevance": 78,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-7607f44441c3",
+      "type": "case",
+      "label": "Elets eGov 未公开名称AI产品",
       "heat": 36,
-      "relevance": 62,
+      "relevance": 64,
       "is_watchlist": true
     },
     {
@@ -189,49 +103,11 @@
       "region": "US"
     },
     {
-      "id": "finai-2cc830f8743e",
+      "id": "finai-6505e91a8b07",
       "type": "case",
-      "label": "移动支付网 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "source:google-news-zh",
-      "type": "source",
-      "label": "google-news-zh",
-      "channel": "news"
-    },
-    {
-      "id": "finai-6e7c675a2172",
-      "type": "case",
-      "label": "证券之星 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-d437cbd7a02a",
-      "type": "case",
-      "label": "Livemint 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-eb033cb447c1",
-      "type": "case",
-      "label": "Akleshsoni 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-3bd2963c5f5c",
-      "type": "case",
-      "label": "AD HOC NEWS 未公开名称AI产品",
+      "label": "Opening the door but keeping the key: Amazon 未公开名称Agentic AI系统",
       "heat": 36,
-      "relevance": 60,
+      "relevance": 62,
       "is_watchlist": true
     },
     {
@@ -241,47 +117,179 @@
       "region": "US"
     },
     {
-      "id": "finai-0c9003be246d",
+      "id": "finai-d19ed1205a34",
       "type": "case",
-      "label": "Revolut five new credit cards in the UK",
+      "label": "AiThority 未公开名称Agentic AI系统",
       "heat": 36,
-      "relevance": 58,
+      "relevance": 62,
       "is_watchlist": true
     },
     {
-      "id": "entity:Revolut",
+      "id": "finai-b84e3913504d",
+      "type": "case",
+      "label": "Johal Insurance Brokers",
+      "heat": 34,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "source:official-mcp-registry",
+      "type": "source",
+      "label": "official-mcp-registry",
+      "channel": "marketplace"
+    },
+    {
+      "id": "finai-74585b90b8ef",
+      "type": "case",
+      "label": "suhanijoshi38 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Google",
       "type": "entity",
-      "label": "Revolut",
-      "region": "UK"
+      "label": "Google",
+      "region": "US"
     },
     {
-      "id": "finai-ac4ed1c05270",
+      "id": "finai-9ead1d3ee80a",
       "type": "case",
-      "label": "Simply Wall St 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 58,
+      "label": "stitchenvoysack 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 60,
       "is_watchlist": true
     },
     {
-      "id": "finai-121399d56b12",
+      "id": "entity:OKX",
+      "type": "entity",
+      "label": "OKX",
+      "region": "GLOBAL"
+    },
+    {
+      "id": "finai-89ed89b3fc2e",
       "type": "case",
-      "label": "WEEX 未公开名称AI产品",
+      "label": "Spirittocrack 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-77532ca04fa4",
+      "type": "case",
+      "label": "pramodmakwana 未公开名称AI产品",
+      "heat": 24,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-06f0eed1a645",
+      "type": "case",
+      "label": "annamartin22 未公开名称AI产品",
+      "heat": 24,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-9bd002471636",
+      "type": "case",
+      "label": "vibecoderschecklist 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Anthropic",
+      "type": "entity",
+      "label": "Anthropic",
+      "region": "US"
+    },
+    {
+      "id": "finai-b1e1ddeaf72c",
+      "type": "case",
+      "label": "Traders Union 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Snowflake",
+      "type": "entity",
+      "label": "Snowflake",
+      "region": "US"
+    },
+    {
+      "id": "finai-4da6c7c7591b",
+      "type": "case",
+      "label": "Razorpay ACE",
+      "heat": 28,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-0c7f373599b3",
+      "type": "case",
+      "label": "Amazon 未公开名称AI产品",
+      "heat": 40,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-a428eec0bd95",
+      "type": "case",
+      "label": "Kalkine Media 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Palantir",
+      "type": "entity",
+      "label": "Palantir",
+      "region": "US"
+    },
+    {
+      "id": "finai-68152343caf9",
+      "type": "case",
+      "label": "EY 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-120c8d95e95c",
+      "type": "case",
+      "label": "BeInCrypto 未公开名称AI产品",
+      "heat": 26,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-d1c83b3a0667",
+      "type": "case",
+      "label": "DecodeFX USDT-Based Virtual Card for Eligible Customers",
       "heat": 36,
       "relevance": 44,
       "is_watchlist": true
     },
     {
-      "id": "finai-b5196925b9a1",
+      "id": "entity:Tether",
+      "type": "entity",
+      "label": "Tether",
+      "region": "GLOBAL"
+    },
+    {
+      "id": "finai-784a72754d41",
       "type": "case",
-      "label": "EFF Extension",
+      "label": "HIT Consultant 未公开名称AI产品",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "finai-b9ba7f8f91cd",
+      "id": "finai-cdf6181ef2c9",
       "type": "case",
-      "label": "EFF free extension",
+      "label": "Deezer filter allowing users",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
@@ -293,9 +301,79 @@
       "region": "US"
     },
     {
-      "id": "finai-4567fb600e35",
+      "id": "finai-5ac3819e7450",
       "type": "case",
-      "label": "Business Today 未公开名称AI产品",
+      "label": "OpenAI invite-only Voyager program",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:OpenAI",
+      "type": "entity",
+      "label": "OpenAI",
+      "region": "US"
+    },
+    {
+      "id": "finai-4cad5223a43a",
+      "type": "case",
+      "label": "OpenAI powerful GPT-6.2 Cyber",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-dc019ae79c8a",
+      "type": "case",
+      "label": "AFP.com 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-43ae6f79bd79",
+      "type": "case",
+      "label": "Anthropic safeguards",
+      "heat": 40,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-40e0421a0aaf",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-1a7024737306",
+      "type": "case",
+      "label": "Anthropic Hundreds of AI-Generated Biology Conjectures",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f09b2f896169",
+      "type": "case",
+      "label": "9to5Google 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c13a26a3c6e4",
+      "type": "case",
+      "label": "Google Cyber-Focused AI Model",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-6fdcb74c6291",
+      "type": "case",
+      "label": "Decision Digital 未公开名称AI产品",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
@@ -307,93 +385,7 @@
       "region": "US"
     },
     {
-      "id": "finai-14c3cdda70f2",
-      "type": "case",
-      "label": "Deloitte India NVIDIA-powered digital twin for AI data centres",
-      "heat": 38,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-5739ee94e9f9",
-      "type": "case",
-      "label": "BeInCrypto 未公开名称AI产品",
-      "heat": 38,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Anthropic",
-      "type": "entity",
-      "label": "Anthropic",
-      "region": "US"
-    },
-    {
-      "id": "finai-1ca468f19a23",
-      "type": "case",
-      "label": "Anthropic Rattle",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-d590257daae2",
-      "type": "case",
-      "label": "Google.org AI accessibility and health groups | ETIH EdTech News",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-f0974bbec3ce",
-      "type": "case",
-      "label": "Google Gemini Helium for coding and high-volume AI tasks",
-      "heat": 38,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-b19ff750268e",
-      "type": "case",
-      "label": "Contract is Broken",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-65c0d16fbb99",
-      "type": "case",
-      "label": "Ousting Jeff Dean: Sergey Brin's High-Stakes RSI Bet Google's Internal AI Computing Power Scramble",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-769024d00fc5",
-      "type": "case",
-      "label": "EdTech Innovation Hub 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-d852d3395c6c",
-      "type": "case",
-      "label": "Cryptonews.net 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-a4a9ee11c7c4",
-      "type": "case",
-      "label": "Windows Forum 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-767d795dcb06",
+      "id": "finai-6a73c5a1e734",
       "type": "case",
       "label": "BigGo Finance 未公开名称AI产品",
       "heat": 36,
@@ -401,31 +393,33 @@
       "is_watchlist": true
     },
     {
-      "id": "finai-847ae64323c4",
+      "id": "finai-47e66445a532",
       "type": "case",
-      "label": "Meta AI Model That Can Operate Without Internet Connectivity",
+      "label": "Tech Times 未公开名称AI产品",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "entity:Meta",
-      "type": "entity",
-      "label": "Meta",
-      "region": "US"
-    },
-    {
-      "id": "finai-55f777298dcd",
+      "id": "finai-1a2cad25c061",
       "type": "case",
-      "label": "Security Boulevard 未公开名称AI产品",
+      "label": "AI Weekly 未公开名称AI产品",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "finai-56d79f0591d0",
+      "id": "finai-a07309548c16",
       "type": "case",
-      "label": "thephilbiznews 未公开名称AI产品",
+      "label": "Simply Wall St 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-71808ec82ad2",
+      "type": "case",
+      "label": "Independent Newspaper Nigeria 未公开名称AI产品",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
@@ -437,127 +431,131 @@
       "region": "US"
     },
     {
-      "id": "finai-681de9531d1e",
+      "id": "finai-5c9e08e5d2fc",
       "type": "case",
-      "label": "CIO 未公开名称AI产品",
+      "label": "Inshorts 未公开名称AI产品",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "finai-bd442b80abcb",
+      "id": "finai-2f2b0ff48d2e",
       "type": "case",
-      "label": "뉴스웍스 未公开名称AI产品",
+      "label": "Moonshot AI Kimi K3.2 Flash",
       "heat": 36,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "entity:Salesforce",
+      "id": "entity:Alibaba",
       "type": "entity",
-      "label": "Salesforce",
-      "region": "US"
-    },
-    {
-      "id": "finai-f56be3ecb9b6",
-      "type": "case",
-      "label": "HackerNoon 未公开名称Agentic AI系统",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-b0e904e2700d",
-      "type": "case",
-      "label": "CXO Digitalpulse 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:ServiceNow",
-      "type": "entity",
-      "label": "ServiceNow",
-      "region": "US"
-    },
-    {
-      "id": "finai-f3147ad62722",
-      "type": "case",
-      "label": "openPR.com 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-65c16c2b58c5",
-      "type": "case",
-      "label": "The Crypto Times 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-a30cf3b012b0",
-      "type": "case",
-      "label": "Gujarat Samachar 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-254599f97e87",
-      "type": "case",
-      "label": "TechPana 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Visa",
-      "type": "entity",
-      "label": "Visa",
-      "region": "US"
-    },
-    {
-      "id": "finai-6ce34f17b6e7",
-      "type": "case",
-      "label": "Visa, attestation: Expo City Dubai 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-f7ca32afbf40",
-      "type": "case",
-      "label": "The Paypers 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-423b064c7b2a",
-      "type": "case",
-      "label": "Ant Group and The Walt Disney Company Forge Strategic Alliance; Shanghai Disney Resort 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Ant Group",
-      "type": "entity",
-      "label": "Ant Group",
+      "label": "Alibaba",
       "region": "CN"
     },
     {
-      "id": "finai-5e17ba1e9165",
+      "id": "finai-894cecf264b7",
       "type": "case",
-      "label": "36Kr 未公开名称AI产品",
+      "label": "OpenAI Skydive",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:ByteDance",
+      "type": "entity",
+      "label": "ByteDance",
+      "region": "CN"
+    },
+    {
+      "id": "finai-3e0bf177e821",
+      "type": "case",
+      "label": "bloomingbit 未公开名称AI产品",
+      "heat": 40,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Tencent",
+      "type": "entity",
+      "label": "Tencent",
+      "region": "CN"
+    },
+    {
+      "id": "finai-d0d84cd2b7e3",
+      "type": "case",
+      "label": "Tencent Cloud Enterprise Practical Guide",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f1f23f520834",
+      "type": "case",
+      "label": "ANTARA News 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-2044d42428e5",
+      "type": "case",
+      "label": "Digital First Magazine 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-a665fb90d685",
+      "type": "case",
+      "label": "TNGlobal 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-6748a6f9b1c6",
+      "type": "case",
+      "label": "AI Weekly 未公开名称AI产品",
+      "heat": 38,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-2eeb9f33d1de",
+      "type": "case",
+      "label": "Territorio Fintech 未公开名称AI产品",
       "heat": 36,
       "relevance": 40,
       "is_watchlist": true
     },
     {
-      "id": "finai-e6a1277711fa",
+      "id": "entity:BBVA",
+      "type": "entity",
+      "label": "BBVA",
+      "region": "ES"
+    },
+    {
+      "id": "source:google-news-es",
+      "type": "source",
+      "label": "google-news-es",
+      "channel": "news"
+    },
+    {
+      "id": "finai-6bcaff882dea",
+      "type": "case",
+      "label": "Key facts: Bankinter sees Bank of America raise stake to 3.94%; two funds",
+      "heat": 36,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Bank of America",
+      "type": "entity",
+      "label": "Bank of America",
+      "region": "US"
+    },
+    {
+      "id": "finai-2c2c4ca2ac0c",
       "type": "case",
       "label": "Business Wire 未公开名称AI产品",
       "heat": 36,
@@ -565,101 +563,95 @@
       "is_watchlist": true
     },
     {
-      "id": "entity:Oracle",
+      "id": "entity:HSBC",
       "type": "entity",
-      "label": "Oracle",
-      "region": "US"
+      "label": "HSBC",
+      "region": "UK"
     },
     {
-      "id": "finai-3df1266d3d7f",
+      "id": "finai-45170edbab1e",
       "type": "case",
-      "label": "The Cryptonomist 未公开名称AI产品",
+      "label": "Thailand Business News 未公开名称AI产品",
       "heat": 36,
       "relevance": 40,
       "is_watchlist": true
     },
     {
-      "id": "entity:Tether",
+      "id": "finai-b017fdbeb000",
+      "type": "case",
+      "label": "Gate Ventures 2027 Investment Outlook",
+      "heat": 38,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Gate.io",
       "type": "entity",
-      "label": "Tether",
+      "label": "Gate.io",
       "region": "GLOBAL"
     },
     {
-      "id": "finai-b7ed18fe2839",
+      "id": "finai-ba8404b4217d",
       "type": "case",
-      "label": "Simply Wall St 未公开名称AI产品",
+      "label": "Daybreak",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "finai-89a2c80d63be",
+      "id": "source:google-news-ja",
+      "type": "source",
+      "label": "google-news-ja",
+      "channel": "news"
+    },
+    {
+      "id": "finai-8308aaea5551",
       "type": "case",
-      "label": "The Economic Times 未公开名称AI产品",
+      "label": "36Kr 未公开名称Agentic AI系统",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "finai-76517e32f638",
+      "id": "source:google-news-zh",
+      "type": "source",
+      "label": "google-news-zh",
+      "channel": "news"
+    },
+    {
+      "id": "finai-5f79d37f1b0d",
       "type": "case",
-      "label": "Anthropic Faces Backlash: Why Developers Have DeClaude' Movement | Explained",
+      "label": "Inc.com 未公开名称AI产品",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "finai-a928f3cac870",
+      "id": "finai-240278971dc1",
       "type": "case",
-      "label": "shattered.io 未公开名称AI产品",
-      "heat": 40,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-7c39f82f0d01",
-      "type": "case",
-      "label": "Bloomberg.com 未公开名称AI产品",
+      "label": "Yahoo Finance 未公开名称AI产品",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "finai-4c2d5082c6f5",
+      "id": "entity:NVIDIA",
+      "type": "entity",
+      "label": "NVIDIA",
+      "region": "US"
+    },
+    {
+      "id": "finai-6305a74be7dc",
       "type": "case",
-      "label": "Singapore probe into Megaspeed",
+      "label": "Anthropic Claude Opus 5.6 and Sonnet 5.6 topping AA",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "finai-23a451d17ff7",
+      "id": "finai-82f66b1ca6b0",
       "type": "case",
-      "label": "The Times of India 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-b722c2d3cd76",
-      "type": "case",
-      "label": "AI Weekly 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-0a373b8f6d13",
-      "type": "case",
-      "label": "Cybersecurity Insiders 未公开名称AI产品",
-      "heat": 36,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-08790adbcf18",
-      "type": "case",
-      "label": "GovCon Wire 未公开名称AI产品",
+      "label": "evolve while they work.",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
@@ -671,52 +663,60 @@
       "region": "US"
     },
     {
-      "id": "finai-08858bbd2b81",
+      "id": "finai-19f0c75f04a8",
       "type": "case",
-      "label": "Yahoo Finance 未公开名称AI产品",
+      "label": "IT Brief Australia 未公开名称AI产品",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "entity:Palantir",
+      "id": "entity:Salesforce",
       "type": "entity",
-      "label": "Palantir",
+      "label": "Salesforce",
       "region": "US"
     },
     {
-      "id": "finai-f9308fbb3199",
+      "id": "finai-857eb447f6cc",
       "type": "case",
-      "label": "The Korea Times 未公开名称AI产品",
+      "label": "CSO Online 未公开名称AI产品",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "entity:Tencent",
+      "id": "entity:ServiceNow",
       "type": "entity",
-      "label": "Tencent",
-      "region": "CN"
+      "label": "ServiceNow",
+      "region": "US"
     },
     {
-      "id": "finai-7a863c529611",
+      "id": "finai-1238ff7a1734",
       "type": "case",
-      "label": "Korean Won Stablecoin",
-      "heat": 40,
+      "label": "Global Data Center Hub 未公开名称AI产品",
+      "heat": 36,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "entity:Coinbase",
+      "id": "entity:Oracle",
       "type": "entity",
-      "label": "Coinbase",
+      "label": "Oracle",
       "region": "US"
     },
     {
-      "id": "finai-fb306a505a66",
+      "id": "finai-32b83c6db455",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-382c0168478a",
       "type": "case",
       "label": "www.tokenpost.com 未公开名称AI产品",
-      "heat": 36,
+      "heat": 38,
       "relevance": 22,
       "is_watchlist": true
     },
@@ -727,21 +727,15 @@
       "region": "GLOBAL"
     },
     {
-      "id": "finai-b51c6b8a4a28",
+      "id": "finai-1b0f50c0ea59",
       "type": "case",
-      "label": "Gate Aave V4 Vaults",
-      "heat": 36,
+      "label": "www.tokenpost.com 未公开名称AI产品",
+      "heat": 38,
       "relevance": 22,
       "is_watchlist": true
     },
     {
-      "id": "entity:Gate.io",
-      "type": "entity",
-      "label": "Gate.io",
-      "region": "GLOBAL"
-    },
-    {
-      "id": "finai-8f430242df7b",
+      "id": "finai-e3e8bbf0f66d",
       "type": "case",
       "label": "www.tokenpost.com 未公开名称AI产品",
       "heat": 36,
@@ -749,15 +743,15 @@
       "is_watchlist": true
     },
     {
-      "id": "entity:Aave",
+      "id": "entity:Bybit",
       "type": "entity",
-      "label": "Aave",
-      "region": "GLOBAL"
+      "label": "Bybit",
+      "region": "AE"
     },
     {
-      "id": "finai-d4c6d3eada06",
+      "id": "finai-14cad3a47945",
       "type": "case",
-      "label": "BigGo Finance 未公开名称AI产品",
+      "label": "BeInCrypto 未公开名称AI产品",
       "heat": 36,
       "relevance": 22,
       "is_watchlist": true
@@ -769,11 +763,59 @@
       "region": "US"
     },
     {
-      "id": "finai-3193ec81e4c7",
+      "id": "finai-bf132ca12b18",
       "type": "case",
-      "label": "Woori Bank 未公开名称Agentic AI系统",
+      "label": "欧易将 VT和CAT的TradFi永续合约",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-d051a73a9911",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-da3a61a6cd82",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-b759ad7e8c21",
+      "type": "case",
+      "label": "CNBC 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-9bf2678868e5",
+      "type": "case",
+      "label": "Pluang 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-d9de2d251d95",
+      "type": "case",
+      "label": "Crypto Economy 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-3f905f4bf8b8",
+      "type": "case",
+      "label": "Newspoint on MSN 未公开名称AI产品",
       "heat": 25,
-      "relevance": 80,
+      "relevance": 100,
       "is_watchlist": false
     },
     {
@@ -783,640 +825,340 @@
       "channel": "news"
     },
     {
-      "id": "finai-8262c0723b48",
+      "id": "finai-950896de0b0a",
       "type": "case",
-      "label": "Montreal Gazette 未公开名称AI产品",
-      "heat": 25,
-      "relevance": 78,
+      "label": "FF News 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 100,
+      "is_watchlist": true
+    },
+    {
+      "id": "source:google-news-en",
+      "type": "source",
+      "label": "google-news-en",
+      "channel": "news"
+    },
+    {
+      "id": "finai-d1d80ee50d17",
+      "type": "case",
+      "label": "JPMorgan AI agents",
+      "heat": 41,
+      "relevance": 98,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:JPMorgan Chase",
+      "type": "entity",
+      "label": "JPMorgan Chase",
+      "region": "US"
+    },
+    {
+      "id": "finai-dd9442dd4d5a",
+      "type": "case",
+      "label": "Meta Muse Network for AI agent collaboration and shared spaces",
+      "heat": 37,
+      "relevance": 84,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Meta",
+      "type": "entity",
+      "label": "Meta",
+      "region": "US"
+    },
+    {
+      "id": "finai-354956fcf70d",
+      "type": "case",
+      "label": "Zawya 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 82,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c2d0268406e1",
+      "type": "case",
+      "label": "Lentra AI platform",
+      "heat": 27,
+      "relevance": 82,
       "is_watchlist": false
     },
     {
-      "id": "finai-6e1b0f1fc11c",
+      "id": "finai-20bc3618b1ad",
+      "type": "case",
+      "label": "AI Insider 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 82,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Ant Group",
+      "type": "entity",
+      "label": "Ant Group",
+      "region": "CN"
+    },
+    {
+      "id": "finai-66527da448ee",
+      "type": "case",
+      "label": "Cognizant agentic finance offering for Oracle customers",
+      "heat": 53,
+      "relevance": 82,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-be26d9c700d0",
+      "type": "case",
+      "label": "DIB 未公开名称Agentic AI系统",
+      "heat": 35,
+      "relevance": 80,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-73d065d535f2",
+      "type": "case",
+      "label": "Traders Union 未公开名称AI产品",
+      "heat": 37,
+      "relevance": 78,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Robinhood",
+      "type": "entity",
+      "label": "Robinhood",
+      "region": "US"
+    },
+    {
+      "id": "finai-a7799afbba4e",
+      "type": "case",
+      "label": "ET TravelWorld 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 78,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-7a9d979b06d3",
+      "type": "case",
+      "label": "OpenAI ‘Voyager",
+      "heat": 49,
+      "relevance": 64,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-e419c9fc1847",
+      "type": "case",
+      "label": "FINNY 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 64,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-5b26a5d16c7e",
+      "type": "case",
+      "label": "CyberSecurityNews 未公开名称Agentic AI系统",
+      "heat": 35,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-171e035eca53",
+      "type": "case",
+      "label": "Demócrata 未公开名称Agentic AI系统",
+      "heat": 35,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-a7b8fa595b2d",
+      "type": "case",
+      "label": "OpenAI Voyager days after AI agents stage virtual wedding",
+      "heat": 35,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-fffce6624f6e",
+      "type": "case",
+      "label": "Meta Muse Network",
+      "heat": 45,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-d597a0f10c6d",
+      "type": "case",
+      "label": "Meta Muse Network",
+      "heat": 35,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-56773dc7b8e3",
+      "type": "case",
+      "label": "Seeking Alpha 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-45f7cadb9110",
       "type": "case",
       "label": "Meta Muse Glimmer 1.5",
+      "heat": 37,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-dda4f5741149",
+      "type": "case",
+      "label": "TradingView 未公开名称Agentic AI系统",
+      "heat": 53,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f0a0a97fc55b",
+      "type": "case",
+      "label": "FourWeekMBA 未公开名称Agentic AI系统",
+      "heat": 35,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-662d7841724b",
+      "type": "case",
+      "label": "After blocking other AI Agents, Amazon 未公开名称Agentic AI系统",
       "heat": 39,
       "relevance": 62,
       "is_watchlist": true
     },
     {
-      "id": "finai-fc4ec00a51ec",
+      "id": "finai-1d2263df8310",
       "type": "case",
-      "label": "Soma Insurance",
+      "label": "Google Antigravity, an AI agent platform, has smartphone app for Android and iOS",
+      "heat": 43,
+      "relevance": 62,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-2bc444027064",
+      "type": "case",
+      "label": "SnapTrade Trading",
       "heat": 33,
       "relevance": 60,
       "is_watchlist": false
     },
     {
-      "id": "source:official-mcp-registry",
-      "type": "source",
-      "label": "official-mcp-registry",
-      "channel": "marketplace"
-    },
-    {
-      "id": "finai-218f31d4e962",
-      "type": "case",
-      "label": "defensive picks",
-      "heat": 35,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Bank of America",
-      "type": "entity",
-      "label": "Bank of America",
-      "region": "US"
-    },
-    {
-      "id": "finai-231b9ef87162",
-      "type": "case",
-      "label": "AD HOC NEWS 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-ad3ee81eaef7",
-      "type": "case",
-      "label": "AD HOC NEWS 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-604113bdc17e",
-      "type": "case",
-      "label": "Anthropic Rattle",
-      "heat": 41,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-6d8d57c99f37",
-      "type": "case",
-      "label": "Google Gemini Helium",
-      "heat": 37,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:OpenAI",
-      "type": "entity",
-      "label": "OpenAI",
-      "region": "US"
-    },
-    {
-      "id": "finai-ac02e61df9a2",
-      "type": "case",
-      "label": "Energies Media 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-ffbe075ad99f",
-      "type": "case",
-      "label": "Google Cloud Code",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-cb092c2f48ad",
-      "type": "case",
-      "label": "Google Gemini Decision 2",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-a7320ad680f3",
-      "type": "case",
-      "label": "UG Diplomat 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-ec722443c8be",
-      "type": "case",
-      "label": "finance.biggo.com 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-d1e26778ea3a",
-      "type": "case",
-      "label": "Indiatimes 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-7e955ade22e5",
-      "type": "case",
-      "label": "Nvidia (NVDA) AI Chip Revenue Sharing",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-685ec09a81d9",
-      "type": "case",
-      "label": "The 420.in 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Mistral AI",
-      "type": "entity",
-      "label": "Mistral AI",
-      "region": "FR"
-    },
-    {
-      "id": "finai-886c2424e109",
-      "type": "case",
-      "label": "bean thingy",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-d090e18d3b4d",
-      "type": "case",
-      "label": "Howl.link 未公开名称AI产品",
-      "heat": 37,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-26ca2030e91d",
-      "type": "case",
-      "label": "Leave Out the Ex",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-eada099dbdba",
-      "type": "case",
-      "label": "NOW Toronto 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-8964434a4727",
-      "type": "case",
-      "label": "www.tokenpost.com 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-b5ae1b2396ba",
-      "type": "case",
-      "label": "BigGo Finance 未公开名称AI产品",
-      "heat": 37,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:ByteDance",
-      "type": "entity",
-      "label": "ByteDance",
-      "region": "CN"
-    },
-    {
-      "id": "finai-572e7e019ac5",
-      "type": "case",
-      "label": "Wamda 未公开名称AI产品",
-      "heat": 37,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-7f1a2c8dd009",
-      "type": "case",
-      "label": "Interactive Brokers Group (IBKR) 24 7 Trading For 13",
-      "heat": 35,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Interactive Brokers",
-      "type": "entity",
-      "label": "Interactive Brokers",
-      "region": "US"
-    },
-    {
-      "id": "finai-57b1f34ea2b4",
-      "type": "case",
-      "label": "Mastercard Fast Track lane",
-      "heat": 35,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-c493ec75092d",
-      "type": "case",
-      "label": "iProUP 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "source:google-news-es",
-      "type": "source",
-      "label": "google-news-es",
-      "channel": "news"
-    },
-    {
-      "id": "finai-0c39e20fe316",
-      "type": "case",
-      "label": "Foro3D 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:BBVA",
-      "type": "entity",
-      "label": "BBVA",
-      "region": "ES"
-    },
-    {
-      "id": "finai-4703ada86f3f",
-      "type": "case",
-      "label": "Benzinga 未公开名称AI产品",
-      "heat": 37,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-098d756ff116",
-      "type": "case",
-      "label": "BigGo Finance 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-84cc9b6a33e0",
-      "type": "case",
-      "label": "Oracle Blogs 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-208af58bd260",
-      "type": "case",
-      "label": "kalkine.com 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-ee3a62eb439d",
-      "type": "case",
-      "label": "Foro3D 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-7d3a23e9ed67",
-      "type": "case",
-      "label": "Hugging Face human-like robot for just 400",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Hugging Face",
-      "type": "entity",
-      "label": "Hugging Face",
-      "region": "US"
-    },
-    {
-      "id": "finai-56ac9a6f592d",
-      "type": "case",
-      "label": "Meta GSLM2 speech-only language models trained on 6M hours",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-153dc2d1aa81",
-      "type": "case",
-      "label": "FourWeekMBA 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-1e6c411518ec",
-      "type": "case",
-      "label": "Kraken Parent Payward xPO",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Kraken",
-      "type": "entity",
-      "label": "Kraken",
-      "region": "US"
-    },
-    {
-      "id": "finai-12b77a857e89",
-      "type": "case",
-      "label": "Crypto Briefing 未公开名称AI产品",
-      "heat": 39,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-59f8f4273810",
-      "type": "case",
-      "label": "TOKENPOST 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-5fabdb78b588",
-      "type": "case",
-      "label": "ai.ohmyfin/banking-intelligence",
-      "heat": 32,
-      "relevance": 80,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-203d3840bd1b",
-      "type": "case",
-      "label": "SecondSight",
-      "heat": 32,
-      "relevance": 80,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-c9057e41aa1c",
-      "type": "case",
-      "label": "内部監査×AI活用",
-      "heat": 24,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "source:google-news-ja",
-      "type": "source",
-      "label": "google-news-ja",
-      "channel": "news"
-    },
-    {
-      "id": "finai-76b8a4523a16",
-      "type": "case",
-      "label": "Amber Finance",
-      "heat": 32,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-023bd5ee5871",
-      "type": "case",
-      "label": "Homo Universalis — Wing III Sovereign Commerce: x402 v2, Stripe/Tempo MPP, Escrow & Pacioli",
-      "heat": 42,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-d418ede7e86e",
-      "type": "case",
-      "label": "DexTrading",
-      "heat": 32,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-0f11c90cb4e5",
-      "type": "case",
-      "label": "Google Gemini Helium",
-      "heat": 38,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-456e4443da42",
-      "type": "case",
-      "label": "Arepa Tecnológica 未公开名称AI产品",
-      "heat": 34,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-98c670b05f8a",
-      "type": "case",
-      "label": "Business Wire 未公开名称AI产品",
-      "heat": 23,
-      "relevance": 96,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-11769cf29654",
-      "type": "case",
-      "label": "Arab News 未公开名称AI产品",
-      "heat": 33,
-      "relevance": 82,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-fb73999c0053",
-      "type": "case",
-      "label": "Wolters Kluwer NILS AI Assist for insurance compliance",
-      "heat": 23,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-8873914fb751",
-      "type": "case",
-      "label": "DJO2 IA finance checks",
-      "heat": 31,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-0eea3d718ec8",
-      "type": "case",
-      "label": "Ada Çetin Sigorta Aracılık",
-      "heat": 41,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-11d1f7d227f1",
-      "type": "case",
-      "label": "MiniMax Finance Last Exam：金融智能体基准",
-      "heat": 23,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-03db165e1948",
-      "type": "case",
-      "label": "Unite.AI 未公开名称Agentic AI系统",
-      "heat": 35,
-      "relevance": 58,
-      "is_watchlist": true
-    },
-    {
-      "id": "source:google-news-fr",
-      "type": "source",
-      "label": "google-news-fr",
-      "channel": "news"
-    },
-    {
-      "id": "finai-6c2f1cb11e47",
-      "type": "case",
-      "label": "Tether AI Research QVAC Grid",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-79cf818994dc",
-      "type": "case",
-      "label": "Foro3D 未公开名称Agentic AI系统",
-      "heat": 33,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-626d40af93d2",
-      "type": "case",
-      "label": "OpenAI 未公开名称AI产品",
-      "heat": 33,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-461c5a3d1d3f",
-      "type": "case",
-      "label": "谷歌 网络安全AI模型",
-      "heat": 33,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-25c1838b322b",
-      "type": "case",
-      "label": "InfiniteWatch Insurance AI Agent That Serves Customers’ Personal AI Agents",
-      "heat": 22,
-      "relevance": 100,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-7dc43133aea3",
-      "type": "case",
-      "label": "JPMorgan AI agents for 11",
-      "heat": 34,
-      "relevance": 100,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-a9535eca6bcb",
-      "type": "case",
-      "label": "Meta AI agent that can send emails",
-      "heat": 32,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-465687e84a95",
-      "type": "case",
-      "label": "Klarus financial services and insurance AI practice",
-      "heat": 22,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-b693334b6be1",
-      "type": "case",
-      "label": "McpStamp Cyber Insurance Underwriting Gate MCP",
-      "heat": 40,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-b0f68f82b40a",
+      "id": "finai-2cc830f8743e",
       "type": "case",
       "label": "移动支付网 未公开名称AI产品",
-      "heat": 32,
+      "heat": 27,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-6a060bccb85b",
+      "type": "case",
+      "label": "Lentra Next-Gen Banking AI Platform",
+      "heat": 25,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-d437cbd7a02a",
+      "type": "case",
+      "label": "Livemint 未公开名称AI产品",
+      "heat": 25,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-6c26192dbe2c",
+      "type": "case",
+      "label": "OrcaRouter 未公开名称AI产品",
+      "heat": 37,
       "relevance": 60,
       "is_watchlist": true
     },
     {
-      "id": "entity:Citigroup",
+      "id": "entity:Fidelity",
       "type": "entity",
-      "label": "Citigroup",
+      "label": "Fidelity",
       "region": "US"
     },
     {
-      "id": "finai-61b4a52f2f25",
+      "id": "finai-d2f51a44b864",
       "type": "case",
-      "label": "Unite.AI 未公开名称AI产品",
-      "heat": 22,
+      "label": "Mix Vale 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ff2c59253501",
+      "type": "case",
+      "label": "BigGo Finance 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-66f9e9ad25d1",
+      "type": "case",
+      "label": "দৈনিক আগামীর সময় 未公开名称AI产品",
+      "heat": 25,
       "relevance": 60,
       "is_watchlist": false
     },
     {
-      "id": "finai-0079f16b9657",
+      "id": "finai-1655545f7e12",
       "type": "case",
-      "label": "J.P. Morgan Private Bank Latest AI Assistant",
-      "heat": 24,
+      "label": "International Business Times 未公开名称AI产品",
+      "heat": 25,
       "relevance": 60,
       "is_watchlist": false
     },
     {
-      "id": "finai-18fad88b3eca",
+      "id": "finai-de9c20922727",
       "type": "case",
-      "label": "Elets BFSI 未公开名称AI产品",
-      "heat": 22,
+      "label": "Simply Wall St 未公开名称AI产品",
+      "heat": 25,
       "relevance": 60,
       "is_watchlist": false
     },
     {
-      "id": "finai-cd466874ad62",
+      "id": "finai-fc48e35d6d76",
       "type": "case",
-      "label": "Super Micro Computer (SMCI) After AI Demand Reassurance And Product Looks Undervalued",
-      "heat": 22,
+      "label": "CNBC 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Barclays",
+      "type": "entity",
+      "label": "Barclays",
+      "region": "UK"
+    },
+    {
+      "id": "finai-afff04d8039a",
+      "type": "case",
+      "label": "HKMA push",
+      "heat": 25,
       "relevance": 60,
       "is_watchlist": false
     },
     {
-      "id": "finai-1333e3e4a1ae",
+      "id": "finai-fa758d56200a",
       "type": "case",
-      "label": "Hochul AI jobs report",
-      "heat": 22,
+      "label": "2oceansvibe News 未公开名称AI产品",
+      "heat": 35,
       "relevance": 60,
-      "is_watchlist": false
+      "is_watchlist": true
     },
     {
-      "id": "finai-69aa81c189f5",
+      "id": "finai-76474902c7f8",
       "type": "case",
-      "label": "ICE AI connectors for mortgage lending platforms",
-      "heat": 22,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-001a7aa04633",
-      "type": "case",
-      "label": "Sociedad Noticias 未公开名称AI产品",
-      "heat": 34,
+      "label": "Territorio Fintech 未公开名称AI产品",
+      "heat": 35,
       "relevance": 58,
       "is_watchlist": true
     },
@@ -1427,26 +1169,1000 @@
       "region": "ES"
     },
     {
-      "id": "finai-22b80fdee38b",
+      "id": "finai-f6b2d9de8e21",
       "type": "case",
-      "label": "Google Gemini Helium as Faster",
-      "heat": 36,
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 58,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Klarna",
+      "type": "entity",
+      "label": "Klarna",
+      "region": "SE"
+    },
+    {
+      "id": "finai-07cf731b1037",
+      "type": "case",
+      "label": "CTV News 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 58,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-7fb99c88f908",
+      "type": "case",
+      "label": "citybiz 未公开名称AI产品",
+      "heat": 39,
+      "relevance": 44,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Cohere",
+      "type": "entity",
+      "label": "Cohere",
+      "region": "CA"
+    },
+    {
+      "id": "finai-9dad889ad87c",
+      "type": "case",
+      "label": "Anthropic Two New Claude AI Models",
+      "heat": 41,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "finai-53b9d1ca455b",
+      "id": "finai-3397924e05e1",
       "type": "case",
-      "label": "Serperuano 未公开名称AI产品",
+      "label": "The Standard (HK) 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ed931746572f",
+      "type": "case",
+      "label": "Cloud Wars 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-46046d358017",
+      "type": "case",
+      "label": "Weekly Recap: Wise sets Q3 FY2027 update date and read-only AI connections",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Wise",
+      "type": "entity",
+      "label": "Wise",
+      "region": "UK"
+    },
+    {
+      "id": "finai-2dd51b422dbf",
+      "type": "case",
+      "label": "NEWS.am TECH 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-5ec38749ec1e",
+      "type": "case",
+      "label": "Weekly Recap: Alphabet Gemini Titanium and Google's AI content use faces EU probe",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ee7522b2a8d5",
+      "type": "case",
+      "label": "Google Gemini Titanium Cybersecurity AI Model Which Helped Researchers Discover 100+ Zero-Day Vulnerabiliti",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Discover",
+      "type": "entity",
+      "label": "Discover",
+      "region": "US"
+    },
+    {
+      "id": "finai-9fc3778af322",
+      "type": "case",
+      "label": "Anthropic Claude Opus 5.6 and Sonnet 5.6",
+      "heat": 39,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-748e4b9dd1a1",
+      "type": "case",
+      "label": "Axios 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-d8a6c093ce8c",
+      "type": "case",
+      "label": "OpenAI Voyager",
+      "heat": 37,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ca9d428895ff",
+      "type": "case",
+      "label": "Anthropic AI Models After Claude Restrictions Spark Criticism",
+      "heat": 41,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-6fd273b2592e",
+      "type": "case",
+      "label": "Anthropic 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-105467897636",
+      "type": "case",
+      "label": "The Defiant 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-022add6e4abc",
+      "type": "case",
+      "label": "Business Insider 未公开名称AI产品",
+      "heat": 37,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-40acd502a6f2",
+      "type": "case",
+      "label": "Floyi Topical Authority Report 2026",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-fbc94bdce8b4",
+      "type": "case",
+      "label": "Microsoft 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-703e79a7b576",
+      "type": "case",
+      "label": "Cloud Wars 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ef25cf74c40f",
+      "type": "case",
+      "label": "Meta Muse Network so friends’ AI assistants can coordinate plans",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-b3875a3cdfca",
+      "type": "case",
+      "label": "Benzinga 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-2c5d93bc604b",
+      "type": "case",
+      "label": "Amazon 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-275c368dbcbd",
+      "type": "case",
+      "label": "The Economic Times 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-1817a2acb862",
+      "type": "case",
+      "label": "Mistral AI Voxtral 3.1 multilingual transcription and speech models",
+      "heat": 37,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Mistral AI",
+      "type": "entity",
+      "label": "Mistral AI",
+      "region": "FR"
+    },
+    {
+      "id": "finai-0c05ea301796",
+      "type": "case",
+      "label": "Mistral NemoChonks",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-a000cb8b1464",
+      "type": "case",
+      "label": "IBM FutureNow Centre",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-236343b2aa5f",
+      "type": "case",
+      "label": "Benzinga 未公开名称AI产品",
+      "heat": 39,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-97a5bea85580",
+      "type": "case",
+      "label": "Pay big upfront, renew only when results are seen.",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-24843e359313",
+      "type": "case",
+      "label": "kalkine.ca 未公开名称AI产品",
+      "heat": 37,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-0d11e75938b4",
+      "type": "case",
+      "label": "Dosya Haber 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-be678e7a580f",
+      "type": "case",
+      "label": "AD HOC NEWS 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-9e9096714ea6",
+      "type": "case",
+      "label": "The University of Chicago Booth School of Business 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-938ea17cf42f",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-5f527efeb2bf",
+      "type": "case",
+      "label": "BioSpectrum India 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-08b35c5aad3f",
+      "type": "case",
+      "label": "DD News 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-49e904453b84",
+      "type": "case",
+      "label": "Superpower Daily 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f3147ad62722",
+      "type": "case",
+      "label": "openPR.com 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c6ce5c50354b",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-0bf5c7976c23",
+      "type": "case",
+      "label": "AI predicts XRP price if BlackRock spot ETF for the token",
+      "heat": 35,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Ripple",
+      "type": "entity",
+      "label": "Ripple",
+      "region": "US"
+    },
+    {
+      "id": "finai-0b8bc7312f20",
+      "type": "case",
+      "label": "Anthropic Claude Opus 5.6 and Sonnet 5.6",
+      "heat": 41,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f51dad055061",
+      "type": "case",
+      "label": "TOKENPOST 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-2487178f1f90",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:American Express",
+      "type": "entity",
+      "label": "American Express",
+      "region": "US"
+    },
+    {
+      "id": "finai-364bf556fc9f",
+      "type": "case",
+      "label": "深潮TechFlow 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-b2a02ff23005",
+      "type": "case",
+      "label": "OpenTable U.S. Visa Gift Card",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-476cb5109b2f",
+      "type": "case",
+      "label": "The Economic Times 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-e6a1277711fa",
+      "type": "case",
+      "label": "Technuter 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-3df1266d3d7f",
+      "type": "case",
+      "label": "The Cryptonomist 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-9017d62c0161",
+      "type": "case",
+      "label": "Crypto Briefing 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Charles Schwab",
+      "type": "entity",
+      "label": "Charles Schwab",
+      "region": "US"
+    },
+    {
+      "id": "finai-00e11a2245e2",
+      "type": "case",
+      "label": "Elon Musk’s Grok Nuanced Assessment of Premium Times Allegations Against Peter Obi",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:xAI",
+      "type": "entity",
+      "label": "xAI",
+      "region": "US"
+    },
+    {
+      "id": "finai-26bc92e18a06",
+      "type": "case",
+      "label": "Weekly Recap: SoFi 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:SoFi",
+      "type": "entity",
+      "label": "SoFi",
+      "region": "US"
+    },
+    {
+      "id": "finai-bc1e932d81ad",
+      "type": "case",
+      "label": "Chime 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Chime",
+      "type": "entity",
+      "label": "Chime",
+      "region": "US"
+    },
+    {
+      "id": "finai-b165f67c4701",
+      "type": "case",
+      "label": "AktienCheck.de 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:N26",
+      "type": "entity",
+      "label": "N26",
+      "region": "DE"
+    },
+    {
+      "id": "finai-eb008eb52e5d",
+      "type": "case",
+      "label": "Weekly Recap: Arrow Electronics' target cut by Wells Fargo and 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Wells Fargo",
+      "type": "entity",
+      "label": "Wells Fargo",
+      "region": "US"
+    },
+    {
+      "id": "finai-4a78e7a9a3fb",
+      "type": "case",
+      "label": "NewsBreak: Local News & Alerts 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-6728801d464f",
+      "type": "case",
+      "label": "OpenAI Voyager",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-10672133fcc8",
+      "type": "case",
+      "label": "Anthropic Sonnet and Opus models",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-a47817e72b54",
+      "type": "case",
+      "label": "Grok Build CLI now cloud agents on macOS",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-fc1c4e189b28",
+      "type": "case",
+      "label": "Mistral Voxtral 3.1 audio family in public preview",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-17a62b9077d3",
+      "type": "case",
+      "label": "Dealroom 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-08790adbcf18",
+      "type": "case",
+      "label": "GovCon Wire 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-cf8bedaa8dcc",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-e38cf5d2b4a9",
+      "type": "case",
+      "label": "Databricks Unity Ontology",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-39e9a8e0a723",
+      "type": "case",
+      "label": "TradingView 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ec3d249a2fc6",
+      "type": "case",
+      "label": "Tech Times 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-6a6f47812f72",
+      "type": "case",
+      "label": "Alibaba first open-weight Qwen4 model",
+      "heat": 37,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f8bba43e36fb",
+      "type": "case",
+      "label": "OfficeChai 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-bfbac6de68fe",
+      "type": "case",
+      "label": "Weekly Recap: Coinbase cuts Au10tix data sharing after breach and 11 ETF tokens",
+      "heat": 43,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Coinbase",
+      "type": "entity",
+      "label": "Coinbase",
+      "region": "US"
+    },
+    {
+      "id": "finai-7d92efecb0b7",
+      "type": "case",
+      "label": "Arageek 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c72bee9dc443",
+      "type": "case",
+      "label": "MLQ.ai 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c7ac5705e032",
+      "type": "case",
+      "label": "Coinbase single-stock perpetual futures for US investors",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c70def2e0c57",
+      "type": "case",
+      "label": "AI趋势| Meta Platforms(META.O) Muse Shared Spaces和Muse Network",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-b980233fff23",
+      "type": "case",
+      "label": "Crypto Briefing 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-f300de0febbe",
+      "type": "case",
+      "label": "NewsBreak: Local News & Alerts 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-cf4e5d1f0fa5",
+      "type": "case",
+      "label": "CryptoRank 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-9181fcc3cfc2",
+      "type": "case",
+      "label": "Fireblocks Open Transaction Layer",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Fireblocks",
+      "type": "entity",
+      "label": "Fireblocks",
+      "region": "US"
+    },
+    {
+      "id": "finai-3eeb7f6367f5",
+      "type": "case",
+      "label": "AktienCheck.de 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-d7e1198d5444",
+      "type": "case",
+      "label": "The Crypto Times 未公开名称AI产品",
+      "heat": 39,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-113743c6172e",
+      "type": "case",
+      "label": "The Cryptonomist 未公开名称AI产品",
+      "heat": 35,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-572e7e019ac5",
+      "type": "case",
+      "label": "Wamda 未公开名称AI产品",
+      "heat": 36,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-c493ec75092d",
+      "type": "case",
+      "label": "iProUP 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-5fabdb78b588",
+      "type": "case",
+      "label": "ai.ohmyfin/banking-intelligence",
+      "heat": 31,
+      "relevance": 80,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-203d3840bd1b",
+      "type": "case",
+      "label": "SecondSight",
+      "heat": 31,
+      "relevance": 80,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-76b8a4523a16",
+      "type": "case",
+      "label": "Amber Finance",
+      "heat": 31,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-023bd5ee5871",
+      "type": "case",
+      "label": "Homo Universalis — Wing III Sovereign Commerce: x402 v2, Stripe/Tempo MPP, Escrow & Pacioli",
+      "heat": 41,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-d418ede7e86e",
+      "type": "case",
+      "label": "DexTrading",
+      "heat": 31,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-11d1f7d227f1",
+      "type": "case",
+      "label": "MiniMax Finance Last Exam：金融智能体基准",
+      "heat": 23,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-98c670b05f8a",
+      "type": "case",
+      "label": "Business Wire 未公开名称AI产品",
+      "heat": 22,
+      "relevance": 96,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-11769cf29654",
+      "type": "case",
+      "label": "Arab News 未公开名称AI产品",
+      "heat": 32,
+      "relevance": 82,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-0add939b9464",
+      "type": "case",
+      "label": "The Paypers 未公开名称AI产品",
+      "heat": 32,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "entity:Mastercard",
+      "type": "entity",
+      "label": "Mastercard",
+      "region": "US"
+    },
+    {
+      "id": "finai-8873914fb751",
+      "type": "case",
+      "label": "DJO2 IA finance checks",
+      "heat": 30,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-0eea3d718ec8",
+      "type": "case",
+      "label": "Ada Çetin Sigorta Aracılık",
+      "heat": 40,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-43f85b278086",
+      "type": "case",
+      "label": "bfsi.economictimes.indiatimes.com 未公开名称AI产品",
+      "heat": 22,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-03db165e1948",
+      "type": "case",
+      "label": "Unite.AI 未公开名称Agentic AI系统",
+      "heat": 34,
+      "relevance": 58,
+      "is_watchlist": true
+    },
+    {
+      "id": "source:google-news-fr",
+      "type": "source",
+      "label": "google-news-fr",
+      "channel": "news"
+    },
+    {
+      "id": "finai-1cf20082a07d",
+      "type": "case",
+      "label": "MarketScreener España 未公开名称AI产品",
+      "heat": 34,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-6c2f1cb11e47",
+      "type": "case",
+      "label": "Tether AI Research QVAC Grid",
+      "heat": 32,
+      "relevance": 42,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-461c5a3d1d3f",
+      "type": "case",
+      "label": "谷歌 网络安全AI模型",
       "heat": 32,
       "relevance": 22,
       "is_watchlist": true
     },
     {
+      "id": "finai-92d5d084d124",
+      "type": "case",
+      "label": "Helport AI Limited 未公开名称AI产品",
+      "heat": 21,
+      "relevance": 100,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-25c1838b322b",
+      "type": "case",
+      "label": "InfiniteWatch Insurance AI Agent That Serves Customers’ Personal AI Agents",
+      "heat": 21,
+      "relevance": 100,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-7dc43133aea3",
+      "type": "case",
+      "label": "JPMorgan AI agents for 11",
+      "heat": 33,
+      "relevance": 100,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-ad5fcec0ca8b",
+      "type": "case",
+      "label": "Pine Labs Staq Wallet for AI agent payments",
+      "heat": 21,
+      "relevance": 80,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-a9535eca6bcb",
+      "type": "case",
+      "label": "Meta AI agent that can send emails",
+      "heat": 31,
+      "relevance": 80,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-465687e84a95",
+      "type": "case",
+      "label": "Klarus financial services and insurance AI practice",
+      "heat": 21,
+      "relevance": 78,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-b693334b6be1",
+      "type": "case",
+      "label": "McpStamp Cyber Insurance Underwriting Gate MCP",
+      "heat": 39,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-61b4a52f2f25",
+      "type": "case",
+      "label": "Unite.AI 未公开名称AI产品",
+      "heat": 21,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-0079f16b9657",
+      "type": "case",
+      "label": "J.P. Morgan Private Bank Latest AI Assistant",
+      "heat": 21,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-cd466874ad62",
+      "type": "case",
+      "label": "Super Micro Computer (SMCI) After AI Demand Reassurance And Product Looks Undervalued",
+      "heat": 21,
+      "relevance": 60,
+      "is_watchlist": false
+    },
+    {
+      "id": "finai-69aa81c189f5",
+      "type": "case",
+      "label": "ICE AI connectors for mortgage lending platforms",
+      "heat": 33,
+      "relevance": 60,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-58c49bd0d23e",
+      "type": "case",
+      "label": "Admiral home insurance ChatGPT plugin",
+      "heat": 31,
+      "relevance": 40,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-2c636b7748b1",
+      "type": "case",
+      "label": "Meta Muse AI Agent In India",
+      "heat": 38,
+      "relevance": 84,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-0888a7b1f28e",
+      "type": "case",
+      "label": "TMCnet 未公开名称AI产品",
+      "heat": 20,
+      "relevance": 80,
+      "is_watchlist": false
+    },
+    {
       "id": "finai-3f3832ab3be4",
       "type": "case",
       "label": "Kakao AI agent platform for shopping and payments via KakaoTalk",
-      "heat": 21,
+      "heat": 20,
       "relevance": 80,
       "is_watchlist": false
     },
@@ -1454,7 +2170,7 @@
       "id": "finai-e3c75d3a2f63",
       "type": "case",
       "label": "Nubank for Agents ：可让外部AI智能体查账、通过Pix支付",
-      "heat": 31,
+      "heat": 30,
       "relevance": 78,
       "is_watchlist": true
     },
@@ -1468,7 +2184,7 @@
       "id": "finai-22664e92515d",
       "type": "case",
       "label": "PR Newswire 未公开名称AI产品",
-      "heat": 21,
+      "heat": 20,
       "relevance": 78,
       "is_watchlist": false
     },
@@ -1476,15 +2192,15 @@
       "id": "finai-3e1e2c49a59b",
       "type": "case",
       "label": "Kakao AI智能体集成平台",
-      "heat": 21,
+      "heat": 20,
       "relevance": 60,
       "is_watchlist": false
     },
     {
-      "id": "finai-667753de298e",
+      "id": "finai-d51b1ed5ae2d",
       "type": "case",
-      "label": "JournalArta 未公开名称AI产品",
-      "heat": 21,
+      "label": "Bank of Singapore AI tool",
+      "heat": 20,
       "relevance": 60,
       "is_watchlist": false
     },
@@ -1492,7 +2208,7 @@
       "id": "finai-8a9d6a42c07a",
       "type": "case",
       "label": "Dealroom 未公开名称AI产品",
-      "heat": 21,
+      "heat": 20,
       "relevance": 60,
       "is_watchlist": false
     },
@@ -1500,7 +2216,7 @@
       "id": "finai-73ce98a64ab6",
       "type": "case",
       "label": "South Korea's Kakao AI Platform 'Kanana Business Connect",
-      "heat": 21,
+      "heat": 20,
       "relevance": 60,
       "is_watchlist": false
     },
@@ -1508,7 +2224,7 @@
       "id": "finai-43fd29c90ad4",
       "type": "case",
       "label": "Korea Investment Management ACE US AI TOP6 Plus' ETF Combining AI Models and Infrastructure",
-      "heat": 31,
+      "heat": 34,
       "relevance": 60,
       "is_watchlist": true
     },
@@ -1516,7 +2232,7 @@
       "id": "finai-1d5157ecb492",
       "type": "case",
       "label": "ANI News 未公开名称AI产品",
-      "heat": 21,
+      "heat": 20,
       "relevance": 60,
       "is_watchlist": false
     },
@@ -1524,63 +2240,47 @@
       "id": "finai-4f93b0790bf6",
       "type": "case",
       "label": "Europa Press 未公开名称AI产品",
-      "heat": 31,
+      "heat": 30,
       "relevance": 58,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-98a71d791f4a",
-      "type": "case",
-      "label": "MarketScreener España 未公开名称Agentic AI系统",
-      "heat": 31,
-      "relevance": 42,
       "is_watchlist": true
     },
     {
       "id": "finai-8ef5f3f4eaad",
       "type": "case",
-      "label": "PR Newswire 未公开名称AI产品",
-      "heat": 31,
+      "label": "Yahoo Finance 未公开名称AI产品",
+      "heat": 30,
       "relevance": 42,
       "is_watchlist": true
     },
     {
-      "id": "finai-1cf20082a07d",
+      "id": "finai-26f72a47648b",
       "type": "case",
-      "label": "MarketScreener España 未公开名称AI产品",
-      "heat": 35,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-586cf832ac87",
-      "type": "case",
-      "label": "Pasquale Pillitteri 未公开名称AI产品",
-      "heat": 31,
+      "label": "Clubic.com 未公开名称AI产品",
+      "heat": 30,
       "relevance": 22,
+      "is_watchlist": true
+    },
+    {
+      "id": "finai-72fce22117dc",
+      "type": "case",
+      "label": "Gadget Review 未公开名称Agentic AI系统",
+      "heat": 29,
+      "relevance": 98,
       "is_watchlist": true
     },
     {
       "id": "finai-33195cd492bf",
       "type": "case",
       "label": "FF News 未公开名称AI产品",
-      "heat": 24,
+      "heat": 21,
       "relevance": 96,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-01e565256f0b",
-      "type": "case",
-      "label": "Creatio Always-On AI Experience and Expanded AI Platform and Industry Capabilities in Winter 2027 Release",
-      "heat": 20,
-      "relevance": 80,
       "is_watchlist": false
     },
     {
       "id": "finai-aa7088348155",
       "type": "case",
       "label": "The Paypers 未公开名称Agentic AI系统",
-      "heat": 30,
+      "heat": 31,
       "relevance": 80,
       "is_watchlist": true
     },
@@ -1588,15 +2288,15 @@
       "id": "finai-6a5edf14d804",
       "type": "case",
       "label": "Crowdfund Insider 未公开名称Agentic AI系统",
-      "heat": 30,
+      "heat": 29,
       "relevance": 78,
       "is_watchlist": true
     },
     {
-      "id": "finai-7f823e447906",
+      "id": "finai-0bcabc9bdae4",
       "type": "case",
       "label": "GrowthCap Ventures ₹1",
-      "heat": 30,
+      "heat": 29,
       "relevance": 78,
       "is_watchlist": false
     },
@@ -1604,7 +2304,7 @@
       "id": "finai-1bad9867f6a1",
       "type": "case",
       "label": "Insurance Business America 未公开名称AI产品",
-      "heat": 20,
+      "heat": 19,
       "relevance": 78,
       "is_watchlist": false
     },
@@ -1612,7 +2312,7 @@
       "id": "finai-5e6074d28e02",
       "type": "case",
       "label": "APICK Housing Finance",
-      "heat": 28,
+      "heat": 27,
       "relevance": 78,
       "is_watchlist": false
     },
@@ -1620,7 +2320,7 @@
       "id": "finai-b39bb9132fee",
       "type": "case",
       "label": "APICK Social Insurance",
-      "heat": 28,
+      "heat": 27,
       "relevance": 78,
       "is_watchlist": false
     },
@@ -1628,7 +2328,7 @@
       "id": "finai-bf511830f5ac",
       "type": "case",
       "label": "阿联酋国民银行 智能体商务功能与支付密钥",
-      "heat": 20,
+      "heat": 19,
       "relevance": 78,
       "is_watchlist": false
     },
@@ -1636,7 +2336,7 @@
       "id": "finai-96649bf39942",
       "type": "case",
       "label": "Yahoo Finance 未公开名称AI产品",
-      "heat": 30,
+      "heat": 29,
       "relevance": 64,
       "is_watchlist": true
     },
@@ -1644,7 +2344,7 @@
       "id": "finai-fb05dab93d18",
       "type": "case",
       "label": "JeChange 未公开名称AI产品",
-      "heat": 20,
+      "heat": 19,
       "relevance": 60,
       "is_watchlist": false
     },
@@ -1652,7 +2352,7 @@
       "id": "finai-97281c0b3f81",
       "type": "case",
       "label": "APICK 법원 경매 수익형 투자 분석",
-      "heat": 28,
+      "heat": 27,
       "relevance": 60,
       "is_watchlist": false
     },
@@ -1660,7 +2360,7 @@
       "id": "finai-52022052a1f2",
       "type": "case",
       "label": "Meta Investment",
-      "heat": 38,
+      "heat": 37,
       "relevance": 60,
       "is_watchlist": true
     },
@@ -1668,673 +2368,836 @@
       "id": "finai-655ca1152669",
       "type": "case",
       "label": "APICK 고용·산재보험 사업장 부과내역 조회 결과",
-      "heat": 28,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-573edbd6d2b7",
-      "type": "case",
-      "label": "APICK 사업장 4대 사회보험료 조회 결과",
-      "heat": 28,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-fdb1c4a8c79f",
-      "type": "case",
-      "label": "Atesa Risk Advisors: Florida insurance calculators",
-      "heat": 28,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ff2cec6b1c21",
-      "type": "case",
-      "label": "PriceMyLife",
-      "heat": 28,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-2452eda4bd5d",
-      "type": "case",
-      "label": "Japan's Sumitomo Life to 未公开名称AI产品",
-      "heat": 30,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-806091b84f5d",
-      "type": "case",
-      "label": "Amplify AI-Enabled Marketplace Experience",
-      "heat": 20,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-9813c41ed05e",
-      "type": "case",
-      "label": "Cognizant AI-Enabled Mortgage Utility for European Financial Institutions",
-      "heat": 20,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ad5375ebc3c8",
-      "type": "case",
-      "label": "Moomoo 未公开名称AI产品",
-      "heat": 20,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ea2b817a17a3",
-      "type": "case",
-      "label": "AIM Media House 未公开名称AI产品",
-      "heat": 30,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-2194997fa947",
-      "type": "case",
-      "label": "Bloomic Bloomic Financing for fertility clinics",
-      "heat": 30,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:Webull",
-      "type": "entity",
-      "label": "Webull",
-      "region": "US"
-    },
-    {
-      "id": "finai-063067bc7c75",
-      "type": "case",
-      "label": "MarketScreener 未公开名称Agentic AI系统",
-      "heat": 19,
-      "relevance": 100,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-15eda9c9ec3d",
-      "type": "case",
-      "label": "iFAST Global Bank AI Stella",
-      "heat": 19,
-      "relevance": 82,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-b8aaebcd86de",
-      "type": "case",
-      "label": "Green Coast Investments — Costa Rica real estate for AI agents",
-      "heat": 27,
-      "relevance": 80,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-4626b68da86d",
-      "type": "case",
-      "label": "The Financial Brand 未公开名称AI产品",
-      "heat": 19,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-85d596a1b518",
-      "type": "case",
-      "label": "Livemint 未公开名称AI产品",
-      "heat": 19,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-8d72a748a0a5",
-      "type": "case",
-      "label": "Trading Indicators Guide",
-      "heat": 45,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-a0c13f1b3486",
-      "type": "case",
-      "label": "Clutch Investments guide",
       "heat": 27,
       "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-53eeb2dc3947",
-      "type": "case",
-      "label": "Impactinvestments guide",
-      "heat": 27,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-91e1eda2012e",
-      "type": "case",
-      "label": "Auroratrading guide",
-      "heat": 27,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-90761cd2c0ba",
-      "type": "case",
-      "label": "FirstStepTrading guide",
-      "heat": 27,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-732a69a4bb5a",
-      "type": "case",
-      "label": "Platinumtrading guide",
-      "heat": 27,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-9119c3ff6d3f",
-      "type": "case",
-      "label": "Teambulltrading guide",
-      "heat": 27,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-1f251ba1b225",
-      "type": "case",
-      "label": "Boubyan Bank 未公开名称AI产品",
-      "heat": 19,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-feab501bb83d",
-      "type": "case",
-      "label": "OpenAI GPT-6.3 Astra",
-      "heat": 31,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-48711dc83239",
-      "type": "case",
-      "label": "Alomo: Finance calculators",
-      "heat": 26,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-4b84d92492d7",
-      "type": "case",
-      "label": "FlipItMoney 未公开名称AI产品",
-      "heat": 18,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-bd21d0844e93",
-      "type": "case",
-      "label": "CreditDrive Pro",
-      "heat": 25,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-8cc117672e5b",
-      "type": "case",
-      "label": "TraderForecasts AI Trading Assistant",
-      "heat": 25,
-      "relevance": 66,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-91bb4cc799d3",
-      "type": "case",
-      "label": "BillionPearl Travel Insurance",
-      "heat": 25,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-2392eeb1b427",
-      "type": "case",
-      "label": "Delegance Business Insurance",
-      "heat": 25,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-393638f1151f",
-      "type": "case",
-      "label": "GLP-1 Cost Without Insurance (U.S. Cash Price Index)",
-      "heat": 25,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-e97aff8651ce",
-      "type": "case",
-      "label": "小米 新一代AI眼镜",
-      "heat": 27,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-101925a145b5",
-      "type": "case",
-      "label": "PYMNTS.com 未公开名称AI产品",
-      "heat": 18,
-      "relevance": 82,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ae09c837a450",
-      "type": "case",
-      "label": "ai.payments.mor/payments-ai-mcp",
-      "heat": 24,
-      "relevance": 80,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-c31648d4cfda",
-      "type": "case",
-      "label": "Databricks specialized Financial Services AI agents",
-      "heat": 26,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-55244bb74147",
-      "type": "case",
-      "label": "Stripe Vault for agents for agentic payment builders",
-      "heat": 16,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ff0ff50e0de1",
-      "type": "case",
-      "label": "Mena FN 未公开名称AI产品",
-      "heat": 18,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-cea16c00f836",
-      "type": "case",
-      "label": "ニッキンONLINE 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-9aa68b9b8209",
-      "type": "case",
-      "label": "Genie for Financial Services",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-7355ac4c6258",
-      "type": "case",
-      "label": "PR Newswire 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ed465fca8fa5",
-      "type": "case",
-      "label": "Bold News 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-7dfe0e79b56e",
-      "type": "case",
-      "label": "JBKlutse 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-036cf12c252a",
-      "type": "case",
-      "label": "Tecnoempresa 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:HSBC",
-      "type": "entity",
-      "label": "HSBC",
-      "region": "UK"
-    },
-    {
-      "id": "finai-6f22312ab6a9",
-      "type": "case",
-      "label": "TrueLayer TrueLayer for Agents",
-      "heat": 26,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-0bd5dbb6f77a",
-      "type": "case",
-      "label": "매일경제 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 100,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-4995044da008",
-      "type": "case",
-      "label": "Databricks Genie for Financial Services",
-      "heat": 30,
-      "relevance": 96,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-3ef786139111",
-      "type": "case",
-      "label": "PitCrew Agentic AI Integration for Claude and ChatGPT",
-      "heat": 26,
-      "relevance": 84,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-6a1b3358d6f6",
-      "type": "case",
-      "label": "Scale AI 未公开名称Agentic AI系统",
-      "heat": 28,
-      "relevance": 84,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-36698ab4e45a",
-      "type": "case",
-      "label": "Beacon Pointe 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 82,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-c37ca981dc4e",
-      "type": "case",
-      "label": "Databricks Genie for Financial Services",
-      "heat": 32,
-      "relevance": 80,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-f4fdccc142bf",
-      "type": "case",
-      "label": "Senaro Personal Finance",
-      "heat": 24,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-c6ac1982b5cb",
-      "type": "case",
-      "label": "매일경제 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-27454619bb50",
-      "type": "case",
-      "label": "BitGo AI-Powered Managed Security for Banks and Fintechs",
-      "heat": 16,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-2f7f6d06b456",
-      "type": "case",
-      "label": "Dun & Bradstreet 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 78,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-9c425cc438b0",
-      "type": "case",
-      "label": "Mico Engage AI",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-072be12a5b19",
-      "type": "case",
-      "label": "Jerry Insurance",
-      "heat": 24,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-16b7d0bcf08f",
-      "type": "case",
-      "label": "PolySimulator Trading",
-      "heat": 24,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-88e6aadd9daf",
-      "type": "case",
-      "label": "USA Today 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-e76862c63b39",
-      "type": "case",
-      "label": "Belvo AI-Powered Analytics MCP",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-9f63818e6126",
-      "type": "case",
-      "label": "Databricks AI tool for financial services",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-5125019845cf",
-      "type": "case",
-      "label": "美国运通 AI赋能工具",
-      "heat": 26,
-      "relevance": 22,
-      "is_watchlist": true
-    },
-    {
-      "id": "entity:American Express",
-      "type": "entity",
-      "label": "American Express",
-      "region": "US"
-    },
-    {
-      "id": "finai-66aa70f1ed85",
-      "type": "case",
-      "label": "Agentic Finance Graph",
-      "heat": 34,
-      "relevance": 98,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-711a4318c193",
-      "type": "case",
-      "label": "SmartBank 日本首张AI智能体支付专用预付卡",
-      "heat": 16,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-d6b56d6b1fed",
-      "type": "case",
-      "label": "SmartBank在日本 AI支付专用预付卡Onebank AI Card",
-      "heat": 16,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-16b233b208a1",
-      "type": "case",
-      "label": "Kairo Finance AI-powered platform for cross-border payments",
-      "heat": 16,
-      "relevance": 78,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-d768b2d336d3",
-      "type": "case",
-      "label": "ProEA trading tools",
-      "heat": 24,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-ab07bbf52703",
-      "type": "case",
-      "label": "CrowdWisdom Trading",
-      "heat": 24,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-a3d2de076fbe",
-      "type": "case",
-      "label": "FF News 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-4bb66bca6058",
-      "type": "case",
-      "label": "SISS Data Services AI-Driven Credit Risk Solutions",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-b1961920119f",
-      "type": "case",
-      "label": "Iru agentic workflow platform for security and compliance",
-      "heat": 16,
-      "relevance": 60,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-a96add8e0a29",
-      "type": "case",
-      "label": "Incedo AI-Native Products for Regulated Industries",
-      "heat": 26,
-      "relevance": 60,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-7d80b48ab637",
-      "type": "case",
-      "label": "Capitalize Expanded Retirement Infrastructure",
-      "heat": 26,
-      "relevance": 44,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-eeea0022f709",
-      "type": "case",
-      "label": "Glob.AI, Globant's AI-Native Services Platform, Three New Application Management Services for SAP",
-      "heat": 26,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-bf33c85f0bca",
-      "type": "case",
-      "label": "Gulf Business 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 42,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-2ac6bce861ae",
-      "type": "case",
-      "label": "ワンバンク AIカード",
-      "heat": 26,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-fb411e84d9ef",
-      "type": "case",
-      "label": "Yahoo Finance 未公开名称AI产品",
-      "heat": 26,
-      "relevance": 40,
-      "is_watchlist": true
-    },
-    {
-      "id": "finai-a91f33bea1b7",
-      "type": "case",
-      "label": "Tracebound AI Assistant and Dynamic Dashboard",
-      "heat": 16,
-      "relevance": 82,
-      "is_watchlist": false
-    },
-    {
-      "id": "finai-107ed34a42bf",
-      "type": "case",
-      "label": "Markets Insider 未公开名称AI产品",
-      "heat": 16,
-      "relevance": 80,
       "is_watchlist": false
     }
   ],
   "edges": [
     {
-      "source": "finai-35914554ef2b",
-      "target": "entity:Circle",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-35914554ef2b",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 8
-    },
-    {
-      "source": "finai-00e862face5b",
-      "target": "entity:Circle",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-00e862face5b",
+      "source": "finai-b7df13aa3da0",
       "target": "source:github-repos",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-5125f6d0d5f0",
+      "source": "finai-b190d937bd6f",
       "target": "source:github-repos",
       "type": "mentioned_on",
       "weight": 1
+    },
+    {
+      "source": "finai-4a67547a9f96",
+      "target": "entity:Visa",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-4a67547a9f96",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-90a2ad79cf5c",
+      "target": "entity:Circle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-90a2ad79cf5c",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-d73be8eaf42a",
+      "target": "entity:Circle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d73be8eaf42a",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-87ab80ead5a9",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b53e48fe9d94",
+      "target": "entity:Circle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b53e48fe9d94",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-cf09db98bf0d",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-7607f44441c3",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-7607f44441c3",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6505e91a8b07",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6505e91a8b07",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d19ed1205a34",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d19ed1205a34",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b84e3913504d",
+      "target": "source:official-mcp-registry",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-74585b90b8ef",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-74585b90b8ef",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-9ead1d3ee80a",
+      "target": "entity:OKX",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-9ead1d3ee80a",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-89ed89b3fc2e",
+      "target": "entity:OKX",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-89ed89b3fc2e",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-77532ca04fa4",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-06f0eed1a645",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-9bd002471636",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-9bd002471636",
+      "target": "source:github-repos",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b1e1ddeaf72c",
+      "target": "entity:Snowflake",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b1e1ddeaf72c",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-4da6c7c7591b",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-0c7f373599b3",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-0c7f373599b3",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-a428eec0bd95",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-a428eec0bd95",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-68152343caf9",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-68152343caf9",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-120c8d95e95c",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d1c83b3a0667",
+      "target": "entity:Tether",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d1c83b3a0667",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-784a72754d41",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-784a72754d41",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-cdf6181ef2c9",
+      "target": "entity:Block",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-cdf6181ef2c9",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-5ac3819e7450",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-5ac3819e7450",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-4cad5223a43a",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-4cad5223a43a",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-dc019ae79c8a",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-dc019ae79c8a",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-43ae6f79bd79",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-43ae6f79bd79",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-40e0421a0aaf",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-40e0421a0aaf",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-1a7024737306",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1a7024737306",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-f09b2f896169",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-f09b2f896169",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-c13a26a3c6e4",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-c13a26a3c6e4",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6fdcb74c6291",
+      "target": "entity:Microsoft",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6fdcb74c6291",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6a73c5a1e734",
+      "target": "entity:Microsoft",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6a73c5a1e734",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-47e66445a532",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-47e66445a532",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-1a2cad25c061",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1a2cad25c061",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-a07309548c16",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-a07309548c16",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-71808ec82ad2",
+      "target": "entity:Databricks",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-71808ec82ad2",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-5c9e08e5d2fc",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-5c9e08e5d2fc",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-2f2b0ff48d2e",
+      "target": "entity:Alibaba",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2f2b0ff48d2e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-894cecf264b7",
+      "target": "entity:ByteDance",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-894cecf264b7",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-3e0bf177e821",
+      "target": "entity:Tencent",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-3e0bf177e821",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-d0d84cd2b7e3",
+      "target": "entity:Tencent",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d0d84cd2b7e3",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-f1f23f520834",
+      "target": "entity:Tencent",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-f1f23f520834",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-2044d42428e5",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2044d42428e5",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-a665fb90d685",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-a665fb90d685",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6748a6f9b1c6",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6748a6f9b1c6",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-2eeb9f33d1de",
+      "target": "entity:BBVA",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2eeb9f33d1de",
+      "target": "source:google-news-es",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6bcaff882dea",
+      "target": "entity:Bank of America",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6bcaff882dea",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-2c2c4ca2ac0c",
+      "target": "entity:HSBC",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2c2c4ca2ac0c",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-45170edbab1e",
+      "target": "entity:Visa",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-45170edbab1e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b017fdbeb000",
+      "target": "entity:Gate.io",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b017fdbeb000",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-ba8404b4217d",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-ba8404b4217d",
+      "target": "source:google-news-ja",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-8308aaea5551",
+      "target": "entity:Tencent",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-8308aaea5551",
+      "target": "source:google-news-zh",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-5f79d37f1b0d",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-5f79d37f1b0d",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-240278971dc1",
+      "target": "entity:NVIDIA",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-240278971dc1",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6305a74be7dc",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6305a74be7dc",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-82f66b1ca6b0",
+      "target": "entity:IBM",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-82f66b1ca6b0",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-19f0c75f04a8",
+      "target": "entity:Salesforce",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-19f0c75f04a8",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-857eb447f6cc",
+      "target": "entity:ServiceNow",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-857eb447f6cc",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-1238ff7a1734",
+      "target": "entity:Oracle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1238ff7a1734",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-32b83c6db455",
+      "target": "entity:Oracle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-32b83c6db455",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-382c0168478a",
+      "target": "entity:Binance",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-382c0168478a",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-1b0f50c0ea59",
+      "target": "entity:Binance",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1b0f50c0ea59",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-e3e8bbf0f66d",
+      "target": "entity:Bybit",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-e3e8bbf0f66d",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-14cad3a47945",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-14cad3a47945",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-bf132ca12b18",
+      "target": "entity:OKX",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-bf132ca12b18",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d051a73a9911",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d051a73a9911",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-da3a61a6cd82",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-da3a61a6cd82",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b759ad7e8c21",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b759ad7e8c21",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-9bf2678868e5",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-9bf2678868e5",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d9de2d251d95",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d9de2d251d95",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-3f905f4bf8b8",
+      "target": "source:bing-news-en",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-950896de0b0a",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-950896de0b0a",
+      "target": "source:google-news-en",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d1d80ee50d17",
+      "target": "entity:JPMorgan Chase",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d1d80ee50d17",
+      "target": "source:bing-news-en",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d1d80ee50d17",
+      "target": "source:google-news-en",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-dd9442dd4d5a",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-dd9442dd4d5a",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
     },
     {
       "source": "finai-354956fcf70d",
@@ -2348,109 +3211,212 @@
       "weight": 1
     },
     {
-      "source": "finai-b1c3042a14b4",
-      "target": "entity:Circle",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-b1c3042a14b4",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ec53766857d0",
-      "target": "entity:Ledger",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ec53766857d0",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-f40fffab14a3",
-      "target": "entity:Circle",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-f40fffab14a3",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-a7889a17ff31",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-7eae09ba7473",
-      "target": "entity:Mastercard",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7eae09ba7473",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-11bc4f3016ee",
+      "source": "finai-c2d0268406e1",
       "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 2
     },
     {
-      "source": "finai-baa06f8ff79b",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-3596757dc3df",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-9eb4664e83e9",
-      "target": "source:github-repos",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-e15d2c221908",
-      "target": "entity:JPMorgan Chase",
+      "source": "finai-20bc3618b1ad",
+      "target": "entity:Ant Group",
       "type": "issued_by"
     },
     {
-      "source": "finai-e15d2c221908",
+      "source": "finai-20bc3618b1ad",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-c9bb186bcbe6",
-      "target": "entity:Google",
+      "source": "finai-66527da448ee",
+      "target": "entity:Oracle",
       "type": "issued_by"
     },
     {
-      "source": "finai-c9bb186bcbe6",
+      "source": "finai-66527da448ee",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 12
+    },
+    {
+      "source": "finai-be26d9c700d0",
+      "target": "entity:Microsoft",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-be26d9c700d0",
+      "target": "source:google-news-en",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-73d065d535f2",
+      "target": "entity:Robinhood",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-73d065d535f2",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-a7799afbba4e",
+      "target": "entity:Visa",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-a7799afbba4e",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-9f295670c42a",
+      "source": "finai-7a9d979b06d3",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-7a9d979b06d3",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 8
+    },
+    {
+      "source": "finai-e419c9fc1847",
       "target": "entity:Scale AI",
       "type": "issued_by"
     },
     {
-      "source": "finai-9f295670c42a",
+      "source": "finai-e419c9fc1847",
       "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-5b26a5d16c7e",
+      "target": "entity:Microsoft",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-5b26a5d16c7e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-171e035eca53",
+      "target": "entity:BBVA",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-171e035eca53",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-a7b8fa595b2d",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-a7b8fa595b2d",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-fffce6624f6e",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-fffce6624f6e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 6
+    },
+    {
+      "source": "finai-d597a0f10c6d",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d597a0f10c6d",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-56773dc7b8e3",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-56773dc7b8e3",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-45f7cadb9110",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-45f7cadb9110",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-dda4f5741149",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-dda4f5741149",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 10
+    },
+    {
+      "source": "finai-f0a0a97fc55b",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-f0a0a97fc55b",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-662d7841724b",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-662d7841724b",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-1d2263df8310",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1d2263df8310",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 5
+    },
+    {
+      "source": "finai-2bc444027064",
+      "target": "source:official-mcp-registry",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -2458,11 +3424,11 @@
       "source": "finai-2cc830f8743e",
       "target": "source:google-news-zh",
       "type": "mentioned_on",
-      "weight": 1
+      "weight": 2
     },
     {
-      "source": "finai-6e7c675a2172",
-      "target": "source:google-news-zh",
+      "source": "finai-6a060bccb85b",
+      "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -2473,282 +3439,498 @@
       "weight": 1
     },
     {
-      "source": "finai-eb033cb447c1",
-      "target": "source:github-repos",
+      "source": "finai-6c26192dbe2c",
+      "target": "entity:Fidelity",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6c26192dbe2c",
+      "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 2
     },
     {
-      "source": "finai-3bd2963c5f5c",
-      "target": "entity:Amazon",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-3bd2963c5f5c",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-0c9003be246d",
-      "target": "entity:Revolut",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-0c9003be246d",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ac4ed1c05270",
-      "target": "entity:Mastercard",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ac4ed1c05270",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-121399d56b12",
-      "target": "entity:Ledger",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-121399d56b12",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b5196925b9a1",
-      "target": "entity:Google",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-b5196925b9a1",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b9ba7f8f91cd",
+      "source": "finai-d2f51a44b864",
       "target": "entity:Block",
       "type": "issued_by"
     },
     {
-      "source": "finai-b9ba7f8f91cd",
+      "source": "finai-d2f51a44b864",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-4567fb600e35",
-      "target": "entity:Microsoft",
+      "source": "finai-ff2c59253501",
+      "target": "entity:JPMorgan Chase",
       "type": "issued_by"
     },
     {
-      "source": "finai-4567fb600e35",
+      "source": "finai-ff2c59253501",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-14c3cdda70f2",
-      "target": "entity:NVIDIA",
+      "source": "finai-66f9e9ad25d1",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-1655545f7e12",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-de9c20922727",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-fc48e35d6d76",
+      "target": "entity:Barclays",
       "type": "issued_by"
     },
     {
-      "source": "finai-14c3cdda70f2",
+      "source": "finai-fc48e35d6d76",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
-      "weight": 2
+      "weight": 1
     },
     {
-      "source": "finai-5739ee94e9f9",
+      "source": "finai-afff04d8039a",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-fa758d56200a",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-fa758d56200a",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-76474902c7f8",
+      "target": "entity:Santander",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-76474902c7f8",
+      "target": "source:google-news-es",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-f6b2d9de8e21",
+      "target": "entity:Klarna",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-f6b2d9de8e21",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-07cf731b1037",
+      "target": "entity:HSBC",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-07cf731b1037",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-7fb99c88f908",
+      "target": "entity:Cohere",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-7fb99c88f908",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-9dad889ad87c",
       "target": "entity:Anthropic",
       "type": "issued_by"
     },
     {
-      "source": "finai-5739ee94e9f9",
+      "source": "finai-9dad889ad87c",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
-      "weight": 2
+      "weight": 4
     },
     {
-      "source": "finai-1ca468f19a23",
+      "source": "finai-3397924e05e1",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-3397924e05e1",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-ed931746572f",
+      "target": "entity:Oracle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-ed931746572f",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-46046d358017",
+      "target": "entity:Wise",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-46046d358017",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-2dd51b422dbf",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2dd51b422dbf",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-5ec38749ec1e",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-5ec38749ec1e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-ee7522b2a8d5",
+      "target": "entity:Discover",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-ee7522b2a8d5",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-9fc3778af322",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-9fc3778af322",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-748e4b9dd1a1",
       "target": "entity:Anthropic",
       "type": "issued_by"
     },
     {
-      "source": "finai-1ca468f19a23",
+      "source": "finai-748e4b9dd1a1",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-d590257daae2",
-      "target": "entity:Google",
+      "source": "finai-d8a6c093ce8c",
+      "target": "entity:OpenAI",
       "type": "issued_by"
     },
     {
-      "source": "finai-d590257daae2",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-f0974bbec3ce",
-      "target": "entity:Google",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-f0974bbec3ce",
+      "source": "finai-d8a6c093ce8c",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 2
     },
     {
-      "source": "finai-b19ff750268e",
+      "source": "finai-ca9d428895ff",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-ca9d428895ff",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 4
+    },
+    {
+      "source": "finai-6fd273b2592e",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6fd273b2592e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-105467897636",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-105467897636",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-022add6e4abc",
       "target": "entity:Google",
       "type": "issued_by"
     },
     {
-      "source": "finai-b19ff750268e",
+      "source": "finai-022add6e4abc",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
-      "weight": 1
+      "weight": 2
     },
     {
-      "source": "finai-65c0d16fbb99",
+      "source": "finai-40acd502a6f2",
       "target": "entity:Google",
       "type": "issued_by"
     },
     {
-      "source": "finai-65c0d16fbb99",
+      "source": "finai-40acd502a6f2",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-769024d00fc5",
+      "source": "finai-fbc94bdce8b4",
       "target": "entity:Microsoft",
       "type": "issued_by"
     },
     {
-      "source": "finai-769024d00fc5",
+      "source": "finai-fbc94bdce8b4",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-d852d3395c6c",
+      "source": "finai-703e79a7b576",
       "target": "entity:Microsoft",
       "type": "issued_by"
     },
     {
-      "source": "finai-d852d3395c6c",
+      "source": "finai-703e79a7b576",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-a4a9ee11c7c4",
-      "target": "entity:Microsoft",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-a4a9ee11c7c4",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-767d795dcb06",
-      "target": "entity:Microsoft",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-767d795dcb06",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-847ae64323c4",
+      "source": "finai-ef25cf74c40f",
       "target": "entity:Meta",
       "type": "issued_by"
     },
     {
-      "source": "finai-847ae64323c4",
+      "source": "finai-ef25cf74c40f",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-55f777298dcd",
+      "source": "finai-b3875a3cdfca",
+      "target": "entity:NVIDIA",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b3875a3cdfca",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-2c5d93bc604b",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2c5d93bc604b",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-275c368dbcbd",
+      "target": "entity:Amazon",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-275c368dbcbd",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-1817a2acb862",
+      "target": "entity:Mistral AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1817a2acb862",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-0c05ea301796",
+      "target": "entity:Mistral AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-0c05ea301796",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-a000cb8b1464",
+      "target": "entity:IBM",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-a000cb8b1464",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-236343b2aa5f",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-236343b2aa5f",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-97a5bea85580",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-97a5bea85580",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-24843e359313",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-24843e359313",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-0d11e75938b4",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-0d11e75938b4",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-be678e7a580f",
+      "target": "entity:Palantir",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-be678e7a580f",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-9e9096714ea6",
       "target": "entity:Scale AI",
       "type": "issued_by"
     },
     {
-      "source": "finai-55f777298dcd",
+      "source": "finai-9e9096714ea6",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-56d79f0591d0",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-56d79f0591d0",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-681de9531d1e",
+      "source": "finai-938ea17cf42f",
       "target": "entity:Scale AI",
       "type": "issued_by"
     },
     {
-      "source": "finai-681de9531d1e",
+      "source": "finai-938ea17cf42f",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-bd442b80abcb",
-      "target": "entity:Salesforce",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-bd442b80abcb",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-f56be3ecb9b6",
+      "source": "finai-5f527efeb2bf",
       "target": "entity:Scale AI",
       "type": "issued_by"
     },
     {
-      "source": "finai-f56be3ecb9b6",
+      "source": "finai-5f527efeb2bf",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-b0e904e2700d",
-      "target": "entity:ServiceNow",
+      "source": "finai-08b35c5aad3f",
+      "target": "entity:Scale AI",
       "type": "issued_by"
     },
     {
-      "source": "finai-b0e904e2700d",
+      "source": "finai-08b35c5aad3f",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-49e904453b84",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-49e904453b84",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
@@ -2765,78 +3947,89 @@
       "weight": 1
     },
     {
-      "source": "finai-65c16c2b58c5",
-      "target": "entity:Ledger",
+      "source": "finai-c6ce5c50354b",
+      "target": "entity:Anthropic",
       "type": "issued_by"
     },
     {
-      "source": "finai-65c16c2b58c5",
+      "source": "finai-c6ce5c50354b",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-a30cf3b012b0",
-      "target": "entity:Scale AI",
+      "source": "finai-0bf5c7976c23",
+      "target": "entity:Ripple",
       "type": "issued_by"
     },
     {
-      "source": "finai-a30cf3b012b0",
+      "source": "finai-0bf5c7976c23",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-254599f97e87",
+      "source": "finai-0b8bc7312f20",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-0b8bc7312f20",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 4
+    },
+    {
+      "source": "finai-f51dad055061",
       "target": "entity:Visa",
       "type": "issued_by"
     },
     {
-      "source": "finai-254599f97e87",
+      "source": "finai-f51dad055061",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-6ce34f17b6e7",
+      "source": "finai-2487178f1f90",
+      "target": "entity:American Express",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2487178f1f90",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-364bf556fc9f",
+      "target": "entity:Barclays",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-364bf556fc9f",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b2a02ff23005",
       "target": "entity:Visa",
       "type": "issued_by"
     },
     {
-      "source": "finai-6ce34f17b6e7",
+      "source": "finai-b2a02ff23005",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-f7ca32afbf40",
-      "target": "entity:Mastercard",
+      "source": "finai-476cb5109b2f",
+      "target": "entity:JPMorgan Chase",
       "type": "issued_by"
     },
     {
-      "source": "finai-f7ca32afbf40",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-423b064c7b2a",
-      "target": "entity:Ant Group",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-423b064c7b2a",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-5e17ba1e9165",
-      "target": "entity:Ant Group",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-5e17ba1e9165",
+      "source": "finai-476cb5109b2f",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
@@ -2864,100 +4057,133 @@
       "weight": 1
     },
     {
-      "source": "finai-b7ed18fe2839",
+      "source": "finai-9017d62c0161",
+      "target": "entity:Charles Schwab",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-9017d62c0161",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-00e11a2245e2",
+      "target": "entity:xAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-00e11a2245e2",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-26bc92e18a06",
+      "target": "entity:SoFi",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-26bc92e18a06",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-bc1e932d81ad",
+      "target": "entity:Chime",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-bc1e932d81ad",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b165f67c4701",
+      "target": "entity:N26",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b165f67c4701",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-eb008eb52e5d",
+      "target": "entity:Wells Fargo",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-eb008eb52e5d",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-4a78e7a9a3fb",
+      "target": "entity:Scale AI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-4a78e7a9a3fb",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6728801d464f",
+      "target": "entity:OpenAI",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6728801d464f",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-10672133fcc8",
       "target": "entity:Anthropic",
       "type": "issued_by"
     },
     {
-      "source": "finai-b7ed18fe2839",
+      "source": "finai-10672133fcc8",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-89a2c80d63be",
-      "target": "entity:Block",
+      "source": "finai-a47817e72b54",
+      "target": "entity:xAI",
       "type": "issued_by"
     },
     {
-      "source": "finai-89a2c80d63be",
+      "source": "finai-a47817e72b54",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-76517e32f638",
-      "target": "entity:Anthropic",
+      "source": "finai-fc1c4e189b28",
+      "target": "entity:Mistral AI",
       "type": "issued_by"
     },
     {
-      "source": "finai-76517e32f638",
+      "source": "finai-fc1c4e189b28",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-a928f3cac870",
-      "target": "entity:Anthropic",
+      "source": "finai-17a62b9077d3",
+      "target": "entity:Cohere",
       "type": "issued_by"
     },
     {
-      "source": "finai-a928f3cac870",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 3
-    },
-    {
-      "source": "finai-7c39f82f0d01",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7c39f82f0d01",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-4c2d5082c6f5",
-      "target": "entity:NVIDIA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-4c2d5082c6f5",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-23a451d17ff7",
-      "target": "entity:NVIDIA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-23a451d17ff7",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b722c2d3cd76",
-      "target": "entity:NVIDIA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-b722c2d3cd76",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-0a373b8f6d13",
-      "target": "entity:Amazon",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-0a373b8f6d13",
+      "source": "finai-17a62b9077d3",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
@@ -2974,319 +4200,202 @@
       "weight": 1
     },
     {
-      "source": "finai-08858bbd2b81",
+      "source": "finai-cf8bedaa8dcc",
       "target": "entity:Palantir",
       "type": "issued_by"
     },
     {
-      "source": "finai-08858bbd2b81",
+      "source": "finai-cf8bedaa8dcc",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-f9308fbb3199",
-      "target": "entity:Tencent",
+      "source": "finai-e38cf5d2b4a9",
+      "target": "entity:Databricks",
       "type": "issued_by"
     },
     {
-      "source": "finai-f9308fbb3199",
+      "source": "finai-e38cf5d2b4a9",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-7a863c529611",
-      "target": "entity:Coinbase",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7a863c529611",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 3
-    },
-    {
-      "source": "finai-fb306a505a66",
-      "target": "entity:Binance",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-fb306a505a66",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b51c6b8a4a28",
-      "target": "entity:Gate.io",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-b51c6b8a4a28",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-8f430242df7b",
-      "target": "entity:Aave",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-8f430242df7b",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-d4c6d3eada06",
-      "target": "entity:Grayscale",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-d4c6d3eada06",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-3193ec81e4c7",
-      "target": "source:bing-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-8262c0723b48",
-      "target": "source:bing-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-6e1b0f1fc11c",
-      "target": "entity:Meta",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-6e1b0f1fc11c",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 3
-    },
-    {
-      "source": "finai-fc4ec00a51ec",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-218f31d4e962",
-      "target": "entity:Bank of America",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-218f31d4e962",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-231b9ef87162",
-      "target": "entity:Microsoft",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-231b9ef87162",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ad3ee81eaef7",
-      "target": "entity:Microsoft",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ad3ee81eaef7",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-604113bdc17e",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-604113bdc17e",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 4
-    },
-    {
-      "source": "finai-6d8d57c99f37",
-      "target": "entity:OpenAI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-6d8d57c99f37",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 2
-    },
-    {
-      "source": "finai-ac02e61df9a2",
-      "target": "entity:Google",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ac02e61df9a2",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ffbe075ad99f",
-      "target": "entity:Google",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ffbe075ad99f",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-cb092c2f48ad",
-      "target": "entity:Google",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-cb092c2f48ad",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-a7320ad680f3",
-      "target": "entity:Microsoft",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-a7320ad680f3",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ec722443c8be",
-      "target": "entity:NVIDIA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ec722443c8be",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-d1e26778ea3a",
-      "target": "entity:Meta",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-d1e26778ea3a",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-7e955ade22e5",
-      "target": "entity:NVIDIA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7e955ade22e5",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-685ec09a81d9",
-      "target": "entity:Mistral AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-685ec09a81d9",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-886c2424e109",
-      "target": "entity:Salesforce",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-886c2424e109",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-d090e18d3b4d",
+      "source": "finai-39e9a8e0a723",
       "target": "entity:ServiceNow",
       "type": "issued_by"
     },
     {
-      "source": "finai-d090e18d3b4d",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 2
-    },
-    {
-      "source": "finai-26ca2030e91d",
-      "target": "entity:Scale AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-26ca2030e91d",
+      "source": "finai-39e9a8e0a723",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-eada099dbdba",
-      "target": "entity:Scale AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-eada099dbdba",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-8964434a4727",
-      "target": "entity:Scale AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-8964434a4727",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b5ae1b2396ba",
+      "source": "finai-ec3d249a2fc6",
       "target": "entity:ByteDance",
       "type": "issued_by"
     },
     {
-      "source": "finai-b5ae1b2396ba",
+      "source": "finai-ec3d249a2fc6",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-6a6f47812f72",
+      "target": "entity:Alibaba",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-6a6f47812f72",
       "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 2
+    },
+    {
+      "source": "finai-f8bba43e36fb",
+      "target": "entity:Anthropic",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-f8bba43e36fb",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-bfbac6de68fe",
+      "target": "entity:Coinbase",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-bfbac6de68fe",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 5
+    },
+    {
+      "source": "finai-7d92efecb0b7",
+      "target": "entity:Coinbase",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-7d92efecb0b7",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-c72bee9dc443",
+      "target": "entity:Coinbase",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-c72bee9dc443",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-c7ac5705e032",
+      "target": "entity:Coinbase",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-c7ac5705e032",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-c70def2e0c57",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-c70def2e0c57",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-b980233fff23",
+      "target": "entity:Circle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-b980233fff23",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-f300de0febbe",
+      "target": "entity:Circle",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-f300de0febbe",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-cf4e5d1f0fa5",
+      "target": "entity:Ripple",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-cf4e5d1f0fa5",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-9181fcc3cfc2",
+      "target": "entity:Fireblocks",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-9181fcc3cfc2",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-3eeb7f6367f5",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-3eeb7f6367f5",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-d7e1198d5444",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-d7e1198d5444",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-113743c6172e",
+      "target": "entity:Grayscale",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-113743c6172e",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 1
     },
     {
       "source": "finai-572e7e019ac5",
@@ -3300,28 +4409,6 @@
       "weight": 2
     },
     {
-      "source": "finai-7f1a2c8dd009",
-      "target": "entity:Interactive Brokers",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7f1a2c8dd009",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-57b1f34ea2b4",
-      "target": "entity:Mastercard",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-57b1f34ea2b4",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
       "source": "finai-c493ec75092d",
       "target": "entity:OpenAI",
       "type": "issued_by"
@@ -3329,138 +4416,6 @@
     {
       "source": "finai-c493ec75092d",
       "target": "source:google-news-es",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-0c39e20fe316",
-      "target": "entity:BBVA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-0c39e20fe316",
-      "target": "source:google-news-es",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-4703ada86f3f",
-      "target": "entity:Palantir",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-4703ada86f3f",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 2
-    },
-    {
-      "source": "finai-098d756ff116",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-098d756ff116",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-84cc9b6a33e0",
-      "target": "entity:Oracle",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-84cc9b6a33e0",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-208af58bd260",
-      "target": "entity:OpenAI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-208af58bd260",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ee3a62eb439d",
-      "target": "entity:Tencent",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ee3a62eb439d",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-7d3a23e9ed67",
-      "target": "entity:Hugging Face",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7d3a23e9ed67",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-56ac9a6f592d",
-      "target": "entity:Meta",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-56ac9a6f592d",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-153dc2d1aa81",
-      "target": "entity:Scale AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-153dc2d1aa81",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-1e6c411518ec",
-      "target": "entity:Kraken",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-1e6c411518ec",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-12b77a857e89",
-      "target": "entity:Grayscale",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-12b77a857e89",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 3
-    },
-    {
-      "source": "finai-59f8f4273810",
-      "target": "entity:Grayscale",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-59f8f4273810",
-      "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3473,12 +4428,6 @@
     {
       "source": "finai-203d3840bd1b",
       "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-c9057e41aa1c",
-      "target": "source:google-news-ja",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3506,30 +4455,8 @@
       "weight": 1
     },
     {
-      "source": "finai-0f11c90cb4e5",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-0f11c90cb4e5",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 2
-    },
-    {
-      "source": "finai-0f11c90cb4e5",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-456e4443da42",
-      "target": "entity:Google",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-456e4443da42",
-      "target": "source:google-news-es",
+      "source": "finai-11d1f7d227f1",
+      "target": "source:google-news-zh",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3551,8 +4478,13 @@
       "weight": 1
     },
     {
-      "source": "finai-fb73999c0053",
-      "target": "source:google-news-en",
+      "source": "finai-0add939b9464",
+      "target": "entity:Mastercard",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-0add939b9464",
+      "target": "source:bing-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3574,8 +4506,8 @@
       "weight": 1
     },
     {
-      "source": "finai-11d1f7d227f1",
-      "target": "source:google-news-zh",
+      "source": "finai-43f85b278086",
+      "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3597,6 +4529,17 @@
       "weight": 1
     },
     {
+      "source": "finai-1cf20082a07d",
+      "target": "entity:Google",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-1cf20082a07d",
+      "target": "source:google-news-es",
+      "type": "mentioned_on",
+      "weight": 2
+    },
+    {
       "source": "finai-6c2f1cb11e47",
       "target": "entity:Tether",
       "type": "issued_by"
@@ -3608,34 +4551,6 @@
       "weight": 1
     },
     {
-      "source": "finai-6c2f1cb11e47",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-79cf818994dc",
-      "target": "entity:Meta",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-79cf818994dc",
-      "target": "source:google-news-es",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-626d40af93d2",
-      "target": "entity:OpenAI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-626d40af93d2",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
       "source": "finai-461c5a3d1d3f",
       "target": "entity:Google",
       "type": "issued_by"
@@ -3643,6 +4558,12 @@
     {
       "source": "finai-461c5a3d1d3f",
       "target": "source:google-news-zh",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-92d5d084d124",
+      "target": "source:bing-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3665,6 +4586,12 @@
     },
     {
       "source": "finai-7dc43133aea3",
+      "target": "source:google-news-en",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-ad5fcec0ca8b",
       "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 1
@@ -3698,17 +4625,6 @@
       "weight": 1
     },
     {
-      "source": "finai-b0f68f82b40a",
-      "target": "entity:Citigroup",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-b0f68f82b40a",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
       "source": "finai-61b4a52f2f25",
       "target": "source:google-news-zh",
       "type": "mentioned_on",
@@ -3716,12 +4632,6 @@
     },
     {
       "source": "finai-0079f16b9657",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 2
-    },
-    {
-      "source": "finai-18fad88b3eca",
       "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 1
@@ -3733,10 +4643,9 @@
       "weight": 1
     },
     {
-      "source": "finai-1333e3e4a1ae",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
+      "source": "finai-69aa81c189f5",
+      "target": "entity:Tether",
+      "type": "issued_by"
     },
     {
       "source": "finai-69aa81c189f5",
@@ -3745,41 +4654,42 @@
       "weight": 1
     },
     {
-      "source": "finai-001a7aa04633",
-      "target": "entity:Santander",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-001a7aa04633",
-      "target": "source:google-news-es",
+      "source": "finai-69aa81c189f5",
+      "target": "source:watchlist-news",
       "type": "mentioned_on",
-      "weight": 2
+      "weight": 1
     },
     {
-      "source": "finai-22b80fdee38b",
-      "target": "entity:Google",
+      "source": "finai-58c49bd0d23e",
+      "target": "entity:OpenAI",
       "type": "issued_by"
     },
     {
-      "source": "finai-22b80fdee38b",
+      "source": "finai-58c49bd0d23e",
       "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-22b80fdee38b",
+      "source": "finai-2c636b7748b1",
+      "target": "entity:Meta",
+      "type": "issued_by"
+    },
+    {
+      "source": "finai-2c636b7748b1",
       "target": "source:watchlist-news",
+      "type": "mentioned_on",
+      "weight": 3
+    },
+    {
+      "source": "finai-2c636b7748b1",
+      "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 2
     },
     {
-      "source": "finai-53b9d1ca455b",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-53b9d1ca455b",
-      "target": "source:google-news-es",
+      "source": "finai-0888a7b1f28e",
+      "target": "source:bing-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3813,7 +4723,7 @@
       "weight": 1
     },
     {
-      "source": "finai-667753de298e",
+      "source": "finai-d51b1ed5ae2d",
       "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 1
@@ -3839,6 +4749,12 @@
       "source": "finai-43fd29c90ad4",
       "target": "source:google-news-en",
       "type": "mentioned_on",
+      "weight": 2
+    },
+    {
+      "source": "finai-43fd29c90ad4",
+      "target": "source:watchlist-news",
+      "type": "mentioned_on",
       "weight": 1
     },
     {
@@ -3859,17 +4775,6 @@
       "weight": 1
     },
     {
-      "source": "finai-98a71d791f4a",
-      "target": "entity:Meta",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-98a71d791f4a",
-      "target": "source:google-news-es",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
       "source": "finai-8ef5f3f4eaad",
       "target": "entity:Scale AI",
       "type": "issued_by"
@@ -3881,24 +4786,24 @@
       "weight": 1
     },
     {
-      "source": "finai-1cf20082a07d",
-      "target": "entity:Google",
+      "source": "finai-26f72a47648b",
+      "target": "entity:OpenAI",
       "type": "issued_by"
     },
     {
-      "source": "finai-1cf20082a07d",
-      "target": "source:google-news-es",
+      "source": "finai-26f72a47648b",
+      "target": "source:google-news-fr",
       "type": "mentioned_on",
-      "weight": 3
+      "weight": 1
     },
     {
-      "source": "finai-586cf832ac87",
-      "target": "entity:Google",
+      "source": "finai-72fce22117dc",
+      "target": "entity:Bank of America",
       "type": "issued_by"
     },
     {
-      "source": "finai-586cf832ac87",
-      "target": "source:google-news-es",
+      "source": "finai-72fce22117dc",
+      "target": "source:bing-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3906,13 +4811,7 @@
       "source": "finai-33195cd492bf",
       "target": "source:google-news-en",
       "type": "mentioned_on",
-      "weight": 3
-    },
-    {
-      "source": "finai-01e565256f0b",
-      "target": "source:bing-news-en",
-      "type": "mentioned_on",
-      "weight": 1
+      "weight": 2
     },
     {
       "source": "finai-aa7088348155",
@@ -3922,6 +4821,12 @@
     {
       "source": "finai-aa7088348155",
       "target": "source:google-news-en",
+      "type": "mentioned_on",
+      "weight": 1
+    },
+    {
+      "source": "finai-aa7088348155",
+      "target": "source:watchlist-news",
       "type": "mentioned_on",
       "weight": 1
     },
@@ -3937,13 +4842,13 @@
       "weight": 1
     },
     {
-      "source": "finai-7f823e447906",
+      "source": "finai-0bcabc9bdae4",
       "target": "source:bing-news-en",
       "type": "mentioned_on",
       "weight": 1
     },
     {
-      "source": "finai-7f823e447906",
+      "source": "finai-0bcabc9bdae4",
       "target": "source:google-news-en",
       "type": "mentioned_on",
       "weight": 5
@@ -4009,611 +4914,6 @@
     {
       "source": "finai-655ca1152669",
       "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-573edbd6d2b7",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-fdb1c4a8c79f",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ff2cec6b1c21",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-2452eda4bd5d",
-      "target": "entity:Amazon",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-2452eda4bd5d",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-806091b84f5d",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-9813c41ed05e",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ad5375ebc3c8",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ea2b817a17a3",
-      "target": "entity:Oracle",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-ea2b817a17a3",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-2194997fa947",
-      "target": "entity:Webull",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-2194997fa947",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-063067bc7c75",
-      "target": "source:bing-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-15eda9c9ec3d",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b8aaebcd86de",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-4626b68da86d",
-      "target": "source:bing-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-85d596a1b518",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-8d72a748a0a5",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 12
-    },
-    {
-      "source": "finai-a0c13f1b3486",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-53eeb2dc3947",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-91e1eda2012e",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-90761cd2c0ba",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-732a69a4bb5a",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-9119c3ff6d3f",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-1f251ba1b225",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-feab501bb83d",
-      "target": "entity:OpenAI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-feab501bb83d",
-      "target": "source:google-news-es",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-feab501bb83d",
-      "target": "source:watchlist-news",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-48711dc83239",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-4b84d92492d7",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-bd21d0844e93",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-8cc117672e5b",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-91bb4cc799d3",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-2392eeb1b427",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-393638f1151f",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-e97aff8651ce",
-      "target": "entity:Tencent",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-e97aff8651ce",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-101925a145b5",
-      "target": "source:bing-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-101925a145b5",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ae09c837a450",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-c31648d4cfda",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-c31648d4cfda",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-55244bb74147",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ff0ff50e0de1",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 2
-    },
-    {
-      "source": "finai-cea16c00f836",
-      "target": "source:google-news-ja",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-9aa68b9b8209",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-9aa68b9b8209",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-7355ac4c6258",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ed465fca8fa5",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-7dfe0e79b56e",
-      "target": "entity:NVIDIA",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7dfe0e79b56e",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-036cf12c252a",
-      "target": "entity:HSBC",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-036cf12c252a",
-      "target": "source:google-news-es",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-6f22312ab6a9",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-6f22312ab6a9",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-0bd5dbb6f77a",
-      "target": "source:google-news-ja",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-4995044da008",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-4995044da008",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 3
-    },
-    {
-      "source": "finai-3ef786139111",
-      "target": "entity:OpenAI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-3ef786139111",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-6a1b3358d6f6",
-      "target": "entity:Scale AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-6a1b3358d6f6",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-6a1b3358d6f6",
-      "target": "source:google-news-fr",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-36698ab4e45a",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-c37ca981dc4e",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-c37ca981dc4e",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 4
-    },
-    {
-      "source": "finai-f4fdccc142bf",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-c6ac1982b5cb",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-27454619bb50",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-2f7f6d06b456",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-2f7f6d06b456",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-9c425cc438b0",
-      "target": "source:google-news-ja",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-072be12a5b19",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-16b7d0bcf08f",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-88e6aadd9daf",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-e76862c63b39",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-9f63818e6126",
-      "target": "entity:Databricks",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-9f63818e6126",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-5125019845cf",
-      "target": "entity:American Express",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-5125019845cf",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-66aa70f1ed85",
-      "target": "entity:Ledger",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-66aa70f1ed85",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-711a4318c193",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-d6b56d6b1fed",
-      "target": "source:google-news-zh",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-16b233b208a1",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-d768b2d336d3",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-ab07bbf52703",
-      "target": "source:official-mcp-registry",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-a3d2de076fbe",
-      "target": "entity:Anthropic",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-a3d2de076fbe",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-4bb66bca6058",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-b1961920119f",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-a96add8e0a29",
-      "target": "entity:Webull",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-a96add8e0a29",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-7d80b48ab637",
-      "target": "entity:Scale AI",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-7d80b48ab637",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-eeea0022f709",
-      "target": "entity:Salesforce",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-eeea0022f709",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-bf33c85f0bca",
-      "target": "entity:Amazon",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-bf33c85f0bca",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-2ac6bce861ae",
-      "target": "entity:Meta",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-2ac6bce861ae",
-      "target": "source:google-news-ja",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-fb411e84d9ef",
-      "target": "entity:Amazon",
-      "type": "issued_by"
-    },
-    {
-      "source": "finai-fb411e84d9ef",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-a91f33bea1b7",
-      "target": "source:google-news-en",
-      "type": "mentioned_on",
-      "weight": 1
-    },
-    {
-      "source": "finai-107ed34a42bf",
-      "target": "source:bing-news-en",
       "type": "mentioned_on",
       "weight": 1
     }
