@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-23T10:26:23.415721+00:00",
+  "generated_at": "2026-12-24T10:41:25.298114+00:00",
   "window": {
     "days": 30,
-    "start": "2026-11-24",
-    "end": "2026-12-23"
+    "start": "2026-11-25",
+    "end": "2026-12-24"
   },
   "time_policy": {
     "business_event_preferred": true,
@@ -12,86 +12,89 @@
     "warning": "Evidence publication time is not necessarily product release time."
   },
   "metrics": {
-    "raw_items": 4312,
-    "items_in_window": 4137,
-    "accepted_candidates": 442,
+    "raw_items": 4019,
+    "items_in_window": 3837,
+    "accepted_candidates": 433,
     "reported_candidates": 250,
-    "deduplicated_items": 178,
-    "below_threshold": 3517,
-    "source_success_rate": 83.3,
-    "sources_ok": 10,
-    "sources_partial": 0,
+    "deduplicated_items": 159,
+    "below_threshold": 3245,
+    "source_success_rate": 91.7,
+    "sources_ok": 9,
+    "sources_partial": 2,
     "sources_total": 12,
-    "watchlist_candidates": 164,
-    "new_candidates": 159,
+    "watchlist_candidates": 165,
+    "new_candidates": 148,
     "hot_candidates": 0
   },
   "source_health": [
     {
       "id": "bing-news-en",
       "status": "ok",
-      "items": 50,
+      "items": 56,
       "errors": []
     },
     {
       "id": "gdelt-news",
-      "status": "error",
-      "items": 0,
+      "status": "partial",
+      "items": 12,
       "errors": [
         "bank artificial intelligence: HTTP Error 429: Too Many Requests",
-        "fintech generative AI: Expecting value: line 1 column 1 (char 0)",
-        "insurance artificial intelligence: HTTP Error 429: Too Many Requests",
-        "payments AI: HTTP Error 429: Too Many Requests",
-        "wealth management artificial intelligence: HTTP Error 429: Too Many Requests",
-        "lending AI: HTTP Error 429: Too Many Requests"
+        "fintech generative AI: HTTP Error 429: Too Many Requests",
+        "payments AI: Expecting value: line 1 column 1 (char 0)",
+        "lending AI: Expecting value: line 1 column 1 (char 0)"
       ]
     },
     {
       "id": "github-repos",
-      "status": "ok",
-      "items": 76,
-      "errors": []
+      "status": "partial",
+      "items": 5,
+      "errors": [
+        "finance llm: HTTP Error 403: rate limit exceeded",
+        "trading ai: HTTP Error 403: rate limit exceeded",
+        "banking ai: HTTP Error 403: rate limit exceeded",
+        "payments ai: HTTP Error 403: rate limit exceeded"
+      ]
     },
     {
       "id": "google-news-en",
       "status": "ok",
-      "items": 654,
+      "items": 639,
       "errors": []
     },
     {
       "id": "google-news-es",
       "status": "ok",
-      "items": 73,
+      "items": 72,
       "errors": []
     },
     {
       "id": "google-news-fr",
       "status": "ok",
-      "items": 105,
+      "items": 104,
       "errors": []
     },
     {
       "id": "google-news-ja",
       "status": "ok",
-      "items": 176,
+      "items": 167,
       "errors": []
     },
     {
       "id": "google-news-zh",
       "status": "ok",
-      "items": 232,
+      "items": 235,
       "errors": []
     },
     {
       "id": "hacker-news",
       "status": "ok",
-      "items": 22,
+      "items": 15,
       "errors": []
     },
     {
       "id": "official-mcp-registry",
       "status": "ok",
-      "items": 246,
+      "items": 247,
       "errors": []
     },
     {
@@ -105,35 +108,35 @@
     {
       "id": "watchlist-news",
       "status": "ok",
-      "items": 2678,
+      "items": 2467,
       "errors": []
     }
   ],
   "distributions": {
     "maturity": {
-      "M3": 166,
-      "M4": 5,
-      "M2": 54,
+      "M4": 3,
+      "M3": 169,
+      "M2": 53,
       "M5": 25
     },
     "event_type": {
-      "customer_deployment": 31,
-      "commercial_agreement": 48,
-      "scale": 25,
-      "product_launch": 135,
-      "pilot": 11
+      "commercial_agreement": 44,
+      "product_launch": 145,
+      "pilot": 12,
+      "customer_deployment": 24,
+      "scale": 25
     },
     "relevance": {
-      "90-100": 19,
-      "75-89": 42,
-      "60-74": 70,
-      "<60": 119
+      "90-100": 14,
+      "75-89": 38,
+      "60-74": 83,
+      "<60": 115
     },
     "innovation": {
-      "not_demonstrated": 223,
-      "incremental": 17,
-      "application_design": 7,
-      "substantive": 3
+      "not_demonstrated": 228,
+      "incremental": 12,
+      "application_design": 8,
+      "substantive": 2
     }
   }
 }
